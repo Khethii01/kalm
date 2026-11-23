@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
 import Icon from "../components/Icon";
 import CtaBand from "../components/CtaBand";
+import FuelPriceCard from "../components/FuelPriceCard";
 import AppImage, { PHOTOS } from "../components/AppImage";
 import { PumaLogo } from "../components/Logo";
 import { INDUSTRIES, SOLUTIONS, STEPS } from "../data";
@@ -68,6 +69,33 @@ export default function Home() {
               <b>Puma Energy</b>
               <span>A supply relationship</span>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Wholesale diesel reference prices */}
+      <section className="section section--alt section--tight">
+        <div className="container">
+          <div className="price-band">
+            <div>
+              <span className="eyebrow">Fuel prices</span>
+              <h2 style={{ fontSize: "clamp(1.6rem, 1.3rem + 1.4vw, 2.3rem)" }}>
+                This month's fuel prices.
+              </h2>
+              <p style={{ color: "var(--text-muted)", marginTop: "var(--space-4)" }}>
+                The published market reference, updated on the first Wednesday
+                of every month. Ask us for a quotation that reflects your volume
+                and delivery location.
+              </p>
+              <Link
+                to="/request-a-quote"
+                className="btn btn--primary"
+                style={{ marginTop: "var(--space-5)" }}
+              >
+                Request a Fuel Quote
+              </Link>
+            </div>
+            <FuelPriceCard compact />
           </div>
         </div>
       </section>

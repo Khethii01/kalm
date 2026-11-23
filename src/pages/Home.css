@@ -209,3 +209,18 @@
   color: var(--text-muted);
   flex: 1;
 }
+
+/* ---------- Wholesale price band ---------- */
+.price-band {
+  display: grid;
+  gap: var(--space-7);
+  align-items: center;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 960px) {
+  .price-band {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: var(--space-8);
+  }
+}

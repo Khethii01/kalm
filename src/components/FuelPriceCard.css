@@ -1,0 +1,208 @@
+.price-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.price-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-6);
+  align-items: flex-end;
+  justify-content: space-between;
+  background: var(--navy);
+  color: var(--white);
+  padding: var(--space-6);
+}
+
+.price-card__eyebrow {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--slate-light);
+  margin-bottom: var(--space-2);
+}
+
+.price-card__title {
+  color: var(--white);
+  font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.7rem);
+}
+
+.price-card__dates {
+  display: flex;
+  gap: var(--space-6);
+  font-size: 0.85rem;
+}
+
+.price-card__dates dt {
+  color: var(--slate-light);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.price-card__dates dd {
+  color: var(--white);
+  font-weight: 600;
+  margin: 0;
+}
+
+/* ---------- Table ---------- */
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.price-table thead th {
+  text-align: right;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--slate);
+  padding: var(--space-4) var(--space-6);
+  background: var(--cool-grey);
+  border-bottom: 1px solid var(--border);
+}
+
+.price-table thead th:first-child {
+  text-align: left;
+}
+
+.price-table tbody tr + tr {
+  border-top: 1px solid var(--border);
+}
+
+.price-table tbody th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--navy);
+  padding: var(--space-5) var(--space-6);
+}
+
+.price-table__grade {
+  display: block;
+}
+
+/* Diesel / petrol group headings */
+.price-table__group th {
+  text-align: left;
+  padding: var(--space-3) var(--space-6);
+  background: var(--cool-grey);
+  border-top: 1px solid var(--border);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+.price-table__group th span {
+  margin-left: var(--space-3);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  color: var(--text-muted);
+}
+
+.price-table tbody + tbody .price-table__group th {
+  border-top: 1px solid var(--border-strong);
+}
+
+.price-table__zone {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--slate-light);
+}
+
+.price-table__ppm {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--cool-grey);
+  color: var(--slate);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.price-table__value {
+  text-align: right;
+  padding: var(--space-5) var(--space-6);
+  font-family: var(--font-head);
+  font-size: clamp(1.4rem, 1.2rem + 1vw, 1.9rem);
+  font-weight: 600;
+  color: var(--navy);
+  white-space: nowrap;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.price-table__value.is-empty {
+  color: var(--slate-light);
+}
+
+/* ---------- Notices ---------- */
+.price-card__notice {
+  margin: 0;
+  padding: var(--space-3) var(--space-6);
+  font-size: 0.85rem;
+  border-top: 1px solid var(--border);
+}
+
+.price-card__notice--stale {
+  background: #fff7e6;
+  color: #7a4b00;
+}
+
+.price-card__foot p a {
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ---------- Footer ---------- */
+.price-card__foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-6);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-5) var(--space-6);
+  border-top: 1px solid var(--border);
+}
+
+.price-card__foot p {
+  flex: 1 1 340px;
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ---------- Compact (home page) ---------- */
+.price-card--compact .price-card__head {
+  padding: var(--space-5) var(--space-6);
+}
+
+.price-card--compact .price-table__value {
+  font-size: clamp(1.25rem, 1.1rem + 0.7vw, 1.6rem);
+}
+
+@media (max-width: 560px) {
+  .price-card__head,
+  .price-table__group th,
+  .price-table thead th,
+  .price-table tbody th,
+  .price-table__value,
+  .price-card__foot,
+  .price-card__notice {
+    padding-inline: var(--space-4);
+  }
+}

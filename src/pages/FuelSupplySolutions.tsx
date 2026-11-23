@@ -40,7 +40,7 @@ export default function FuelSupplySolutions() {
       <PageHeader
         eyebrow="Fuel supply solutions"
         title="Commercial fuel supply enquiries, handled seriously."
-        intro="KALM Group accepts a range of commercial fuel supply enquiries. Every requirement is reviewed against the factors that shape a quotation — there are no fixed prices or guarantees published here."
+        intro="KALM Group accepts a range of commercial fuel supply enquiries. Every requirement is reviewed against the factors that shape a quotation — there are no fixed KALM prices or guarantees published here."
         breadcrumbs={[
           { label: "Home", to: "/" },
           { label: "Fuel Supply Solutions" },
@@ -133,10 +133,15 @@ export default function FuelSupplySolutions() {
                 fontSize: "0.98rem",
               }}
             >
-              Please note: we do not publish prices, discounts, minimum order
-              quantities, delivery guarantees, credit terms or delivery times on
-              this website. These are confirmed only through a direct commercial
-              enquiry and are subject to availability and agreed terms.
+              Please note: we do not publish our own prices, discounts, minimum
+              order quantities, delivery guarantees, credit terms or delivery
+              times on this website. These are confirmed only through a direct
+              commercial enquiry and are subject to availability and agreed
+              terms. For a market reference, see the{" "}
+              <Link to="/fuel-prices" style={{ textDecoration: "underline" }}>
+                published diesel and petrol prices
+              </Link>
+              .
             </p>
           </div>
         </div>

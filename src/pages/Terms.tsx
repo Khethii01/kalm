@@ -63,12 +63,21 @@ export default function Terms() {
               until a separate written agreement is concluded.
             </p>
 
-            <h2>5. No published pricing or guarantees</h2>
+            <h2>5. Pricing and guarantees</h2>
             <p>
-              This website does not publish prices, discounts, minimum order
+              This website does not publish KALM prices, discounts, minimum order
               quantities, delivery guarantees, credit terms or delivery times. Any
               such details are confirmed only through direct commercial
               engagement.
+            </p>
+            <p>
+              The Fuel Prices page shows diesel wholesale list prices and regulated
+              petrol pump prices published by the Department of Mineral and
+              Petroleum Resources. They are provided
+              for general reference only, are not a quotation or an offer by{" "}
+              {SITE.name}, and may change or be out of date. Your price will
+              depend on volume, delivery location, availability and agreed
+              terms.
             </p>
 
             <h2>6. Intellectual property</h2>

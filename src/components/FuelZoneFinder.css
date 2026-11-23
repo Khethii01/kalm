@@ -1,0 +1,115 @@
+.zone-finder {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: var(--space-6);
+}
+
+.zone-finder__label {
+  display: block;
+  font-family: var(--font-head);
+  font-size: clamp(1.2rem, 1.05rem + 0.7vw, 1.5rem);
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: var(--space-4);
+}
+
+.zone-finder__hint {
+  margin: var(--space-3) 0 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.zone-finder__hint a {
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.zone-finder__result {
+  min-height: 1px;
+}
+
+.zone-finder__place {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-3) var(--space-5);
+  margin-top: var(--space-6);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--border);
+}
+
+.zone-finder__place strong {
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  color: var(--navy);
+}
+
+.zone-finder__place span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+
+.zone-finder__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.zone-finder__table th,
+.zone-finder__table td {
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.zone-finder__table thead th {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--slate);
+  font-weight: 600;
+}
+
+.zone-finder__table tbody th {
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.zone-finder__table tbody th span {
+  display: block;
+  font-weight: 400;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.zone-finder__price {
+  font-family: var(--font-head);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--navy);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.zone-finder__foot,
+.zone-finder__empty {
+  margin: var(--space-4) 0 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.zone-finder__empty {
+  margin-top: var(--space-5);
+  font-style: italic;
+}
+
+@media (max-width: 560px) {
+  .zone-finder {
+    padding: var(--space-4);
+  }
+}

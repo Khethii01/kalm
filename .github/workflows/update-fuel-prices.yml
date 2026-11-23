@@ -1,0 +1,51 @@
+# Keeps the wholesale diesel prices on the website current.
+#
+# Every day this checks the Department of Mineral and Petroleum Resources (DMPR)
+# file store for a new monthly price schedule. If one is found and passes the
+# sanity checks in scripts/update-fuel-prices.mjs, it commits the updated
+# src/data/fuel-prices.json. That push triggers a normal Vercel deploy.
+#
+# If nothing is new, nothing is committed. If a new schedule is found but fails
+# validation, this job fails (you get an email from GitHub) and the site keeps
+# showing the last good figures with its "may be out of date" notice.
+#
+# You can also run it by hand: GitHub > Actions > "Update fuel prices" > Run workflow.
+name: Update fuel prices
+
+on:
+  schedule:
+    - cron: "0 5 * * *" # 05:00 UTC = 07:00 in South Africa
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-fuel-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Check for a new DMPR price schedule
+        run: node scripts/update-fuel-prices.mjs
+
+      - name: Commit updated prices
+        run: |
+          if git diff --quiet -- src/data/fuel-prices.json; then
+            echo "No changes to commit."
+          else
+            git config user.name "kalm-price-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add src/data/fuel-prices.json
+            git commit -m "chore: update wholesale diesel prices from DMPR"
+            git push
+          fi

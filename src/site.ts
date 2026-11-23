@@ -14,13 +14,62 @@ export const SITE = {
   partner: "Puma Energy",
 } as const;
 
-export const NAV_LINKS = [
+export type NavLinkItem = { label: string; to: string; description?: string };
+export type NavGroup = { label: string; children: NavLinkItem[] };
+export type NavItem = NavLinkItem | NavGroup;
+
+/**
+ * Primary navigation. Groups render as dropdowns on desktop and expandable
+ * sections in the mobile menu. Keep the top level to about six items; put new
+ * pages inside an existing group where they fit.
+ */
+export const NAV_ITEMS: NavItem[] = [
   { label: "Home", to: "/" },
-  { label: "About Us", to: "/about" },
-  { label: "Fuel Supply Solutions", to: "/fuel-supply-solutions" },
-  { label: "Lubricants", to: "/lubricants" },
+  {
+    label: "Fuel & Lubricants",
+    children: [
+      {
+        label: "Fuel Supply Solutions",
+        to: "/fuel-supply-solutions",
+        description: "Bulk and commercial diesel and petrol supply",
+      },
+      {
+        label: "Fuel Prices",
+        to: "/fuel-prices",
+        description: "This month's diesel and petrol prices",
+      },
+      {
+        label: "Lubricants",
+        to: "/lubricants",
+        description: "The full Puma lubricants range",
+      },
+    ],
+  },
   { label: "Industries", to: "/industries" },
   { label: "Insights", to: "/insights" },
-  { label: "Supplier Enquiries", to: "/supplier-enquiries" },
+  {
+    label: "Company",
+    children: [
+      {
+        label: "About Us",
+        to: "/about",
+        description: "Who we are and how we work",
+      },
+      {
+        label: "Supplier Enquiries",
+        to: "/supplier-enquiries",
+        description: "Onboarding for procurement teams",
+      },
+    ],
+  },
   { label: "Contact", to: "/contact" },
-] as const;
+];
+
+export function isNavGroup(item: NavItem): item is NavGroup {
+  return "children" in item;
+}
+
+/** Every page in the menu as a flat list (used by the footer and 404 page). */
+export const NAV_LINKS: NavLinkItem[] = NAV_ITEMS.flatMap((item) =>
+  isNavGroup(item) ? item.children : [item]
+);

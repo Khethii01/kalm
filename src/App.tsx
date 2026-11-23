@@ -8,6 +8,7 @@ import RequestAQuote from "./pages/RequestAQuote";
 import SupplierEnquiries from "./pages/SupplierEnquiries";
 import Contact from "./pages/Contact";
 import Lubricants from "./pages/Lubricants";
+import FuelPrices from "./pages/FuelPrices";
 import Insights from "./pages/Insights";
 import Article from "./pages/Article";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
@@ -22,6 +23,7 @@ export default function App() {
         <Route path="/about" element={<About />} />
         <Route path="/fuel-supply-solutions" element={<FuelSupplySolutions />} />
         <Route path="/lubricants" element={<Lubricants />} />
+        <Route path="/fuel-prices" element={<FuelPrices />} />
         <Route path="/industries" element={<Industries />} />
         <Route path="/request-a-quote" element={<RequestAQuote />} />
         <Route path="/supplier-enquiries" element={<SupplierEnquiries />} />
