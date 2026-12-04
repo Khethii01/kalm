@@ -45,8 +45,8 @@ export const NAV_ITEMS: NavItem[] = [
       },
     ],
   },
+  { label: "Commodity Trading", to: "/commodity-trading" },
   { label: "Industries", to: "/industries" },
-  { label: "Insights", to: "/insights" },
   {
     label: "Company",
     children: [
@@ -54,6 +54,11 @@ export const NAV_ITEMS: NavItem[] = [
         label: "About Us",
         to: "/about",
         description: "Who we are and how we work",
+      },
+      {
+        label: "Insights",
+        to: "/insights",
+        description: "Articles on commercial fuel supply",
       },
       {
         label: "Supplier Enquiries",

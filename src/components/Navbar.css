@@ -132,7 +132,7 @@
 }
 
 /* ---------- Mobile layout ---------- */
-@media (max-width: 1024px) {
+@media (max-width: 1199px) {
   .nav__toggle {
     display: block;
   }
@@ -296,7 +296,7 @@
 }
 
 /* ---------- Mobile: groups become expandable sections ---------- */
-@media (max-width: 1024px) {
+@media (max-width: 1199px) {
   .nav__trigger {
     display: flex;
     width: 100%;
@@ -362,7 +362,7 @@
    The menu fills the header row and centres the links on the page itself, the
    logo stays on the left and the quote button is pinned to the right.
    ========================================================================= */
-@media (min-width: 1025px) {
+@media (min-width: 1200px) {
   .nav__inner {
     position: relative;
   }

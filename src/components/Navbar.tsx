@@ -5,7 +5,7 @@ import { KalmLogo } from "./Logo";
 import "./Navbar.css";
 
 /** Must match the breakpoint in Navbar.css where the menu becomes a mobile panel. */
-const DESKTOP_QUERY = "(min-width: 1025px)";
+const DESKTOP_QUERY = "(min-width: 1200px)";
 const isDesktop = () =>
   typeof window !== "undefined" && window.matchMedia(DESKTOP_QUERY).matches;
 

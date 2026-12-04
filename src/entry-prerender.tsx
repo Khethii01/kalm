@@ -31,6 +31,7 @@ export const ROUTES = [
   "/fuel-supply-solutions",
   "/lubricants",
   "/fuel-prices",
+  "/commodity-trading",
   "/industries",
   "/request-a-quote",
   "/supplier-enquiries",
