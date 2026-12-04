@@ -118,7 +118,12 @@ for (const c of candidates) {
   try {
     const parsed = parseSchedule(await downloadItem(c.id));
     console.log(`  item ${c.id}: effective ${parsed.effective}, ${Object.keys(parsed.zones).length} zones`);
-    if (parsed.effective > data.current.effective && (!best || parsed.effective > best.parsed.effective)) {
+    // A provisional month (applied from the media statement) is replaced by
+    // the department's own schedule for the same effective date.
+    const newer =
+      parsed.effective > data.current.effective ||
+      (data.current.provisional && parsed.effective === data.current.effective);
+    if (newer && (!best || parsed.effective > best.parsed.effective)) {
       best = { c, parsed };
     }
   } catch (e) {

@@ -21,7 +21,9 @@ type Data = {
   current: {
     effective: string;
     nextAdjustment: string;
-    source: { itemId: number; file: string };
+    /** True when applied from the media statement before the schedule was uploaded. */
+    provisional?: boolean;
+    source: { itemId?: number; file?: string; statement?: string };
   };
   zones: Record<string, ZonePrice>;
   history: HistoryPoint[];
