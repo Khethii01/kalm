@@ -2,14 +2,16 @@ import { Routes, Route } from "react-router-dom";
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import About from "./pages/About";
+import CommodityTrading from "./pages/CommodityTrading";
 import FuelSupplySolutions from "./pages/FuelSupplySolutions";
 import Industries from "./pages/Industries";
+import OurApproach from "./pages/OurApproach";
+import Enquiries from "./pages/Enquiries";
 import RequestAQuote from "./pages/RequestAQuote";
 import SupplierEnquiries from "./pages/SupplierEnquiries";
 import Contact from "./pages/Contact";
 import Lubricants from "./pages/Lubricants";
 import FuelPrices from "./pages/FuelPrices";
-import CommodityTrading from "./pages/CommodityTrading";
 import Insights from "./pages/Insights";
 import Article from "./pages/Article";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
@@ -22,11 +24,13 @@ export default function App() {
       <Route element={<Layout />}>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
+        <Route path="/commodity-trading" element={<CommodityTrading />} />
         <Route path="/fuel-supply-solutions" element={<FuelSupplySolutions />} />
+        <Route path="/industries" element={<Industries />} />
+        <Route path="/our-approach" element={<OurApproach />} />
+        <Route path="/enquiries" element={<Enquiries />} />
         <Route path="/lubricants" element={<Lubricants />} />
         <Route path="/fuel-prices" element={<FuelPrices />} />
-        <Route path="/commodity-trading" element={<CommodityTrading />} />
-        <Route path="/industries" element={<Industries />} />
         <Route path="/request-a-quote" element={<RequestAQuote />} />
         <Route path="/supplier-enquiries" element={<SupplierEnquiries />} />
         <Route path="/contact" element={<Contact />} />

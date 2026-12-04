@@ -23,7 +23,7 @@ const DATA_DIR = join(__dirname, "data");
 const DATA_FILE = join(DATA_DIR, "enquiries.jsonl");
 const PORT = process.env.ENQUIRY_API_PORT || 8787;
 
-const VALID_TYPES = new Set(["quote", "general", "supplier"]);
+const VALID_TYPES = new Set(["quote", "general", "supplier", "commodity", "partnership"]);
 const MAX_BODY = 64 * 1024; // 64 KB cap
 
 function reference() {

@@ -1,16 +1,17 @@
 /**
  * Enquiry submission service.
  *
- * Submits enquiries to the backend API (see /server). If the API is not
- * running or unreachable, the submission is queued in localStorage and the
- * caller is told the enquiry was saved locally — we never pretend an email
- * was sent when no integration confirmed it.
+ * Submits enquiries to the backend API (api/enquiries.ts on Vercel). If the
+ * API is unreachable, the submission is queued in localStorage and the caller
+ * is told the enquiry was saved locally — we never pretend an email was sent
+ * when no integration confirmed it. Validation and rate-limit errors from the
+ * API are returned to the caller so they can be shown to the user.
  */
 
 const API_BASE =
   import.meta.env.VITE_API_BASE_URL?.replace(/\/$/, "") || "/api";
 
-export type EnquiryType = "quote" | "general" | "supplier";
+export type EnquiryType = "quote" | "general" | "supplier" | "commodity" | "partnership";
 
 export type SubmitResult = {
   ok: boolean;
@@ -18,6 +19,8 @@ export type SubmitResult = {
   channel: "api" | "local";
   reference?: string;
   message: string;
+  /** Field names the server rejected, if any. */
+  fields?: string[];
 };
 
 const QUEUE_KEY = "kalm.enquiry.queue";
@@ -65,35 +68,44 @@ export async function submitEnquiry(
 ): Promise<SubmitResult> {
   const body = { type, submittedAt: new Date().toISOString(), ...payload };
 
-  // --- Duplicate prevention (best effort, client-side) ---
-  const hash = await hashPayload({ type, ...payload });
+  // --- Duplicate prevention (best effort, client-side). Meta fields such as
+  // the spam-check timer are excluded so a resubmission is still recognised.
+  const content = Object.fromEntries(
+    Object.entries(payload).filter(([k]) => !k.startsWith("_"))
+  );
+  const hash = await hashPayload({ type, ...content });
   const recent = readList(DEDUPE_KEY);
   if (recent.includes(hash)) {
     return {
       ok: true,
       channel: "local",
       message:
-        "It looks like this enquiry was already submitted. We have it on record — no need to send it again.",
+        "It looks like this enquiry was already submitted. We have it on record, so there is no need to send it again.",
     };
   }
 
   // --- Try the API ---
+  let res: Response | null = null;
   try {
-    const res = await fetch(`${API_BASE}/enquiries`, {
+    res = await fetch(`${API_BASE}/enquiries`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(body),
     });
+  } catch {
+    res = null; // network failure: fall through to the local queue
+  }
+
+  if (res) {
+    const data = (await res.json().catch(() => ({}))) as {
+      reference?: string;
+      error?: string;
+      fields?: string[];
+    };
 
     if (res.ok) {
-      const data = (await res.json().catch(() => ({}))) as {
-        reference?: string;
-      };
       try {
-        localStorage.setItem(
-          DEDUPE_KEY,
-          JSON.stringify([...recent, hash].slice(-50))
-        );
+        localStorage.setItem(DEDUPE_KEY, JSON.stringify([...recent, hash].slice(-50)));
       } catch {
         /* ignore storage errors */
       }
@@ -104,22 +116,24 @@ export async function submitEnquiry(
         message: "Your enquiry has been received.",
       };
     }
-  } catch {
-    /* fall through to local queue */
+
+    // The API answered but rejected the submission: tell the user why.
+    if (res.status === 400 || res.status === 429) {
+      return {
+        ok: false,
+        channel: "api",
+        message: data.error || "Please check the form and try again.",
+        fields: data.fields,
+      };
+    }
   }
 
   // --- Fallback: queue locally ---
   const reference = makeReference();
   try {
     const queue = readList(QUEUE_KEY);
-    localStorage.setItem(
-      QUEUE_KEY,
-      JSON.stringify([...queue, { reference, ...body }])
-    );
-    localStorage.setItem(
-      DEDUPE_KEY,
-      JSON.stringify([...recent, hash].slice(-50))
-    );
+    localStorage.setItem(QUEUE_KEY, JSON.stringify([...queue, { reference, ...body }]));
+    localStorage.setItem(DEDUPE_KEY, JSON.stringify([...recent, hash].slice(-50)));
   } catch {
     /* ignore storage errors */
   }
@@ -128,7 +142,6 @@ export async function submitEnquiry(
     ok: true,
     channel: "local",
     reference,
-    message:
-      "Your enquiry has been saved in your browser because the enquiry service is not currently connected.",
+    message: `Your enquiry has been saved in your browser because the enquiry service is not currently reachable. Please also email it to ${"info@kalmafrica.co.za"} so we receive it.`,
   };
 }

@@ -1,44 +1,101 @@
 .footer {
-  background: var(--navy-900);
+  background: var(--ink);
   color: var(--text-on-dark-muted);
   padding-block: var(--space-8) var(--space-6);
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 1px solid var(--border-on-dark);
 }
 
-.footer__grid {
+/* ---------- Closing CTA ---------- */
+.footer__cta {
   display: grid;
-  gap: var(--space-7);
-  grid-template-columns: 1fr;
+  gap: var(--space-5);
+  align-items: center;
+  padding-bottom: var(--space-7);
+  margin-bottom: var(--space-7);
+  border-bottom: 1px solid var(--border-on-dark);
 }
 
-@media (min-width: 720px) {
-  .footer__grid {
-    grid-template-columns: 1.4fr 1fr 1fr;
+@media (min-width: 960px) {
+  .footer__cta {
+    grid-template-columns: 1.3fr auto;
+    gap: var(--space-8);
   }
 }
 
-.footer__brand {
-  max-width: 340px;
+.footer__cta-kicker {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--slate-light);
+  margin-bottom: var(--space-3);
 }
 
-/* The KALM logo ships on its own #172A3B navy; round the corners so it reads
-   as an intentional brand block against the darker footer background. */
-.footer__brand img {
-  border-radius: var(--radius);
+.footer__cta-title {
+  font-family: var(--font-head);
+  font-size: clamp(1.35rem, 1.1rem + 1vw, 1.9rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--white) !important;
+  max-width: 640px;
+}
+
+.footer__cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* ---------- Link grid ---------- */
+.footer__grid {
+  display: grid;
+  gap: var(--space-7) var(--space-6);
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.footer__brand {
+  grid-column: 1 / -1;
+  max-width: 380px;
+}
+
+@media (min-width: 760px) {
+  .footer__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .footer__grid {
+    grid-template-columns: 1.3fr repeat(4, 1fr) 1.35fr;
+  }
+  .footer__brand {
+    grid-column: auto;
+  }
+}
+
+.footer__tagline {
+  margin-top: var(--space-5);
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.98rem;
+  color: var(--white) !important;
+  letter-spacing: -0.01em;
 }
 
 .footer__brand p {
   color: var(--text-on-dark-muted);
-  margin-top: var(--space-4);
-  font-size: 0.95rem;
+  margin-top: var(--space-3);
+  font-size: 0.92rem;
 }
 
 .footer__heading {
   color: var(--white);
   font-family: var(--font-body);
-  font-size: 0.82rem;
+  font-size: 0.74rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   margin-bottom: var(--space-4);
 }
@@ -49,7 +106,7 @@
 
 .footer__links a {
   color: var(--text-on-dark-muted);
-  font-size: 0.95rem;
+  font-size: 0.93rem;
   transition: color var(--transition);
 }
 
@@ -58,47 +115,31 @@
 }
 
 .footer__contact {
-  font-size: 0.95rem;
+  font-style: normal;
+  font-size: 0.93rem;
   line-height: 1.8;
 }
 
 .footer__contact a {
   color: var(--slate-light);
+  overflow-wrap: anywhere;
 }
 
 .footer__contact a:hover {
   color: var(--white);
 }
 
-.footer__partner {
-  display: flex;
-  align-items: center;
-  gap: var(--space-4);
-  margin-top: var(--space-5);
-  padding: var(--space-4);
-  background: var(--white);
-  border-radius: var(--radius);
-  width: fit-content;
-}
-
-.footer__partner-label {
-  font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  font-weight: 600;
-}
-
+/* ---------- Bottom bar ---------- */
 .footer__bottom {
   margin-top: var(--space-7);
   padding-top: var(--space-5);
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid var(--border-on-dark);
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-4) var(--space-6);
   align-items: center;
   justify-content: space-between;
-  font-size: 0.86rem;
+  font-size: 0.84rem;
 }
 
 .footer__legal {
@@ -118,7 +159,7 @@
 .footer__credit {
   margin-top: var(--space-5);
   text-align: center;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   letter-spacing: 0.04em;
   color: var(--text-on-dark-muted);
   opacity: 0.8;

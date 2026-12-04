@@ -5,6 +5,7 @@ import PageHeader from "../components/PageHeader";
 import Icon from "../components/Icon";
 import { TextField, TextArea } from "../components/fields";
 import { submitEnquiry, type SubmitResult } from "../lib/enquiries";
+import { useSpamGuard } from "../lib/useSpamGuard";
 import { SITE } from "../site";
 import "../components/Form.css";
 
@@ -13,7 +14,7 @@ const DOCS = [
   "Tax compliance information",
   "B-BBEE certificate or affidavit, where applicable",
   "Banking confirmation",
-  "Relevant licences or authorisations",
+  "Licences or authorisations, where held and relevant to the product",
 ];
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -29,6 +30,7 @@ export default function SupplierEnquiries() {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState<SubmitResult | null>(null);
+  const spam = useSpamGuard();
   const [submitError, setSubmitError] = useState<string | null>(null);
 
   const set = (k: keyof typeof form) => (v: string) => {
@@ -62,9 +64,13 @@ export default function SupplierEnquiries() {
     if (submitting || !validate()) return;
     setSubmitting(true);
     try {
-      const res = await submitEnquiry("supplier", form);
-      setResult(res);
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      const res = await submitEnquiry("supplier", { ...form, ...spam.meta() });
+      if (res.ok) {
+        setResult(res);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        setSubmitError(res.message);
+      }
     } catch {
       setSubmitError("Something went wrong. Please try again or email us.");
     } finally {
@@ -75,18 +81,18 @@ export default function SupplierEnquiries() {
   return (
     <>
       <Seo
-        title="Supplier Enquiries & Onboarding | KALM Group"
-        description="Procurement teams and businesses can enquire about supplier registration, onboarding and supporting documentation with KALM Group."
+        title="Supplier Onboarding | KALM Group"
+        description="Procurement teams onboarding KALM Group as a supplier can request company registration details and supporting documentation."
         path="/supplier-enquiries"
       />
 
       <PageHeader
-        eyebrow="Supplier enquiries"
-        title="For procurement teams and supplier onboarding."
-        intro="KALM Group engages with procurement departments and businesses interested in onboarding suppliers. Let us know what you need and we will respond with the information and documentation we can provide."
+        eyebrow="Supplier onboarding"
+        title="For procurement teams registering KALM as a supplier."
+        intro="If your organisation is onboarding KALM Group as a supplier of fuel, lubricants or commodities, tell us what you need and we will respond with the information and documentation we can provide. Mineral producers wanting to sell to KALM should use Enquiries instead."
         breadcrumbs={[
           { label: "Home", to: "/" },
-          { label: "Supplier Enquiries" },
+          { label: "Supplier Onboarding" },
         ]}
       />
 
@@ -137,9 +143,10 @@ export default function SupplierEnquiries() {
             <span className="eyebrow">Documentation</span>
             <h2>Documents we can provide</h2>
             <p>
-              Depending on your requirements, supporting documentation may
-              include the following. Let us know what you need as part of your
-              supplier onboarding and we will provide it on request.
+              Depending on your requirements and where applicable, supporting
+              documentation may include the following. Tell us what your
+              onboarding process requires and we will confirm what we can
+              provide.
             </p>
           </div>
           <ul className="stack" style={{ marginTop: "var(--space-6)" }}>
@@ -212,6 +219,7 @@ export default function SupplierEnquiries() {
                 noValidate
                 style={{ marginTop: "var(--space-6)" }}
               >
+                {spam.field}
                 <fieldset
                   className="form__section"
                   style={{ border: undefined }}

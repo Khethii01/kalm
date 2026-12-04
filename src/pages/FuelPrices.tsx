@@ -48,7 +48,7 @@ export default function FuelPrices() {
         eyebrow="Fuel prices"
         title="Diesel and petrol prices, updated every month."
         intro="The official diesel and petrol prices for South Africa, so you can see where the market stands before you request a quotation."
-        breadcrumbs={[{ label: "Home", to: "/" }, { label: "Fuel Prices" }]}
+        breadcrumbs={[{ label: "Home", to: "/" }, { label: "Fuel Supply Solutions", to: "/fuel-supply-solutions" }, { label: "Fuel Prices" }]}
       />
 
       <section className="section">
@@ -148,7 +148,7 @@ export default function FuelPrices() {
       <CtaBand
         title="Want a price for your operation?"
         text="Send us your grade, volume and delivery location and we will review your enquiry against the current schedule."
-        secondaryLabel="Fuel supply solutions"
+        secondaryLabel="Fuel Supply Solutions"
         secondaryTo="/fuel-supply-solutions"
       />
     </>

@@ -1,83 +1,48 @@
+import { useState } from "react";
+import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
 import PageHeader from "../components/PageHeader";
-import Icon from "../components/Icon";
-import CtaBand from "../components/CtaBand";
+import AppImage from "../components/AppImage";
+import CommodityEnquiryForm, { type Pathway } from "../components/CommodityEnquiryForm";
+import { COMMODITIES, STATUS_INFO, type CommodityStatus } from "../commodities";
 import { breadcrumbLd, serviceLd } from "../seo";
-import { SITE } from "../site";
+import "./CommodityTrading.css";
 
-/** The mined commodities KALM Group sources and trades. */
-const COMMODITIES = [
+const ROLES = [
   {
-    id: "chrome",
-    name: "Chrome concentrate",
-    body: "Chromite concentrate is the primary feed for ferrochrome, the alloy that gives stainless steel its corrosion resistance.",
+    title: "For producers",
+    text: "Mines, processors and established sellers looking for reliable, long-term offtake relationships with buyers who know what they need.",
   },
   {
-    id: "coal",
-    name: "Coal",
-    body: "Thermal and industrial coal used for energy, steam raising and process heat in industrial and manufacturing operations.",
+    title: "For buyers",
+    text: "Smelters, refiners, manufacturers and industrial users looking for verified supply that matches their specification.",
   },
   {
-    id: "copper",
-    name: "Copper",
-    body: "Copper concentrate and cathode for electrical, construction, energy and advanced manufacturing value chains.",
+    title: "For trading partners",
+    text: "Trading houses and intermediaries interested in co-operating on structured transactions in African commodities.",
   },
-  {
-    id: "manganese",
-    name: "Manganese",
-    body: "Manganese ore, an essential input for steelmaking and a growing raw material for battery and energy technologies.",
-  },
-] as const;
-
-const ACTIVITIES = [
-  {
-    icon: "pickaxe",
-    title: "Mined commodity procurement & trading",
-    body: "We source and purchase bulk industrial commodities, including chrome concentrate, coal, copper and manganese, as foundational raw inputs for our commercial portfolio.",
-  },
-  {
-    icon: "factory",
-    title: "Industrial application & trading",
-    body: "These raw commodities are used directly within our downstream operations, our industrial logistics supply chains and our bulk commodity trading activities.",
-  },
-  {
-    icon: "handshake",
-    title: "Value-chain relevance",
-    body: "We aim to establish formal off-take agreements, secure supply chain stability and connect directly with upstream producers, supporting African mineral beneficiation and intra-continental trade.",
-  },
-] as const;
-
-/** What a producer should send us so we can assess an off-take opportunity. */
-const PRODUCER_DETAILS = [
-  "Commodity and grade or specification",
-  "Recent assay or quality certificate",
-  "Available monthly volume",
-  "Mine or stockpile location",
-  "Collection point or delivery terms",
-  "Contract length you are looking for",
 ];
 
-const MAILTO = `mailto:${SITE.email}?subject=${encodeURIComponent(
-  "Commodity trading enquiry"
-)}`;
-
 export default function CommodityTrading() {
+  const [pathway, setPathway] = useState<Pathway>("supplier");
+
   return (
     <>
       <Seo
-        title="Commodity Trading | Chrome, Coal, Copper & Manganese | KALM Group"
-        description="KALM Group is a downstream buyer and trader of mined commodities in South Africa, sourcing chrome concentrate, coal, copper and manganese and seeking off-take agreements with upstream producers."
+        title="Commodity Trading | Chrome, Copper, Manganese & Coal | KALM Group"
+        description="KALM Group's Minerals & Metals division sources, markets and trades bulk mineral commodities: chrome concentrate, copper concentrate and cathodes, manganese ore, and thermal and industrial coal."
         path="/commodity-trading"
-        keywords="commodity trading South Africa, chrome concentrate buyer, coal buyer South Africa, manganese ore buyer, copper concentrate buyer, mineral off-take agreements, downstream industrial buyer"
+        image="/photos/open-pit-mine.jpg"
+        keywords="minerals and metals trading, chrome concentrate suppliers, copper trading Africa, manganese ore trading, bulk commodity sourcing, mining commodity supply, coal trading South Africa, African commodity trading company"
         jsonLd={[
           breadcrumbLd([
             { name: "Home", path: "/" },
             { name: "Commodity Trading", path: "/commodity-trading" },
           ]),
           serviceLd({
-            name: "Mined commodity procurement and trading",
+            name: "Minerals and metals trading",
             description:
-              "Procurement and trading of bulk industrial commodities, including chrome concentrate, coal, copper and manganese, through off-take agreements with upstream producers.",
+              "Sourcing, marketing and trading of bulk mineral commodities, including chrome concentrate, copper concentrate and cathodes, manganese ore, and thermal and industrial coal, connecting upstream producers with commercial and downstream buyers.",
             serviceType: "Commodity trading",
             area: "Africa",
           }),
@@ -85,132 +50,199 @@ export default function CommodityTrading() {
       />
 
       <PageHeader
-        eyebrow="Commodity trading"
-        title="A downstream buyer and trader of mined commodities."
-        intro="KALM Group acts directly as a downstream consumer and trader of mined materials. We source bulk industrial commodities from upstream producers for use in our operations, supply chains and trading activities."
-        breadcrumbs={[
-          { label: "Home", to: "/" },
-          { label: "Commodity Trading" },
-        ]}
-      />
+        eyebrow="Commodity Trading · Minerals & Metals"
+        title="Sourcing and trading Africa's bulk mineral commodities."
+        intro="KALM Group is expanding into the sourcing, marketing, trading and supply of bulk mineral commodities. We intend to facilitate structured transactions that connect upstream producers with commercial and downstream buyers."
+        breadcrumbs={[{ label: "Home", to: "/" }, { label: "Commodity Trading" }]}
+        image="/photos/open-pit-mine.jpg"
+      >
+        <a href="#enquiry" className="btn btn--on-dark btn--lg">
+          Submit a commodity enquiry
+        </a>
+        <a href="#commodities" className="btn btn--ghost-on-dark btn--lg">
+          View commodities
+        </a>
+      </PageHeader>
 
-      {/* What we do */}
+      {/* Role in the value chain */}
       <section className="section">
         <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">What we do</span>
-            <h2>Our place on the demand side of the mining value chain.</h2>
-          </div>
-          <div className="grid grid--3" style={{ marginTop: "var(--space-7)" }}>
-            {ACTIVITIES.map((a) => (
-              <div key={a.title} className="card">
-                <span className="card__icon">
-                  <Icon name={a.icon} />
-                </span>
-                <h3>{a.title}</h3>
-                <p>{a.body}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Commodities */}
-      <section className="section section--alt">
-        <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">Commodities</span>
-            <h2>The mined materials we buy and trade.</h2>
+          <div className="section-intro reveal">
+            <div>
+              <span className="eyebrow">Our role</span>
+              <h2>Connecting supply with demand.</h2>
+            </div>
             <p>
-              We focus on four bulk industrial commodities that feed steel,
-              energy, construction and manufacturing value chains.
+              We act as a commodity trading intermediary. We are not a mine
+              owner or an end user of these commodities. Our role is to match
+              qualified supply with genuine demand, and to structure and
+              coordinate the transaction between them.
             </p>
           </div>
-          <div className="grid grid--4" style={{ marginTop: "var(--space-7)" }}>
-            {COMMODITIES.map((c) => (
-              <div key={c.id} id={c.id} className="card">
-                <h3>{c.name}</h3>
-                <p>{c.body}</p>
+
+          <div className="roles reveal">
+            {ROLES.map((r) => (
+              <div key={r.title}>
+                <h3>{r.title}</h3>
+                <p>{r.text}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* For producers */}
-      <section className="section">
+      {/* Commodity status legend */}
+      <section className="section section--alt section--tight" id="commodities">
         <div className="container">
-          <div className="section-head" style={{ maxWidth: 720 }}>
-            <span className="eyebrow">For producers</span>
-            <h2>Looking for an off-take partner?</h2>
-            <p className="lead" style={{ marginTop: "var(--space-5)" }}>
-              We want to build long-term, formal off-take relationships with
-              mines and upstream producers. Tell us about your product and we
-              will review the opportunity.
-            </p>
+          <div className="status-legend reveal">
+            <div>
+              <span className="eyebrow">Where we stand</span>
+              <h2 className="status-legend__title">Commodity status</h2>
+              <p>
+                Each commodity below is labelled so that you can see where KALM
+                stands today.
+              </p>
+            </div>
+            <dl>
+              {(Object.keys(STATUS_INFO) as CommodityStatus[]).map((k) => (
+                <div key={k}>
+                  <dt>
+                    <span className={`tag ${STATUS_INFO[k].tagClass}`}>{STATUS_INFO[k].label}</span>
+                  </dt>
+                  <dd>{STATUS_INFO[k].description}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
-
-          <ul
-            className="grid grid--3"
-            style={{ gap: "var(--space-4)", marginTop: "var(--space-7)" }}
-            aria-label="Details to include in a producer enquiry"
-          >
-            {PRODUCER_DETAILS.map((d) => (
-              <li
-                key={d}
-                className="card"
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "var(--space-3)",
-                  padding: "var(--space-5)",
-                }}
-              >
-                <span
-                  style={{
-                    color: "var(--navy)",
-                    display: "inline-flex",
-                    flexShrink: 0,
-                  }}
-                >
-                  <Icon name="check" size={20} />
-                </span>
-                <span style={{ fontWeight: 600, color: "var(--navy)" }}>
-                  {d}
-                </span>
-              </li>
-            ))}
-          </ul>
-
-          <p
-            style={{
-              marginTop: "var(--space-7)",
-              padding: "var(--space-5)",
-              borderLeft: "3px solid var(--slate)",
-              background: "var(--cool-grey)",
-              borderRadius: "var(--radius)",
-              color: "var(--text-muted)",
-              fontSize: "0.98rem",
-            }}
-          >
-            Every purchase is subject to product specification and independent
-            assay, available volumes, logistics, compliance and due diligence
-            checks, and agreed commercial terms. We do not publish purchase
-            prices on this website. Send your details to{" "}
-            <a href={MAILTO} style={{ textDecoration: "underline" }}>
-              {SITE.email}
-            </a>
-            .
-          </p>
         </div>
       </section>
 
-      <CtaBand
-        title="Supplying chrome, coal, copper or manganese?"
-        text="Share your commodity, specification, volumes and location and we will come back to you about a potential off-take arrangement."
-        primaryLabel="Contact us"
-        primaryTo="/contact"
-      />
+      {/* Commodity sections */}
+      {COMMODITIES.map((c, i) => {
+        const s = STATUS_INFO[c.status];
+        return (
+          <section
+            key={c.id}
+            id={c.id}
+            className={`section commodity ${i % 2 ? "section--alt" : ""}`}
+            aria-labelledby={`${c.id}-title`}
+          >
+            <div className="container">
+              <div className={`split ${i % 2 ? "split--reverse" : ""}`}>
+                <div className="reveal">
+                  <AppImage className="media" src={c.photo} alt={c.alt} ratio="4 / 3" />
+                </div>
+                <div className="reveal">
+                  <div className="commodity__meta">
+                    <span className="index-num">{String(i + 1).padStart(2, "0")} / {String(COMMODITIES.length).padStart(2, "0")}</span>
+                    <span className={`tag ${s.tagClass}`}>{s.label}</span>
+                  </div>
+                  <h2 id={`${c.id}-title`}>{c.name}</h2>
+                  <p className="lead" style={{ marginTop: "var(--space-4)" }}>
+                    {c.summary}
+                  </p>
+                  <p style={{ marginTop: "var(--space-4)", color: "var(--text-muted)" }}>
+                    {c.overview}
+                  </p>
+                </div>
+              </div>
+
+              <div className="commodity__details reveal">
+                <div>
+                  <h3>Typical applications</h3>
+                  <ul>
+                    {c.applications.map((a) => (
+                      <li key={a}>{a}</li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <h3>Potential buyer markets</h3>
+                  <ul>
+                    {c.buyerMarkets.map((a) => (
+                      <li key={a}>{a}</li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <h3>Sourcing and procurement</h3>
+                  <p>{c.sourcing}</p>
+                </div>
+                <div>
+                  <h3>Specifications for an enquiry</h3>
+                  <ul>
+                    {c.specifications.map((a) => (
+                      <li key={a}>{a}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </section>
+        );
+      })}
+
+      {/* Other commodities + verification note */}
+      <section className="section section--dark section--tight">
+        <div className="container">
+          <div className="split split--wide-text">
+            <div className="reveal">
+              <span className="eyebrow">Other commodities</span>
+              <h2>Other commercially viable mineral commodities.</h2>
+            </div>
+            <div className="reveal">
+              <p>
+                Our initial focus is on the four commodities above. We will
+                consider other mineral commodities as opportunities develop,
+                where there is verifiable supply and genuine buyer demand.
+              </p>
+              <p style={{ marginTop: "var(--space-4)" }}>
+                All commodity opportunities are subject to product verification,
+                due diligence and contractual agreement. KALM does not publish
+                commodity prices, stock or available volumes.{" "}
+                <Link to="/our-approach" className="link-arrow">
+                  Our approach
+                </Link>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Enquiry form */}
+      <section className="section" id="enquiry" aria-labelledby="enquiry-title">
+        <div className="container">
+          <div className="enquiry-layout">
+            <div className="enquiry-layout__aside reveal">
+              <span className="eyebrow">Commodity enquiry</span>
+              <h2 id="enquiry-title">Tell us what you have, or what you need.</h2>
+              <p className="lead" style={{ marginTop: "var(--space-5)" }}>
+                Producers, buyers and trading partners can use this form.
+                Indicative details are enough to start.
+              </p>
+              <ul className="ruled" style={{ marginTop: "var(--space-6)" }}>
+                <li>
+                  <strong>What happens next</strong>
+                  <p>We review the enquiry and respond by email, usually with questions about specification, volumes or documentation.</p>
+                </li>
+                <li>
+                  <strong>Verification</strong>
+                  <p>We may ask for assay results, company registration and evidence of the right to sell, or a buyer's specification.</p>
+                </li>
+                <li>
+                  <strong>Bulk fuel instead?</strong>
+                  <p>
+                    Use the <Link to="/request-a-quote" style={{ textDecoration: "underline" }}>fuel quote form</Link>.
+                  </p>
+                </li>
+              </ul>
+            </div>
+            <div className="reveal">
+              <CommodityEnquiryForm pathway={pathway} onPathwayChange={setPathway} />
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

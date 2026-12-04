@@ -29,8 +29,11 @@ function KalmMark({ size = 36 }: { size?: number }) {
 
 type Variant = "on-dark" | "on-light";
 
+/** Width ÷ height of /logos/kalm-logo.png (1092 × 510). */
+const LOGO_RATIO = 1092 / 510;
+
 /**
- * Primary KALM brand lockup. Loads /logos/kalm-logo.jpg if present; otherwise
+ * Primary KALM brand lockup. Loads /logos/kalm-logo.png (transparent) if present; otherwise
  * renders an accessible mark + wordmark so the layout never looks broken.
  */
 export function KalmLogo({
@@ -44,50 +47,20 @@ export function KalmLogo({
   const wordColor = variant === "on-dark" ? "#ffffff" : "#172A3B";
 
   if (imgOk) {
-    // The supplied KALM logo is a square, stacked lockup (mark above the
-    // "KALM GROUP" wordmark) on its own deep-navy background with generous
-    // internal padding. We crop that padding away with an overflow box and a
-    // slight zoom so the lockup fills the space and the compressed edges fall
-    // outside the visible frame. The navy matches the header/footer, so it
-    // reads as a clean mark on dark; on light surfaces we keep a navy chip.
-    const CROP = 1.46; // zoom factor to trim the logo's built-in padding + edges
-    const boxH = height;
-    const boxW = Math.round(height * 1.9); // room for the stacked wordmark
-    const img = (
-      <span
-        aria-label="KALM Group"
-        role="img"
-        style={{
-          display: "block",
-          width: boxW,
-          height: boxH,
-          overflow: "hidden",
-          borderRadius: variant === "on-light" ? "var(--radius)" : 6,
-          border:
-            variant === "on-dark"
-              ? "1px solid rgba(255,255,255,0.08)"
-              : undefined,
-        }}
-      >
-        <img
-          src="/logos/kalm-logo.jpg"
-          alt="KALM Group"
-          style={{
-            width: `${CROP * 100}%`,
-            height: `${CROP * 100}%`,
-            objectFit: "contain",
-            // Center the cropped square within the wider box.
-            transform: "translate(-50%, -50%)",
-            position: "relative",
-            left: "50%",
-            top: "50%",
-          }}
-          onError={() => setImgOk(false)}
-          decoding="async"
-        />
-      </span>
+    // kalm-logo.png is the supplied logo with its navy background removed and
+    // cropped to the artwork, so it sits directly on the page with no box.
+    // The "GROUP" wordmark is white, so this version is for dark surfaces.
+    return (
+      <img
+        src="/logos/kalm-logo.png"
+        alt="KALM Group"
+        width={Math.round(height * LOGO_RATIO)}
+        height={height}
+        style={{ display: "block", height, width: "auto" }}
+        onError={() => setImgOk(false)}
+        decoding="async"
+      />
     );
-    return img;
   }
 
   return (

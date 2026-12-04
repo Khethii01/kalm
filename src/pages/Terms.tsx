@@ -8,7 +8,7 @@ export default function Terms() {
     <>
       <Seo
         title="Terms & Conditions | KALM Group"
-        description="Terms and conditions governing use of the KALM Group website and the submission of commercial fuel supply enquiries."
+        description="Terms and conditions governing use of the KALM Group website and the submission of commodity, fuel and partnership enquiries."
         path="/terms"
       />
 
@@ -42,7 +42,7 @@ export default function Terms() {
               </li>
               <li>
                 The content of this website is provided for general information
-                about our commercial fuel supply activities.
+                about our minerals and metals trading and energy and petroleum supply activities.
               </li>
             </ul>
 
@@ -53,13 +53,22 @@ export default function Terms() {
               responsible for the content of your submission.
             </p>
 
-            <h2>4. Quotation limitations</h2>
+            <h2>4. Quotations, offers and commodity enquiries</h2>
             <p>
               Any quotation, indication or response provided by {SITE.name} is
-              subject to fuel type, volume, delivery location, prevailing pricing,
-              product availability and agreed commercial terms. Submitting a
-              quotation request does not constitute an accepted order or a
-              guarantee of supply. No binding supply obligation arises unless and
+              subject to product type and specification, volume, delivery
+              location, prevailing pricing, product availability and agreed
+              commercial terms. Submitting an enquiry or quotation request does
+              not constitute an accepted order, an offer to buy or sell, or a
+              guarantee of supply.
+            </p>
+            <p>
+              Commodity opportunities are subject to product verification,
+              independent assay where applicable, due diligence on all
+              counterparties, regulatory requirements and a written contract.
+              Information on this website about commodities is general market
+              information and does not indicate that any product, volume or
+              grade is available from {SITE.name}. No binding supply obligation arises unless and
               until a separate written agreement is concluded.
             </p>
 

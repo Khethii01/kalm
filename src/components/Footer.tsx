@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
-import { NAV_LINKS, SITE } from "../site";
-import { KalmLogo, PumaLogo } from "./Logo";
+import { FOOTER_GROUPS, NAV_CTA, SITE } from "../site";
+import { KalmLogo } from "./Logo";
 import "./Footer.css";
 
 export default function Footer() {
@@ -9,42 +9,51 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="container">
+        {/* Closing call to action */}
+        <div className="footer__cta">
+          <div>
+            <span className="footer__cta-kicker">Commercial enquiries</span>
+            <p className="footer__cta-title">
+              Fuel buyers, producers and trading partners: start a
+              conversation with KALM Group.
+            </p>
+          </div>
+          <div className="footer__cta-actions">
+            <Link to={NAV_CTA.to} className="btn btn--on-dark">
+              {NAV_CTA.label}
+            </Link>
+            <a href={`mailto:${SITE.email}`} className="btn btn--ghost-on-dark">
+              {SITE.email}
+            </a>
+          </div>
+        </div>
+
         <div className="footer__grid">
           <div className="footer__brand">
-            <KalmLogo variant="on-dark" height={72} />
+            <KalmLogo variant="on-dark" height={54} />
+            <p className="footer__tagline">{SITE.tagline}</p>
             <p>
-              Commercial and bulk fuel supply enquiries for mining, transport,
-              construction and industrial businesses across {SITE.location}.
+              A South African registered company supplying bulk fuel and
+              lubricants, and developing minerals and metals trading.
             </p>
-
-            <div
-              className="footer__partner"
-              aria-label="Supply relationship with Puma Energy"
-            >
-              <span className="footer__partner-label">
-                In supply relationship with
-              </span>
-              <PumaLogo height={40} />
-            </div>
           </div>
 
-          <nav aria-label="Footer">
-            <h2 className="footer__heading">Explore</h2>
-            <ul className="footer__links">
-              {NAV_LINKS.map((link) => (
-                <li key={link.to}>
-                  <Link to={link.to}>{link.label}</Link>
-                </li>
-              ))}
-              <li>
-                <Link to="/request-a-quote">Request a Quote</Link>
-              </li>
-            </ul>
-          </nav>
+          {FOOTER_GROUPS.map((group) => (
+            <nav key={group.heading} aria-label={`Footer: ${group.heading}`}>
+              <h2 className="footer__heading">{group.heading}</h2>
+              <ul className="footer__links">
+                {group.links.map((link) => (
+                  <li key={link.to}>
+                    <Link to={link.to}>{link.label}</Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
 
           <div>
-            <h2 className="footer__heading">Company</h2>
-            <address className="footer__contact" style={{ fontStyle: "normal" }}>
+            <h2 className="footer__heading">Registered details</h2>
+            <address className="footer__contact">
               {SITE.name}
               <br />
               Reg. No. {SITE.registrationNumber}
@@ -52,10 +61,6 @@ export default function Footer() {
               {SITE.location}
               <br />
               <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
-              <br />
-              <a href={SITE.url} target="_blank" rel="noreferrer">
-                {SITE.domain}
-              </a>
             </address>
           </div>
         </div>

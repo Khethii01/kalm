@@ -1,0 +1,132 @@
+.stages {
+  margin-top: var(--space-8);
+  border-top: 1px solid var(--border-strong);
+}
+
+.stage {
+  display: grid;
+  gap: var(--space-4) var(--space-7);
+  padding-block: var(--space-7);
+  border-bottom: 1px solid var(--border-strong);
+}
+
+@media (min-width: 960px) {
+  .stage {
+    grid-template-columns: 5rem 1fr 1.1fr;
+    align-items: start;
+  }
+}
+
+.stage__num {
+  font-family: var(--font-head);
+  font-size: clamp(2rem, 1.6rem + 1.4vw, 2.8rem);
+  font-weight: 500;
+  line-height: 1;
+  color: var(--slate);
+  letter-spacing: -0.03em;
+}
+
+.stage__main h3 {
+  font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.7rem);
+  font-weight: 500;
+}
+
+.stage__main p {
+  margin-top: var(--space-3);
+  color: var(--text-muted);
+}
+
+.stage__detail {
+  padding: var(--space-5);
+  background: var(--paper);
+  border-radius: var(--radius-lg);
+}
+
+.stage__detail h4 {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+
+.stage__detail h4 + ul,
+.stage__detail h4 + p {
+  margin-top: var(--space-3);
+}
+
+.stage__detail ul + h4 {
+  margin-top: var(--space-5);
+}
+
+.stage__detail li,
+.stage__detail p {
+  font-size: 0.95rem;
+  color: var(--charcoal);
+}
+
+.stage__detail li {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.stage__detail li + li {
+  margin-top: var(--space-2);
+}
+
+.stage__detail li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.7em;
+  width: 5px;
+  height: 1px;
+  background: var(--slate);
+}
+
+.principles {
+  margin-top: var(--space-8);
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 720px) {
+  .principles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .principles {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.principles > div {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--border-on-dark);
+}
+
+.principles h3 {
+  margin-top: var(--space-3);
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.principles p {
+  margin-top: var(--space-3);
+  font-size: 0.95rem;
+}
+
+.approach-cta {
+  padding: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+}
+
+.approach-cta p {
+  margin: var(--space-3) 0 var(--space-6);
+  color: var(--text-muted);
+}

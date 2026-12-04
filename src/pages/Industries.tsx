@@ -1,99 +1,111 @@
 import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
 import PageHeader from "../components/PageHeader";
-import Icon from "../components/Icon";
-import CtaBand from "../components/CtaBand";
 import AppImage from "../components/AppImage";
-import { INDUSTRIES } from "../data";
-import { breadcrumbLd, faqLd, serviceLd, MINING_FAQ } from "../seo";
+import { SECTORS } from "../sectors";
+import { breadcrumbLd } from "../seo";
 import "./Industries.css";
 
 export default function Industries() {
   return (
     <>
       <Seo
-        title="Bulk Fuel Supply for Mining, Logistics & Industry | KALM Group"
-        description="Bulk diesel and commercial fuel supply enquiries for mining companies, mining contractors, transport fleets, construction, industrial operations and fuel retailers across South Africa."
+        title="Industries Served | Mining, Metals, Energy & Industry | KALM Group"
+        description="How KALM Group's minerals and metals trading and energy and petroleum supply serve mining and mineral processing, metals and metallurgy, manufacturing, energy, transport and logistics, construction and industrial operations."
         path="/industries"
-        keywords="bulk diesel supply South Africa, fuel supply for mining companies, mining contractor diesel supply, commercial fuel supplier South Africa, bulk fuel supply for logistics companies"
+        image="/photos/ore-rail.jpg"
+        keywords="mining commodity supply, minerals and metals trading, industrial fuel supply South Africa, commodity supply for smelters, African energy supply, bulk commodity sourcing"
         jsonLd={[
           breadcrumbLd([
             { name: "Home", path: "/" },
             { name: "Industries", path: "/industries" },
           ]),
-          serviceLd({
-            name: "Bulk fuel supply for mining and industry",
-            description:
-              "Commercial and bulk diesel fuel supply enquiries for mining operations, mining contractors, transport and logistics, construction, industrial operations, fuel retailers and agriculture in South Africa.",
-            serviceType: "Commercial and bulk fuel supply",
-          }),
-          faqLd(MINING_FAQ),
         ]}
       />
 
       <PageHeader
-        eyebrow="Industries we serve"
-        title="Commercial fuel for the operations that keep South Africa working."
-        intro="We speak directly to the businesses behind each enquiry. Explore how KALM Group approaches fuel supply across the sectors we focus on."
+        eyebrow="Industries served"
+        title="Serving the mining, metals and energy value chain."
+        intro="Our two divisions meet the same sectors from different directions: commodities that flow from producers to industry, and the energy that keeps those operations running."
         breadcrumbs={[{ label: "Home", to: "/" }, { label: "Industries" }]}
+        image="/photos/ore-rail.jpg"
+        imagePosition="center 30%"
       />
+
+      {/* Index */}
+      <nav className="section section--tight section--alt" aria-label="Industries on this page">
+        <div className="container">
+          <ul className="industry-index">
+            {SECTORS.map((s, i) => (
+              <li key={s.id}>
+                <a href={`#${s.id}`}>
+                  <span className="index-num">{String(i + 1).padStart(2, "0")}</span>
+                  {s.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </nav>
 
       <section className="section">
         <div className="container">
-          {INDUSTRIES.map((ind, i) => (
+          {SECTORS.map((s, i) => (
             <article
-              key={ind.id}
-              id={ind.id}
+              key={s.id}
+              id={s.id}
               className={`industry ${i % 2 ? "industry--reverse" : ""}`}
+              aria-labelledby={`${s.id}-title`}
             >
-              <AppImage
-                className="industry__media"
-                src={ind.photo}
-                alt={ind.alt}
-                ratio="4 / 3"
-              />
-              <div>
-                <span className="industry__badge">
-                  <Icon name={ind.icon} size={18} /> Sector
+              <AppImage className="industry__media reveal" src={s.photo} alt={s.alt} ratio="4 / 3" />
+              <div className="reveal">
+                <span className="index-num">
+                  {String(i + 1).padStart(2, "0")} / {String(SECTORS.length).padStart(2, "0")}
                 </span>
-                <h2>{ind.name}</h2>
-                <p>{ind.body}</p>
-                <Link
-                  to="/request-a-quote"
-                  className="btn btn--primary industry__cta"
-                >
-                  Request a quote for {ind.name.split(" ")[0]}
-                </Link>
+                <h2 id={`${s.id}-title`}>{s.name}</h2>
+                <p className="industry__summary">{s.summary}</p>
+                <dl className="industry__divisions">
+                  <div>
+                    <dt>
+                      <Link to="/commodity-trading">Commodity Trading</Link>
+                    </dt>
+                    <dd>{s.minerals}</dd>
+                  </div>
+                  <div>
+                    <dt>
+                      <Link to="/fuel-supply-solutions">Fuel Supply Solutions</Link>
+                    </dt>
+                    <dd>{s.energy}</dd>
+                  </div>
+                </dl>
               </div>
             </article>
           ))}
         </div>
       </section>
 
-      {/* FAQ — mirrors the FAQPage structured data for rich results */}
-      <section className="section section--alt">
+      <section className="section section--dark section--tight">
         <div className="container">
-          <div className="section-head section-head--center">
-            <span className="eyebrow">Frequently asked</span>
-            <h2>Bulk fuel supply for mining — common questions</h2>
-          </div>
-          <div className="faq" style={{ marginTop: "var(--space-7)" }}>
-            {MINING_FAQ.map((item) => (
-              <div className="faq__item" key={item.q}>
-                <h3>{item.q}</h3>
-                <p>{item.a}</p>
-              </div>
-            ))}
+          <div className="split split--wide-text">
+            <div className="reveal">
+              <h2>Operate in one of these sectors?</h2>
+              <p style={{ marginTop: "var(--space-4)" }}>
+                Tell us whether you are supplying commodities, buying them, or
+                need bulk fuel, and we will direct your enquiry to the right
+                team.
+              </p>
+            </div>
+            <div className="reveal" style={{ display: "flex", gap: "var(--space-4)", flexWrap: "wrap" }}>
+              <Link to="/enquiries" className="btn btn--on-dark btn--lg">
+                Make an enquiry
+              </Link>
+              <Link to="/request-a-quote" className="btn btn--ghost-on-dark btn--lg">
+                Bulk fuel quote
+              </Link>
+            </div>
           </div>
         </div>
       </section>
-
-      <CtaBand
-        title="Operate in a sector not listed here?"
-        text="If you have a genuine commercial fuel requirement, we are happy to hear from you."
-        secondaryLabel="Contact us"
-        secondaryTo="/contact"
-      />
     </>
   );
 }

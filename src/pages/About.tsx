@@ -1,227 +1,267 @@
 import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
 import PageHeader from "../components/PageHeader";
-import CtaBand from "../components/CtaBand";
-import Icon from "../components/Icon";
-import { PumaLogo } from "../components/Logo";
+import AppImage from "../components/AppImage";
 import { SITE } from "../site";
-import { INDUSTRIES } from "../data";
+import { breadcrumbLd } from "../seo";
+import "./About.css";
+
+const MODEL = [
+  {
+    title: "Fuel Supply & Lubricants",
+    text: "Bulk supply of diesel, petrol, industrial fuels and lubricants to commercial and industrial customers, supported by a strategic commercial relationship with Puma Energy.",
+    to: "/fuel-supply-solutions",
+  },
+  {
+    title: "Commodity Trading",
+    text: "Sourcing, marketing and trading bulk mineral commodities. KALM acts as an intermediary that connects qualified upstream supply with commercial and downstream buyers, and coordinates the transaction between them.",
+    to: "/commodity-trading",
+  },
+];
+
+const TODAY = {
+  existing: [
+    "Registered South African company",
+    "Commercial focus on bulk petroleum supply",
+    "Strategic commercial relationship with Puma Energy supporting fuel supply",
+    "Supply of the Puma lubricants range",
+  ],
+  developing: [
+    "Minerals and metals trading in chrome, copper, manganese and coal",
+    "Relationships with qualified producers and buyers",
+    "Logistics, inspection and finance partnerships for commodity transactions",
+    "Strategic supply relationships in the South African energy market",
+  ],
+};
+
+const RELATIONSHIPS = [
+  {
+    title: "Producers",
+    text: "Mines, processors and established sellers that can supply verified product consistently.",
+  },
+  {
+    title: "Buyers",
+    text: "Smelters, refiners, traders and manufacturers with defined commodity requirements.",
+  },
+  {
+    title: "Industrial customers",
+    text: "Mining, transport, construction and industrial operations that rely on dependable energy supply.",
+  },
+  {
+    title: "Logistics partners",
+    text: "Road, rail, port, shipping and inspection providers that move product from source to market.",
+  },
+];
 
 export default function About() {
   return (
     <>
       <Seo
-        title="About KALM Group | Commercial Fuel Supply Business"
-        description="KALM Group (Pty) Ltd is a South African business focused on commercial fuel supply opportunities, working with businesses to develop suitable, long-term supply relationships."
+        title="About KALM Group | African Commodity Trading & Strategic Supply"
+        description="KALM Group (Pty) Ltd is a South African registered company developing commercial opportunities across minerals and metals trading, and energy and petroleum supply."
         path="/about"
+        image="/photos/port-saldanha.jpg"
+        keywords="KALM Group, African commodity trading company, South African commodity trader, minerals and metals trading, energy supply South Africa"
+        jsonLd={[
+          breadcrumbLd([
+            { name: "Home", path: "/" },
+            { name: "About Us", path: "/about" },
+          ]),
+        ]}
       />
 
       <PageHeader
         eyebrow="About us"
-        title="A commercial fuel supply business built on clear relationships."
-        intro="KALM Group (Pty) Ltd is a South African business focused on commercial fuel supply opportunities. We engage with businesses to understand their fuel requirements, operating locations and purchasing needs, with the aim of developing suitable, long-term supply relationships."
+        title="An emerging African commodity trading and strategic supply company."
+        intro="KALM Group is a South African registered company developing commercial opportunities across commodity trading, energy and industrial supply."
         breadcrumbs={[{ label: "Home", to: "/" }, { label: "About Us" }]}
+        image="/photos/port-saldanha.jpg"
       />
 
-      {/* Introduction */}
+      {/* Overview */}
       <section className="section">
         <div className="container">
-          <div
-            style={{
-              display: "grid",
-              gap: "var(--space-8)",
-              gridTemplateColumns: "1fr",
-            }}
-            className="about-split"
-          >
-            <div className="section-head" style={{ maxWidth: 760 }}>
-              <span className="eyebrow">Our focus</span>
-              <h2>Understanding the requirement before anything else.</h2>
-              <p className="lead" style={{ marginTop: "var(--space-5)" }}>
-                We work with commercial customers to understand what they need,
-                where they operate and how they buy. That understanding is the
-                foundation for a supply relationship that holds up over time.
+          <div className="split split--wide-text">
+            <div className="reveal">
+              <span className="eyebrow">Company overview</span>
+              <h2>From energy supply to commodity trading.</h2>
+            </div>
+            <div className="reveal">
+              <p className="lead">
+                KALM began with a commercial focus on bulk petroleum supply for
+                mining, transport and industrial customers. We are now expanding
+                into the sourcing, marketing and trading of bulk mineral
+                commodities.
               </p>
               <p style={{ marginTop: "var(--space-4)", color: "var(--text-muted)" }}>
-                Our objective is straightforward: engage seriously with genuine
-                commercial fuel enquiries, be clear about what we can and cannot
-                confirm, and build supply relationships that are practical and
-                durable.
+                The two activities serve the same ecosystem. The operations that
+                consume fuel are the same mines, smelters and industrial
+                businesses that produce and buy mineral commodities. Building
+                both divisions lets us engage across that value chain.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Business focus & objectives + approach */}
-      <section className="section section--alt">
+      {/* Business model */}
+      <section className="section section--alt" aria-labelledby="model-title">
         <div className="container">
-          <div className="grid grid--3">
-            <div className="card">
-              <span className="card__icon">
-                <Icon name="fuel" />
-              </span>
-              <h3>Business focus &amp; objectives</h3>
-              <p>
-                Commercial and bulk fuel supply enquiries across mining,
-                transport, construction and industry — with the aim of
-                developing suitable, long-term supply relationships.
-              </p>
+          <div className="section-intro reveal">
+            <div>
+              <span className="eyebrow">Business model</span>
+              <h2 id="model-title">Two divisions.</h2>
             </div>
-            <div className="card">
-              <span className="card__icon">
-                <Icon name="handshake" />
-              </span>
-              <h3>Our approach to relationships</h3>
-              <p>
-                We listen first. By understanding operating locations, volumes
-                and purchasing needs, we can explore arrangements that genuinely
-                fit how a business runs.
-              </p>
+            <p>
+              In commodities, KALM is a trading intermediary: we do not own mines
+              or consume the commodities we trade. In energy, we supply fuel and
+              lubricants to commercial customers.
+            </p>
+          </div>
+          <div className="model reveal">
+            {MODEL.map((m, i) => (
+              <Link key={m.title} to={m.to} className="model__item">
+                <span className="index-num">DIVISION {String(i + 1).padStart(2, "0")}</span>
+                <h3>{m.title}</h3>
+                <p>{m.text}</p>
+                <span className="card__link">Learn more</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Where we are today */}
+      <section className="section" aria-labelledby="today-title">
+        <div className="container">
+          <div className="section-intro reveal">
+            <div>
+              <span className="eyebrow">Where we are today</span>
+              <h2 id="today-title">What is in place, and what we are building.</h2>
             </div>
-            <div className="card">
-              <span className="card__icon">
-                <Icon name="shield" />
-              </span>
-              <h3>Clear and honest</h3>
-              <p>
-                Quotations depend on fuel type, volume, location, prevailing
-                pricing, availability and agreed terms. We are transparent about
-                what still needs to be confirmed.
-              </p>
+            <p>
+              We are clear about the difference between our existing activities
+              and our planned expansion.
+            </p>
+          </div>
+          <div className="today reveal">
+            <div className="today__col">
+              <h3>
+                <span className="tag tag--active">In place</span>
+              </h3>
+              <ul>
+                {TODAY.existing.map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="today__col">
+              <h3>
+                <span className="tag tag--developing">Developing</span>
+              </h3>
+              <ul>
+                {TODAY.developing.map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Industries we aim to serve */}
-      <section className="section">
+      {/* Strategic direction + African focus */}
+      <section className="section section--dark" aria-labelledby="direction-title">
         <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">Who we aim to serve</span>
-            <h2>Industries at the centre of our commercial focus.</h2>
+          <div className="split">
+            <div className="reveal">
+              <span className="eyebrow">Strategic direction</span>
+              <h2 id="direction-title">Focused on Africa's resource economy.</h2>
+              <p className="lead" style={{ marginTop: "var(--space-5)" }}>
+                Southern Africa is a leading global source of chrome, manganese,
+                copper and coal. We want to help that supply reach regional and
+                international buyers through structured, verifiable transactions.
+              </p>
+              <p style={{ marginTop: "var(--space-4)" }}>
+                Our focus is on commodities with deep and established demand,
+                supporting intra-African trade, local beneficiation and access to
+                international markets.
+              </p>
+            </div>
+            <div className="reveal">
+              <AppImage
+                className="media"
+                src="/photos/ore-rail.jpg"
+                alt="Loaded ore trains and conveyors at a mine in the Northern Cape, South Africa."
+                ratio="4 / 3"
+              />
+            </div>
           </div>
-          <div
-            className="grid grid--2"
-            style={{ marginTop: "var(--space-6)" }}
-          >
-            {INDUSTRIES.map((ind) => (
-              <div
-                key={ind.id}
-                style={{
-                  display: "flex",
-                  gap: "var(--space-4)",
-                  alignItems: "flex-start",
-                  padding: "var(--space-4) 0",
-                  borderBottom: "1px solid var(--border)",
-                }}
-              >
-                <span className="card__icon" style={{ marginBottom: 0 }}>
-                  <Icon name={ind.icon} />
-                </span>
-                <div>
-                  <h3 style={{ fontSize: "1.15rem" }}>{ind.name}</h3>
-                  <p style={{ color: "var(--text-muted)", marginTop: 4 }}>
-                    {ind.short}
-                  </p>
-                </div>
+        </div>
+      </section>
+
+      {/* Philosophy + relationships */}
+      <section className="section" aria-labelledby="philosophy-title">
+        <div className="container">
+          <div className="section-intro reveal">
+            <div>
+              <span className="eyebrow">Commercial philosophy</span>
+              <h2 id="philosophy-title">Relationships before transactions.</h2>
+            </div>
+            <p>
+              Commodity trading depends on trust between people who may never
+              meet. We build it through verification, transparency and doing what
+              we say we will do.
+            </p>
+          </div>
+          <div className="relationships reveal">
+            {RELATIONSHIPS.map((r) => (
+              <div key={r.title}>
+                <h3>{r.title}</h3>
+                <p>{r.text}</p>
               </div>
             ))}
           </div>
-          <Link
-            to="/industries"
-            className="btn btn--secondary"
-            style={{ marginTop: "var(--space-6)" }}
-          >
-            See how we serve each industry
-          </Link>
         </div>
       </section>
 
-      {/* Puma relationship (detailed) */}
-      <section className="section section--alt">
-        <div className="container">
-          <div
-            style={{
-              display: "grid",
-              gap: "var(--space-7)",
-              gridTemplateColumns: "1fr",
-              alignItems: "center",
-            }}
-            className="puma-split"
-          >
-            <div>
-              <span className="eyebrow">Partnership</span>
-              <h2>A Supply Relationship with Puma Energy</h2>
-              <p className="lead" style={{ marginTop: "var(--space-5)" }}>
-                KALM Group engages with Puma Energy in support of commercial
-                fuel supply opportunities. We work with prospective customers to
-                understand their fuel requirements and explore suitable supply
-                arrangements.
-              </p>
-              <p style={{ marginTop: "var(--space-4)", color: "var(--text-muted)" }}>
-                KALM Group is an independent South African business. This
-                relationship supports our commercial fuel supply activities
-                within the scope of the permission provided by Puma Energy.
-              </p>
-            </div>
-            <div
-              style={{
-                background: "var(--white)",
-                border: "1px solid var(--border)",
-                borderRadius: "var(--radius-lg)",
-                padding: "var(--space-7)",
-                display: "flex",
-                justifyContent: "center",
-              }}
-            >
-              <PumaLogo height={96} />
-            </div>
-          </div>
+      {/* Vision */}
+      <section className="section section--alt" aria-labelledby="vision-title">
+        <div className="container container--narrow text-center reveal">
+          <span className="eyebrow" style={{ justifyContent: "center" }}>
+            Long-term vision
+          </span>
+          <h2 id="vision-title">
+            To become a trusted African partner connecting the continent's
+            resources and energy with the markets that need them.
+          </h2>
+          <p className="lead" style={{ marginTop: "var(--space-5)" }}>
+            We will grow deliberately, one verified relationship at a time.
+          </p>
         </div>
       </section>
 
-      {/* Company information */}
+      {/* Registered details */}
       <section className="section">
         <div className="container container--narrow">
           <div className="section-head section-head--center">
             <span className="eyebrow">Company information</span>
             <h2>Registered details</h2>
           </div>
-          <dl
-            style={{
-              marginTop: "var(--space-6)",
-              border: "1px solid var(--border)",
-              borderRadius: "var(--radius-lg)",
-              overflow: "hidden",
-            }}
-          >
+          <dl className="registered">
             {[
               ["Registered name", SITE.name],
               ["Registration number", SITE.registrationNumber],
+              ["Country of registration", SITE.location],
               ["Website", SITE.domain],
               ["Email", SITE.email],
-            ].map(([k, v], i) => (
-              <div
-                key={k}
-                style={{
-                  display: "grid",
-                  gridTemplateColumns: "minmax(160px, 1fr) 2fr",
-                  gap: "var(--space-4)",
-                  padding: "var(--space-4) var(--space-5)",
-                  background: i % 2 ? "var(--cool-grey)" : "var(--white)",
-                }}
-              >
-                <dt style={{ color: "var(--text-muted)", fontWeight: 600 }}>
-                  {k}
-                </dt>
+            ].map(([k, v]) => (
+              <div key={k}>
+                <dt>{k}</dt>
                 <dd>
                   {k === "Email" ? (
                     <a href={`mailto:${v}`}>{v}</a>
                   ) : k === "Website" ? (
-                    <a href={SITE.url} target="_blank" rel="noreferrer">
-                      {v}
-                    </a>
+                    <a href={SITE.url}>{v}</a>
                   ) : (
                     v
                   )}
@@ -229,10 +269,16 @@ export default function About() {
               </div>
             ))}
           </dl>
+          <div style={{ marginTop: "var(--space-7)", display: "flex", gap: "var(--space-4)", flexWrap: "wrap", justifyContent: "center" }}>
+            <Link to="/enquiries" className="btn btn--primary">
+              Make an enquiry
+            </Link>
+            <Link to="/contact" className="btn btn--secondary">
+              Contact us
+            </Link>
+          </div>
         </div>
       </section>
-
-      <CtaBand />
     </>
   );
 }

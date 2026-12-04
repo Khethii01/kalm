@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
-import { NAV_LINKS } from "../site";
+import { NAV_CTA, NAV_LINKS } from "../site";
 
 export default function NotFound() {
   return (
@@ -32,8 +32,8 @@ export default function NotFound() {
                 {l.label}
               </Link>
             ))}
-            <Link to="/request-a-quote" className="btn btn--on-dark">
-              Request a Quote
+            <Link to={NAV_CTA.to} className="btn btn--on-dark">
+              {NAV_CTA.label}
             </Link>
           </div>
         </div>

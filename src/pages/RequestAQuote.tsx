@@ -1,10 +1,11 @@
-import { useState, type FormEvent } from "react";
-import { Link } from "react-router-dom";
+import { useEffect, useState, type FormEvent } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import Seo from "../components/Seo";
 import PageHeader from "../components/PageHeader";
 import Icon from "../components/Icon";
 import { TextField, TextArea, SelectField, ChoiceGroup } from "../components/fields";
 import { submitEnquiry, type SubmitResult } from "../lib/enquiries";
+import { useSpamGuard } from "../lib/useSpamGuard";
 import { INDUSTRIES } from "../data";
 import { SITE } from "../site";
 import "../components/Form.css";
@@ -72,6 +73,17 @@ export default function RequestAQuote() {
   );
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState<SubmitResult | null>(null);
+  const spam = useSpamGuard();
+  const [params] = useSearchParams();
+
+  // Links such as /request-a-quote?product=lubricants preselect the product.
+  // Applied after mount so the pre-rendered HTML matches the first render.
+  useEffect(() => {
+    const p = params.get("product");
+    if (p && ["diesel", "petrol", "both", "lubricants", "other"].includes(p)) {
+      setForm((f) => (f.fuelType ? f : { ...f, fuelType: p }));
+    }
+  }, [params]);
   const [submitError, setSubmitError] = useState<string | null>(null);
 
   const set = (key: keyof FormState) => (value: string) => {
@@ -120,7 +132,7 @@ export default function RequestAQuote() {
 
     setSubmitting(true);
     try {
-      const res = await submitEnquiry("quote", form);
+      const res = await submitEnquiry("quote", { ...form, ...spam.meta() });
       if (res.ok) {
         setResult(res);
         window.scrollTo({ top: 0, behavior: "smooth" });
@@ -219,7 +231,8 @@ export default function RequestAQuote() {
         intro="Complete the form below. The more detail you provide, the more accurately we can review your enquiry. Fields marked with an asterisk are required."
         breadcrumbs={[
           { label: "Home", to: "/" },
-          { label: "Request a Quote" },
+          { label: "Fuel Supply Solutions", to: "/fuel-supply-solutions" },
+          { label: "Fuel Quote" },
         ]}
       />
 
@@ -236,6 +249,7 @@ export default function RequestAQuote() {
           )}
 
           <form className="form" onSubmit={onSubmit} noValidate>
+            {spam.field}
             {/* Contact information */}
             <fieldset className="form__section" style={{ border: undefined }}>
               <legend className="form__section-title">Contact information</legend>

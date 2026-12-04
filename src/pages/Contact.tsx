@@ -5,10 +5,14 @@ import PageHeader from "../components/PageHeader";
 import Icon from "../components/Icon";
 import { TextField, TextArea } from "../components/fields";
 import { submitEnquiry, type SubmitResult } from "../lib/enquiries";
+import { useSpamGuard } from "../lib/useSpamGuard";
+import { ENQUIRY_PATHS } from "../enquiryPaths";
 import { SITE } from "../site";
+import { breadcrumbLd } from "../seo";
 import "../components/Form.css";
+import "./Home.css";
 
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 export default function Contact() {
   const [form, setForm] = useState({
@@ -22,6 +26,7 @@ export default function Contact() {
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState<SubmitResult | null>(null);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const spam = useSpamGuard();
 
   const set = (k: keyof typeof form) => (v: string) => {
     setForm((f) => ({ ...f, [k]: v }));
@@ -49,11 +54,11 @@ export default function Contact() {
     if (submitting || !validate()) return;
     setSubmitting(true);
     try {
-      const res = await submitEnquiry("general", form);
-      setResult(res);
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      const res = await submitEnquiry("general", { ...form, ...spam.meta() });
+      if (res.ok) setResult(res);
+      else setSubmitError(res.message);
     } catch {
-      setSubmitError("Something went wrong. Please try again or email us.");
+      setSubmitError(`Something went wrong. Please try again or email us at ${SITE.email}.`);
     } finally {
       setSubmitting(false);
     }
@@ -62,36 +67,66 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contact KALM Group | Commercial Fuel Supply Enquiries"
-        description="Contact KALM Group (Pty) Ltd about commercial and bulk fuel supply enquiries. Email info@kalmafrica.co.za or send us a message."
+        title="Contact KALM Group | Commodity & Energy Enquiries"
+        description="Contact KALM Group (Pty) Ltd about commodity trading, mineral supply, commodity purchasing, bulk fuel or strategic partnerships. Email info@kalmafrica.co.za."
         path="/contact"
+        jsonLd={[
+          breadcrumbLd([
+            { name: "Home", path: "/" },
+            { name: "Contact", path: "/contact" },
+          ]),
+        ]}
       />
 
       <PageHeader
-        eyebrow="Contact us"
-        title="Let's talk about your fuel supply needs."
-        intro="Reach KALM Group with a general enquiry, or jump straight to a fuel quote or supplier enquiry."
+        eyebrow="Contact"
+        title="Talk to KALM Group."
+        intro="Use one of the dedicated enquiry routes below for the fastest response, or send us a general message."
         breadcrumbs={[{ label: "Home", to: "/" }, { label: "Contact" }]}
       />
+
+      {/* Enquiry routes */}
+      <section className="section section--alt section--tight" aria-labelledby="routes-title">
+        <div className="container">
+          <h2 id="routes-title" className="visually-hidden">
+            Enquiry routes
+          </h2>
+          <div className="paths" style={{ marginTop: 0 }}>
+            {ENQUIRY_PATHS.map((p) => (
+              <Link key={p.id} to={p.to} className="paths__item">
+                <h3>{p.title}</h3>
+                <p>{p.text}</p>
+                <span className="card__link">{p.cta}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <section className="section">
         <div className="container">
           <div
-            style={{
-              display: "grid",
-              gap: "var(--space-8)",
-              gridTemplateColumns: "1fr",
-            }}
+            style={{ display: "grid", gap: "var(--space-8)", gridTemplateColumns: "1fr" }}
             className="contact-grid"
           >
-            {/* Details + CTAs */}
+            {/* Details */}
             <div>
               <span className="eyebrow">Company details</span>
-              <h2 style={{ marginBottom: "var(--space-5)" }}>
-                {SITE.name}
-              </h2>
-              <ul className="stack" style={{ fontSize: "1.05rem" }}>
-                <li style={{ display: "flex", gap: "var(--space-3)" }}>
+              <h2 style={{ marginBottom: "var(--space-6)" }}>{SITE.name}</h2>
+              <ul className="ruled">
+                <li style={{ display: "flex", gap: "var(--space-4)" }}>
+                  <span style={{ color: "var(--slate)" }}>
+                    <Icon name="mail" size={20} />
+                  </span>
+                  <span>
+                    <strong>Email</strong>
+                    <br />
+                    <a href={`mailto:${SITE.email}`} style={{ textDecoration: "underline" }}>
+                      {SITE.email}
+                    </a>
+                  </span>
+                </li>
+                <li style={{ display: "flex", gap: "var(--space-4)" }}>
                   <span style={{ color: "var(--slate)" }}>
                     <Icon name="shield" size={20} />
                   </span>
@@ -101,167 +136,119 @@ export default function Contact() {
                     {SITE.registrationNumber}
                   </span>
                 </li>
-                <li style={{ display: "flex", gap: "var(--space-3)" }}>
-                  <span style={{ color: "var(--slate)" }}>
-                    <Icon name="mail" size={20} />
-                  </span>
-                  <span>
-                    <strong>Email</strong>
-                    <br />
-                    <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
-                  </span>
-                </li>
-                <li style={{ display: "flex", gap: "var(--space-3)" }}>
-                  <span style={{ color: "var(--slate)" }}>
-                    <Icon name="arrow" size={20} />
-                  </span>
-                  <span>
-                    <strong>Website</strong>
-                    <br />
-                    <a href={SITE.url} target="_blank" rel="noreferrer">
-                      {SITE.url}
-                    </a>
-                  </span>
-                </li>
-                <li style={{ display: "flex", gap: "var(--space-3)" }}>
+                <li style={{ display: "flex", gap: "var(--space-4)" }}>
                   <span style={{ color: "var(--slate)" }}>
                     <Icon name="building" size={20} />
                   </span>
                   <span>
-                    <strong>Location</strong>
+                    <strong>Country of registration</strong>
                     <br />
                     {SITE.location}
                   </span>
                 </li>
               </ul>
-
-              <div
-                className="grid grid--2"
-                style={{ marginTop: "var(--space-7)" }}
-              >
-                <Link to="/request-a-quote" className="btn btn--primary">
-                  Request a Fuel Quote
-                </Link>
-                <Link to="/supplier-enquiries" className="btn btn--secondary">
-                  Supplier Enquiries
-                </Link>
-              </div>
+              <p className="note" style={{ marginTop: "var(--space-6)" }}>
+                Procurement teams registering KALM as a supplier can use{" "}
+                <Link to="/supplier-enquiries">supplier onboarding</Link>.
+              </p>
             </div>
 
             {/* Form */}
             <div>
               {result ? (
-                <div className="form-success">
+                <div className="form-success" role="status" aria-live="polite">
                   <span className="form-success__icon">
                     <Icon name="check" size={30} />
                   </span>
                   <h3>Message received</h3>
-                  <p
-                    style={{
-                      marginTop: "var(--space-3)",
-                      color: "var(--text-muted)",
-                    }}
-                  >
+                  <p style={{ marginTop: "var(--space-3)", color: "var(--text-muted)" }}>
                     {result.channel === "api"
-                      ? "Thank you for contacting KALM Group. We will respond as soon as we can."
+                      ? "Thank you for contacting KALM Group. We will respond by email."
                       : result.message}
                   </p>
                   {result.reference && (
                     <p style={{ marginTop: "var(--space-3)" }}>
-                      Reference:{" "}
-                      <strong style={{ color: "var(--navy)" }}>
-                        {result.reference}
-                      </strong>
+                      Reference: <strong style={{ color: "var(--ink)" }}>{result.reference}</strong>
                     </p>
                   )}
                 </div>
               ) : (
-                <>
+                <form className="form" onSubmit={onSubmit} noValidate>
+                  {spam.field}
                   {submitError && (
-                    <div
-                      className="form__banner form__banner--error"
-                      role="alert"
-                      style={{ marginBottom: "var(--space-5)" }}
-                    >
+                    <div className="form__banner form__banner--error" role="alert">
                       {submitError}
                     </div>
                   )}
-                  <form className="form" onSubmit={onSubmit} noValidate>
-                    <fieldset
-                      className="form__section"
-                      style={{ border: undefined }}
-                    >
-                      <legend className="form__section-title">
-                        General enquiry
-                      </legend>
-                      <p className="form__section-hint">
-                        Send us a message and we will get back to you.
-                      </p>
-                      <div className="form__grid form__grid--2">
-                        <TextField
-                          id="name"
-                          label="Your name"
-                          required
-                          value={form.name}
-                          onChange={set("name")}
-                          error={errors.name}
-                          autoComplete="name"
-                        />
-                        <TextField
-                          id="company"
-                          label="Company"
-                          optional
-                          value={form.company}
-                          onChange={set("company")}
-                          autoComplete="organization"
-                        />
-                        <TextField
-                          id="email"
-                          label="Email"
-                          type="email"
-                          required
-                          value={form.email}
-                          onChange={set("email")}
-                          error={errors.email}
-                          autoComplete="email"
-                          inputMode="email"
-                        />
-                        <TextField
-                          id="phone"
-                          label="Telephone number"
-                          type="tel"
-                          optional
-                          value={form.phone}
-                          onChange={set("phone")}
-                          autoComplete="tel"
-                          inputMode="tel"
-                        />
-                      </div>
-                      <div style={{ marginTop: "var(--space-4)" }}>
-                        <TextArea
-                          id="message"
-                          label="Message"
-                          required
-                          value={form.message}
-                          onChange={set("message")}
-                          error={errors.message}
-                        />
-                      </div>
-                    </fieldset>
-                    <button
-                      type="submit"
-                      className="btn btn--primary btn--lg btn--block"
-                      disabled={submitting}
-                      aria-busy={submitting}
-                    >
-                      {submitting ? "Sending…" : "Send message"}
-                    </button>
-                    <p className="form__footnote">
-                      Prefer email? Write to{" "}
-                      <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+                  <fieldset className="form__section">
+                    <legend className="form__section-title">General enquiry</legend>
+                    <p className="form__section-hint">
+                      For anything that does not fit an enquiry route above.
                     </p>
-                  </form>
-                </>
+                    <div className="form__grid form__grid--2">
+                      <TextField
+                        id="name"
+                        label="Your name"
+                        required
+                        value={form.name}
+                        onChange={set("name")}
+                        error={errors.name}
+                        autoComplete="name"
+                      />
+                      <TextField
+                        id="company"
+                        label="Company"
+                        optional
+                        value={form.company}
+                        onChange={set("company")}
+                        autoComplete="organization"
+                      />
+                      <TextField
+                        id="email"
+                        label="Email"
+                        type="email"
+                        required
+                        value={form.email}
+                        onChange={set("email")}
+                        error={errors.email}
+                        autoComplete="email"
+                        inputMode="email"
+                      />
+                      <TextField
+                        id="phone"
+                        label="Telephone number"
+                        type="tel"
+                        optional
+                        value={form.phone}
+                        onChange={set("phone")}
+                        autoComplete="tel"
+                        inputMode="tel"
+                      />
+                    </div>
+                    <div style={{ marginTop: "var(--space-4)" }}>
+                      <TextArea
+                        id="message"
+                        label="Message"
+                        required
+                        value={form.message}
+                        onChange={set("message")}
+                        error={errors.message}
+                      />
+                    </div>
+                  </fieldset>
+                  <button
+                    type="submit"
+                    className="btn btn--primary btn--lg btn--block"
+                    disabled={submitting}
+                    aria-busy={submitting}
+                  >
+                    {submitting ? "Sending…" : "Send message"}
+                  </button>
+                  <p className="form__footnote">
+                    Your details are used only to respond to your enquiry. See our{" "}
+                    <Link to="/privacy-policy">Privacy Policy</Link>.
+                  </p>
+                </form>
               )}
             </div>
           </div>

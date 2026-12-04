@@ -33,7 +33,7 @@ export default function Lubricants() {
         eyebrow="Lubricants"
         title="The full Puma lubricants range, supplied by KALM Group."
         intro="Beyond fuel, KALM Group supplies Puma lubricants for mining, transport, construction, industrial, marine and power-generation applications. Tell us your equipment and application and we will help you select the right product and provide a quote."
-        breadcrumbs={[{ label: "Home", to: "/" }, { label: "Lubricants" }]}
+        breadcrumbs={[{ label: "Home", to: "/" }, { label: "Fuel Supply Solutions", to: "/fuel-supply-solutions" }, { label: "Lubricants" }]}
       />
 
       {/* Puma lubricants intro */}
@@ -107,7 +107,7 @@ export default function Lubricants() {
                     </span>
                     <h3>{c.name}</h3>
                     <p>{c.summary}</p>
-                    <Link to="/request-a-quote" className="card__link">
+                    <Link to="/request-a-quote?product=lubricants" className="card__link">
                       Enquire about this range
                     </Link>
                   </div>
@@ -142,7 +142,8 @@ export default function Lubricants() {
       <CtaBand
         title="Need the right lubricant for your equipment?"
         text="Share your application, equipment and volumes and we will help you select the correct Puma product and provide a quote."
-        primaryLabel="Request a Quote"
+        primaryLabel="Request a lubricants quote"
+        primaryTo="/request-a-quote?product=lubricants"
         secondaryLabel="Contact us"
         secondaryTo="/contact"
       />

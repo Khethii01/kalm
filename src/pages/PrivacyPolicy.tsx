@@ -44,6 +44,11 @@ export default function PrivacyPolicy() {
                 Details of your fuel supply requirement, such as fuel type,
                 estimated volume, delivery location and frequency.
               </li>
+              <li>
+                Details of a commodity or partnership enquiry, such as your
+                country, the commodity, indicative volumes, product
+                specifications and loading or delivery location.
+              </li>
               <li>Any additional information you choose to include in a message.</li>
             </ul>
             <p>
@@ -54,8 +59,9 @@ export default function PrivacyPolicy() {
             <h2>3. Why we collect it</h2>
             <p>We process the information you provide in order to:</p>
             <ul>
-              <li>Respond to your enquiry and review your fuel supply requirement.</li>
-              <li>Prepare and discuss potential commercial supply arrangements.</li>
+              <li>Respond to your enquiry and review your fuel, commodity or partnership requirement.</li>
+              <li>Prepare and discuss potential commercial supply, trading or partnership arrangements.</li>
+              <li>Carry out due diligence and counterparty checks where a transaction is pursued.</li>
               <li>Communicate with you about your enquiry.</li>
               <li>Maintain records of enquiries for legitimate business purposes.</li>
             </ul>
