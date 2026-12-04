@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8" />
+<title>KALM Group — Business Overview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 0; }
+
+  :root {
+    --navy: #172A3B;
+    --navy-900: #0f1d28;
+    --navy-700: #22384a;
+    --slate: #8998A7;
+    --slate-light: #aab6c2;
+    --white: #ffffff;
+    --cool: #f3f5f7;
+    --cool-200: #e6eaee;
+    --charcoal: #26323d;
+    --muted: #5a6872;
+    --puma-red: #e2231a;
+    --puma-green: #008542;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  body {
+    font-family: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--charcoal);
+    font-size: 10.5pt;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    color: var(--navy);
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+    font-weight: 600;
+  }
+
+  .page {
+    position: relative;
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    page-break-after: always;
+    background: var(--white);
+  }
+  .page:last-child { page-break-after: auto; }
+
+  .pad { padding: 20mm 18mm; }
+
+  /* ---------- Shared bits ---------- */
+  .eyebrow {
+    font-size: 8pt; font-weight: 700; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--slate);
+  }
+  .accent-bar {
+    display: inline-flex; gap: 4px; vertical-align: middle; margin-left: 8px;
+  }
+  .accent-bar span { width: 16px; height: 4px; border-radius: 2px; display:inline-block; }
+  .bar-navy { background: var(--navy); }
+  .bar-red { background: var(--puma-red); }
+  .bar-green { background: var(--puma-green); }
+
+  .footer {
+    position: absolute; bottom: 10mm; left: 18mm; right: 18mm;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 7.5pt; color: var(--slate); letter-spacing: 0.04em;
+    border-top: 1px solid var(--cool-200); padding-top: 4mm;
+  }
+  .footer .dots span { display:inline-block; width:7px; height:7px; border-radius:50%; margin-left:3px; }
+
+  .logo-badge {
+    display: inline-block; background: var(--navy); border-radius: 6px;
+    padding: 6px; line-height: 0;
+  }
+  .logo-badge img { height: 46px; display:block; border-radius: 3px; }
+
+  /* =======================================================
+     COVER
+  ======================================================= */
+  .cover {
+    background:
+      linear-gradient(180deg, rgba(15,29,40,0.55) 0%, rgba(15,29,40,0.92) 70%, rgba(15,29,40,0.98) 100%),
+      url("__HERO__");
+    background-size: cover; background-position: center;
+    color: var(--white);
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .cover .pad { height: 100%; display:flex; flex-direction:column; }
+  .cover__top { display:flex; justify-content: space-between; align-items: flex-start; }
+  .cover .logo-badge { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); }
+  .cover__partner { text-align: right; font-size: 7.5pt; color: var(--slate-light); letter-spacing: .1em; text-transform: uppercase; }
+  .cover__partner .chip { background:#fff; border-radius:6px; padding:6px 8px; display:inline-block; margin-top:6px; }
+  .cover__partner .chip img { height: 34px; display:block; }
+
+  .cover__mid { margin-top: auto; }
+  .cover__eyebrow { color: var(--slate-light); font-size: 9pt; letter-spacing: .22em; text-transform: uppercase; font-weight:700; }
+  .cover h1 { color: #fff; font-size: 40pt; margin: 10mm 0 6mm; max-width: 150mm; }
+  .cover__sub { color: var(--slate-light); font-size: 12pt; max-width: 135mm; line-height:1.5; }
+  .cover__rule { height:4px; width:70mm; margin-top:10mm; border-radius:2px;
+    background: linear-gradient(90deg, var(--slate) 0 60%, var(--puma-red) 60% 80%, var(--puma-green) 80% 100%); }
+  .cover__foot { margin-top: 12mm; display:flex; gap: 14mm; font-size: 8.5pt; color: var(--slate-light); }
+  .cover__foot b { color:#fff; display:block; font-family:"Fraunces",serif; font-size: 11pt; font-weight:600; }
+
+  /* =======================================================
+     CONTENT PAGES
+  ======================================================= */
+  .section-title { font-size: 22pt; margin-top: 2mm; }
+  .lead { font-size: 11.5pt; color: var(--muted); margin-top: 5mm; line-height:1.6; }
+  p + p { margin-top: 3mm; }
+  .body p { color: var(--charcoal); }
+  .muted { color: var(--muted); }
+
+  .divider { height:1px; background: var(--cool-200); margin: 7mm 0; border:0; }
+
+  /* value chain band */
+  .chain { display:flex; gap: 5mm; margin-top: 7mm; }
+  .chain__step {
+    flex:1; border:1px solid var(--cool-200); border-radius: 10px; padding: 6mm;
+    background: var(--cool);
+  }
+  .chain__step.is-active { background: var(--navy); color:#fff; border-color: var(--navy); }
+  .chain__step.is-active h4 { color:#fff; }
+  .chain__step h4 { font-size: 12pt; margin-bottom: 2mm; }
+  .chain__step p { font-size: 8.5pt; color: var(--muted); }
+  .chain__step.is-active p { color: var(--slate-light); }
+  .chain__tag { font-size: 7pt; letter-spacing:.14em; text-transform:uppercase; color: var(--slate); font-weight:700; }
+  .chain__step.is-active .chain__tag { color: var(--slate-light); }
+
+  /* two-col */
+  .cols { display:flex; gap: 10mm; }
+  .cols > * { flex:1; }
+
+  /* cards grid */
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 7mm; }
+  .card {
+    border:1px solid var(--cool-200); border-radius: 10px; padding: 6mm;
+    position: relative; overflow: hidden;
+  }
+  .card::before { content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background: var(--navy); }
+  .card h4 { font-size: 12.5pt; margin-bottom: 2mm; }
+  .card p { font-size: 9pt; color: var(--muted); }
+  .card .num { font-family:"Fraunces",serif; font-size: 10pt; color: var(--slate); font-weight:600; }
+
+  /* offering split */
+  .offer { display:flex; gap: 7mm; margin-top: 7mm; }
+  .offer__col { flex:1; border-radius: 12px; overflow:hidden; border:1px solid var(--cool-200); }
+  .offer__img { height: 48mm; background-size:cover; background-position:center; }
+  .offer__body { padding: 6mm; }
+  .offer__body h3 { font-size: 15pt; }
+  .offer__body ul { margin-top: 4mm; list-style:none; }
+  .offer__body li { font-size: 9pt; color: var(--muted); padding-left: 7mm; position:relative; margin-bottom: 2mm; }
+  .offer__body li::before { content:"›"; position:absolute; left:2mm; color: var(--navy); font-weight:700; }
+
+  /* industries list */
+  .ind { display:grid; grid-template-columns: 1fr 1fr; gap: 5mm 10mm; margin-top: 7mm; }
+  .ind__item { display:flex; gap: 4mm; align-items:flex-start; padding-bottom: 4mm; border-bottom:1px solid var(--cool-200); }
+  .ind__dot { flex:none; width: 10mm; height: 10mm; border-radius: 8px; background: var(--navy); color:#fff;
+    display:flex; align-items:center; justify-content:center; font-family:"Fraunces",serif; font-weight:600; font-size: 12pt; }
+  .ind__item h4 { font-size: 11pt; }
+  .ind__item p { font-size: 8.3pt; color: var(--muted); margin-top:1mm; }
+
+  /* process steps */
+  .steps { display:flex; gap: 5mm; margin-top: 8mm; }
+  .step { flex:1; text-align:left; }
+  .step__n { width: 12mm; height:12mm; border-radius:50%; background: var(--navy); color:#fff;
+    display:flex; align-items:center; justify-content:center; font-family:"Fraunces",serif; font-size: 14pt; font-weight:600; margin-bottom: 4mm; }
+  .step h4 { font-size: 11pt; margin-bottom:2mm; }
+  .step p { font-size: 8.3pt; color: var(--muted); }
+
+  /* dark partnership page */
+  .dark { background: var(--navy); color: var(--white); }
+  .dark h1,.dark h2,.dark h3,.dark h4 { color:#fff; }
+  .dark .eyebrow { color: var(--slate-light); }
+  .dark p { color: var(--slate-light); }
+  .dark .footer { color: var(--slate-light); border-top-color: rgba(255,255,255,0.12); }
+  .puma-panel { background:#fff; border-radius: 12px; padding: 10mm; display:flex; justify-content:center; align-items:center; }
+  .puma-panel img { height: 40mm; }
+  .pill { display:inline-block; border:1px solid rgba(255,255,255,0.2); border-radius: 999px; padding: 2mm 5mm; font-size: 8pt; letter-spacing:.08em; text-transform:uppercase; color: var(--slate-light); }
+  .pill.red { border-color: rgba(226,35,26,0.6); color:#ffb3ae; }
+  .pill.green { border-color: rgba(0,133,66,0.6); color:#8fe0b4; }
+
+  /* stat row */
+  .stats { display:flex; gap: 6mm; margin-top: 8mm; }
+  .stat { flex:1; border:1px solid rgba(255,255,255,0.12); border-radius: 10px; padding: 6mm; }
+  .stat b { font-family:"Fraunces",serif; font-size: 20pt; color:#fff; display:block; }
+  .stat span { font-size: 8.3pt; color: var(--slate-light); }
+
+  /* contact page */
+  .contact-card { border:1px solid var(--cool-200); border-radius: 12px; overflow:hidden; margin-top: 8mm; }
+  .contact-card__head { background: var(--navy); color:#fff; padding: 7mm; }
+  .contact-card__head h3 { color:#fff; font-size: 16pt; }
+  .contact-row { display:flex; padding: 5mm 7mm; border-bottom:1px solid var(--cool-200); }
+  .contact-row:last-child { border-bottom:0; }
+  .contact-row .k { width: 55mm; color: var(--slate); font-weight:600; font-size: 9pt; text-transform:uppercase; letter-spacing:.06em; }
+  .contact-row .v { flex:1; font-size: 10.5pt; color: var(--charcoal); }
+  .cta-band { margin-top: 10mm; background: var(--navy); border-radius:12px; padding: 9mm; color:#fff; }
+  .cta-band h3 { color:#fff; font-size: 16pt; }
+  .cta-band p { color: var(--slate-light); margin-top:3mm; font-size: 10pt; }
+
+  .disclaimer { font-size: 7.5pt; color: var(--slate); margin-top: 8mm; line-height:1.5; }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 — COVER ============ -->
+<section class="page cover">
+  <div class="pad">
+    <div class="cover__top">
+      <div class="logo-badge"><img src="__KALM__" alt="KALM Group" /></div>
+      <div class="cover__partner">
+        In supply relationship with
+        <span class="chip"><img src="__PUMA__" alt="Puma Energy" /></span>
+      </div>
+    </div>
+
+    <div class="cover__mid">
+      <div class="cover__eyebrow">Business Overview</div>
+      <h1>Commercial Fuel &amp; Lubricants. Built Around Your Business.</h1>
+      <div class="cover__sub">
+        KALM Group (Pty) Ltd is a South African commercial fuel and lubricants
+        supplier, working with mining, transport, construction and industrial
+        businesses — backed by a supply relationship with Puma Energy.
+      </div>
+      <div class="cover__rule"></div>
+      <div class="cover__foot">
+        <div><b>kalmafrica.co.za</b>Website</div>
+        <div><b>info@kalmafrica.co.za</b>General enquiries</div>
+        <div><b>South Africa</b>Area served</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 2 — WHO WE ARE ============ -->
+<section class="page">
+  <div class="pad">
+    <div class="eyebrow">Who we are<span class="accent-bar"><span class="bar-navy"></span><span class="bar-red"></span><span class="bar-green"></span></span></div>
+    <h2 class="section-title">A South African commercial fuel &amp; lubricants supplier.</h2>
+    <p class="lead">
+      KALM Group (Pty) Ltd engages with businesses to understand their fuel and
+      lubricant requirements, operating locations and purchasing needs — with the
+      aim of developing suitable, long-term supply relationships.
+    </p>
+
+    <div class="body" style="margin-top:6mm;">
+      <p class="muted">
+        We are a <b style="color:var(--charcoal)">downstream</b> business: we don't
+        drill wells or refine crude. Our work is in commercial supply and
+        distribution — getting the right product to the right operation, reliably,
+        and owning the customer relationship that sits at the end of the value chain.
+      </p>
+    </div>
+
+    <div class="chain">
+      <div class="chain__step">
+        <div class="chain__tag">Upstream</div>
+        <h4>Exploration &amp; production</h4>
+        <p>Finding and extracting crude oil and gas.</p>
+      </div>
+      <div class="chain__step">
+        <div class="chain__tag">Midstream</div>
+        <h4>Transport &amp; storage</h4>
+        <p>Moving and storing product via pipeline, rail, road and sea.</p>
+      </div>
+      <div class="chain__step is-active">
+        <div class="chain__tag">Downstream — our focus</div>
+        <h4>Distribution &amp; supply</h4>
+        <p>Supplying fuel and lubricants to commercial customers. This is where KALM operates.</p>
+      </div>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="cols">
+      <div>
+        <h3 style="font-size:14pt;">Our approach</h3>
+        <p class="muted" style="font-size:9.5pt; margin-top:3mm;">
+          We listen first. By understanding operating locations, volumes and
+          purchasing needs, we explore arrangements that genuinely fit how a
+          business runs — then we are clear about what we can confirm and what
+          depends on availability and agreed terms.
+        </p>
+      </div>
+      <div>
+        <h3 style="font-size:14pt;">Company information</h3>
+        <p class="muted" style="font-size:9.5pt; margin-top:3mm; line-height:1.9;">
+          <b style="color:var(--charcoal)">Registered name:</b> KALM Group (Pty) Ltd<br/>
+          <b style="color:var(--charcoal)">Registration no.:</b> 2026 / 160149 / 07<br/>
+          <b style="color:var(--charcoal)">Website:</b> kalmafrica.co.za<br/>
+          <b style="color:var(--charcoal)">Email:</b> info@kalmafrica.co.za<br/>
+          <b style="color:var(--charcoal)">Location:</b> South Africa
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>KALM GROUP (PTY) LTD · BUSINESS OVERVIEW</span>
+    <span class="dots">Reg. 2026/160149/07 <span style="background:var(--navy)"></span><span style="background:var(--puma-red)"></span><span style="background:var(--puma-green)"></span></span>
+  </div>
+</section>
+
+<!-- ============ PAGE 3 — WHAT WE SUPPLY ============ -->
+<section class="page">
+  <div class="pad">
+    <div class="eyebrow">What we supply<span class="accent-bar"><span class="bar-navy"></span><span class="bar-red"></span><span class="bar-green"></span></span></div>
+    <h2 class="section-title">Two core offerings, one reliable partner.</h2>
+    <p class="lead">From bulk diesel to the full Puma lubricants range, we supply the products that keep commercial operations moving.</p>
+
+    <div class="offer">
+      <div class="offer__col">
+        <div class="offer__img" style="background-image:url('__TANKER__')"></div>
+        <div class="offer__body">
+          <h3>Commercial &amp; bulk fuel</h3>
+          <ul>
+            <li>Diesel supply for mining, transport, construction and industry</li>
+            <li>Bulk fuel and recurring scheduled supply</li>
+            <li>Once-off commercial orders</li>
+            <li>Petrol enquiries, subject to availability</li>
+            <li>Customer-specific quotations on volume, location &amp; terms</li>
+          </ul>
+        </div>
+      </div>
+      <div class="offer__col">
+        <div class="offer__img" style="background-image:url('__INDUSTRIAL__')"></div>
+        <div class="offer__body">
+          <h3>Puma lubricants</h3>
+          <ul>
+            <li>Heavy-duty diesel engine oils</li>
+            <li>Hydraulic, gear &amp; transmission oils</li>
+            <li>Greases &amp; open-gear lubricants</li>
+            <li>Compressor, turbine &amp; marine lubricants</li>
+            <li>Coolants, degreasers &amp; specialities</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider" />
+    <p class="muted" style="font-size:9pt;">
+      Quotations depend on product, fuel type, volume, delivery location,
+      prevailing pricing, product availability and agreed terms. Detailed
+      lubricant technical data sheets and OEM-approval matching are available on request.
+    </p>
+  </div>
+  <div class="footer">
+    <span>KALM GROUP (PTY) LTD · BUSINESS OVERVIEW</span>
+    <span class="dots">What we supply <span style="background:var(--navy)"></span><span style="background:var(--puma-red)"></span><span style="background:var(--puma-green)"></span></span>
+  </div>
+</section>
+
+<!-- ============ PAGE 4 — INDUSTRIES ============ -->
+<section class="page">
+  <div class="pad">
+    <div class="eyebrow">Industries we serve<span class="accent-bar"><span class="bar-navy"></span><span class="bar-red"></span><span class="bar-green"></span></span></div>
+    <h2 class="section-title">Commercial supply for the sectors that keep moving.</h2>
+    <p class="lead">We speak directly to the operations behind each enquiry — from opencast mines to logistics fleets and industrial plants.</p>
+
+    <div class="ind">
+      <div class="ind__item"><div class="ind__dot">1</div><div><h4>Mining &amp; Mining Contractors</h4><p>Bulk diesel and lubricants for mines, opencast contractors and plant operators.</p></div></div>
+      <div class="ind__item"><div class="ind__dot">2</div><div><h4>Transport &amp; Logistics</h4><p>Fuel and engine/transmission oils for commercial fleets and heavy vehicles.</p></div></div>
+      <div class="ind__item"><div class="ind__dot">3</div><div><h4>Construction &amp; Infrastructure</h4><p>Supply for civil contractors, construction businesses and projects.</p></div></div>
+      <div class="ind__item"><div class="ind__dot">4</div><div><h4>Industrial Operations</h4><p>Fuel, hydraulics and lubricants for plants, machinery and backup power.</p></div></div>
+      <div class="ind__item"><div class="ind__dot">5</div><div><h4>Fuel Retailers</h4><p>Commercial supply to independent stations and qualifying retailers.</p></div></div>
+      <div class="ind__item"><div class="ind__dot">6</div><div><h4>Agriculture &amp; Other Sectors</h4><p>Supply for suitable agricultural and other commercial operations.</p></div></div>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="eyebrow" style="color:var(--slate);">How a supply enquiry works</div>
+    <div class="steps">
+      <div class="step"><div class="step__n">1</div><h4>Submit your enquiry</h4><p>Share product, volume and delivery location.</p></div>
+      <div class="step"><div class="step__n">2</div><h4>We review</h4><p>Assessed on type, volume, location &amp; availability.</p></div>
+      <div class="step"><div class="step__n">3</div><h4>We respond</h4><p>With the information we can provide and next steps.</p></div>
+      <div class="step"><div class="step__n">4</div><h4>Supply relationship</h4><p>We work toward a suitable, long-term arrangement.</p></div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>KALM GROUP (PTY) LTD · BUSINESS OVERVIEW</span>
+    <span class="dots">Industries we serve <span style="background:var(--navy)"></span><span style="background:var(--puma-red)"></span><span style="background:var(--puma-green)"></span></span>
+  </div>
+</section>
+
+<!-- ============ PAGE 5 — PUMA PARTNERSHIP (DARK) ============ -->
+<section class="page dark">
+  <div class="pad">
+    <div class="eyebrow">Partnership</div>
+    <h2 class="section-title" style="font-size:24pt;">A Supply Relationship with Puma Energy.</h2>
+    <p class="lead" style="color:var(--slate-light);">
+      KALM Group engages with Puma Energy in support of commercial fuel supply
+      opportunities, and supplies the Puma lubricants range. We work with
+      prospective customers to understand their requirements and explore suitable
+      supply arrangements.
+    </p>
+
+    <div style="display:flex; gap:10mm; margin-top:9mm; align-items:center;">
+      <div class="puma-panel" style="flex:none; width:80mm;"><img src="__PUMA__" alt="Puma Energy" /></div>
+      <div style="flex:1;">
+        <p>
+          Puma lubricants are designed in Switzerland using premium base oils and
+          the latest additive technologies — formulated to perform in the most
+          severe applications: mining, cement, transport, construction, power
+          generation and more.
+        </p>
+        <div style="margin-top:6mm; display:flex; gap:4mm; flex-wrap:wrap;">
+          <span class="pill">Downstream supply</span>
+          <span class="pill red">Premium lubricants</span>
+          <span class="pill green">Swiss-designed</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>6</b><span>Commercial sectors served</span></div>
+      <div class="stat"><b>16</b><span>Lubricant categories available</span></div>
+      <div class="stat"><b>ZA</b><span>South Africa, nationwide focus</span></div>
+    </div>
+
+    <p style="margin-top:10mm; font-size:8.5pt; color:var(--slate);">
+      KALM Group is an independent South African business. This relationship
+      supports our commercial fuel and lubricants activities within the scope of
+      the permission provided by Puma Energy. KALM Group is not a subsidiary of
+      Puma Energy.
+    </p>
+  </div>
+  <div class="footer">
+    <span>KALM GROUP (PTY) LTD · BUSINESS OVERVIEW</span>
+    <span class="dots">Partnership <span style="background:#fff"></span><span style="background:var(--puma-red)"></span><span style="background:var(--puma-green)"></span></span>
+  </div>
+</section>
+
+<!-- ============ PAGE 6 — CONTACT ============ -->
+<section class="page">
+  <div class="pad">
+    <div class="eyebrow">Get in touch<span class="accent-bar"><span class="bar-navy"></span><span class="bar-red"></span><span class="bar-green"></span></span></div>
+    <h2 class="section-title">Let's discuss your supply requirements.</h2>
+    <p class="lead">Tell us your product, volumes and delivery locations, and we will review your enquiry and respond with the information we can provide.</p>
+
+    <div class="contact-card">
+      <div class="contact-card__head">
+        <h3>KALM Group (Pty) Ltd</h3>
+      </div>
+      <div class="contact-row"><div class="k">Registration number</div><div class="v">2026 / 160149 / 07</div></div>
+      <div class="contact-row"><div class="k">Email</div><div class="v">info@kalmafrica.co.za</div></div>
+      <div class="contact-row"><div class="k">Website</div><div class="v">https://kalmafrica.co.za</div></div>
+      <div class="contact-row"><div class="k">Location</div><div class="v">South Africa</div></div>
+      <div class="contact-row"><div class="k">Area served</div><div class="v">Mining, transport, construction, industrial, retail &amp; agriculture</div></div>
+    </div>
+
+    <div class="cta-band">
+      <h3>Request a Fuel or Lubricants Quote</h3>
+      <p>Visit kalmafrica.co.za/request-a-quote or email info@kalmafrica.co.za with your requirement. We review every enquiry against product, volume, location, availability and agreed terms.</p>
+    </div>
+
+    <p class="disclaimer">
+      This business overview is prepared by KALM Group (Pty) Ltd for general
+      informational purposes. It does not constitute an offer, quotation or
+      guarantee of supply. Product availability, pricing and terms are confirmed
+      through a direct commercial enquiry. Puma Energy name and logo are used with
+      permission within the agreed scope; all third-party marks remain the property
+      of their respective owners.
+    </p>
+
+    <div style="margin-top:10mm; display:flex; align-items:center; gap:8mm;">
+      <div class="logo-badge"><img src="__KALM__" alt="KALM Group" /></div>
+      <div style="font-size:8pt; color:var(--slate); letter-spacing:.1em; text-transform:uppercase;">
+        Commercial fuel &amp; lubricants supply · South Africa
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>KALM GROUP (PTY) LTD · BUSINESS OVERVIEW</span>
+    <span class="dots">Contact <span style="background:var(--navy)"></span><span style="background:var(--puma-red)"></span><span style="background:var(--puma-green)"></span></span>
+  </div>
+</section>
+
+</body>
+</html>

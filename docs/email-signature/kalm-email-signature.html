@@ -1,0 +1,85 @@
+<!--
+  KALM Group — email signature
+  ================================
+  HOW TO USE (Outlook): see docs/email-signature/README.md
+  - Table-based + inline styles for maximum email-client compatibility.
+  - The logo is referenced from a PUBLIC URL (your live site). It must be
+    reachable on the internet or it will show as a broken image to recipients.
+  - Replace the three __PLACEHOLDER__ values (name, title, phone) per person.
+  - If a person has no phone, delete that whole row (the <tr>...</tr> for Tel).
+-->
+<table cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; color:#26323d; font-size:13px; line-height:1.4;">
+  <tr>
+    <!-- Logo cell (navy badge) -->
+    <td style="vertical-align:top; padding-right:18px;">
+      <table cellpadding="0" cellspacing="0" border="0" style="background-color:#172A3B; border-radius:6px;">
+        <tr>
+          <td style="padding:8px;">
+            <img src="https://kalmafrica.co.za/logos/kalm-logo.jpg"
+                 alt="KALM Group"
+                 width="80" height="80"
+                 style="display:block; border:0; border-radius:4px;" />
+          </td>
+        </tr>
+      </table>
+    </td>
+
+    <!-- Divider: navy / red / green brand bar -->
+    <td style="vertical-align:top; padding-right:18px;">
+      <table cellpadding="0" cellspacing="0" border="0">
+        <tr><td style="width:3px; height:26px; background-color:#172A3B; font-size:0; line-height:0;">&nbsp;</td></tr>
+        <tr><td style="width:3px; height:18px; background-color:#e2231a; font-size:0; line-height:0;">&nbsp;</td></tr>
+        <tr><td style="width:3px; height:18px; background-color:#008542; font-size:0; line-height:0;">&nbsp;</td></tr>
+        <tr><td style="width:3px; height:26px; background-color:#8998A7; font-size:0; line-height:0;">&nbsp;</td></tr>
+      </table>
+    </td>
+
+    <!-- Details cell -->
+    <td style="vertical-align:top;">
+      <!-- Name -->
+      <div style="font-family: Georgia, 'Times New Roman', serif; font-size:18px; font-weight:bold; color:#172A3B; letter-spacing:-0.2px;">
+        Mokhethi Rasenyalo
+      </div>
+      <!-- Title -->
+      <div style="font-size:12px; color:#5a6872; padding-top:2px;">
+        CTO CO - Founder &middot; KALM Group (Pty) Ltd
+      </div>
+
+      <!-- Spacer -->
+      <div style="font-size:0; line-height:0; height:8px;">&nbsp;</div>
+
+      <!-- Contact rows -->
+      <table cellpadding="0" cellspacing="0" border="0" style="font-size:12px; color:#26323d;">
+        <tr>
+          <td style="color:#8998A7; padding-right:8px; white-space:nowrap;">Email</td>
+          <td><a href="mailto:__EMAIL__" style="color:#172A3B; text-decoration:none;">mokhethi@kalmafrica.co.za</a></td>
+        </tr>
+        <tr>
+          <td style="color:#8998A7; padding-right:8px; white-space:nowrap;">Tel</td>
+          <td style="color:#26323d;">063 338 6663</td>
+        </tr>
+        <tr>
+          <td style="color:#8998A7; padding-right:8px; white-space:nowrap;">Web</td>
+          <td><a href="https://kalmafrica.co.za" style="color:#172A3B; text-decoration:none;">kalmafrica.co.za</a></td>
+        </tr>
+      </table>
+
+      <!-- Spacer -->
+      <div style="font-size:0; line-height:0; height:10px;">&nbsp;</div>
+
+      <!-- Tagline -->
+      <div style="font-size:10px; color:#8998A7; text-transform:uppercase; letter-spacing:0.08em;">
+        Commercial Fuel &amp; Lubricants Supply &middot; South Africa
+      </div>
+    </td>
+  </tr>
+
+  <!-- Partner line -->
+  <tr>
+    <td colspan="3" style="padding-top:12px;">
+      <div style="border-top:1px solid #e6eaee; padding-top:8px; font-size:10px; color:#8998A7;">
+        In supply relationship with <span style="color:#008542; font-weight:bold;">Puma</span> <span style="color:#e2231a; font-weight:bold;">Energy</span>
+      </div>
+    </td>
+  </tr>
+</table>

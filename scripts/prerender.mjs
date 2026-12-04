@@ -93,10 +93,14 @@ async function main() {
     // Inject per-page head tags right before </head>. We first strip the
     // template's default description/keywords/canonical/og tags to avoid
     // duplicates, then add the page-specific set.
+    // `\s` and `[^>]` also match newlines, so multi-line tags in index.html
+    // are removed too (a single-line pattern left duplicates in every page).
     page = page
-      .replace(/\n\s*<meta name="description"[^>]*>/g, "")
-      .replace(/\n\s*<meta name="keywords"[^>]*>/g, "")
-      .replace(/\n\s*<link rel="canonical"[^>]*>/g, "");
+      .replace(
+        /\n\s*<meta\s+name="(?:description|keywords|robots|geo\.[a-z]+)"[^>]*>/g,
+        ""
+      )
+      .replace(/\n\s*<link\s+rel="canonical"[^>]*>/g, "");
 
     page = page.replace("</head>", `  ${buildHead(head)}\n  </head>`);
 
