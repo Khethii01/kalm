@@ -13,7 +13,6 @@ export default function Industries() {
         title="Industries Served | Mining, Metals, Energy & Industry | KALM Group"
         description="How KALM Group's minerals and metals trading and energy and petroleum supply serve mining and mineral processing, metals and metallurgy, manufacturing, energy, transport and logistics, construction and industrial operations."
         path="/industries"
-        image="/photos/ore-rail.jpg"
         keywords="mining commodity supply, minerals and metals trading, industrial fuel supply South Africa, commodity supply for smelters, African energy supply, bulk commodity sourcing"
         jsonLd={[
           breadcrumbLd([

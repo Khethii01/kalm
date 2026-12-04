@@ -47,8 +47,17 @@ function buildHead(head) {
     );
   if (head.canonical)
     tags.push(`<meta property="og:url" content="${esc(head.canonical)}" />`);
-  if (head.image)
+  if (head.image) {
     tags.push(`<meta property="og:image" content="${esc(head.image)}" />`);
+    tags.push(`<meta property="og:image:alt" content="KALM Group logo" />`);
+    // The branded share card is 1200x630. Declaring the size lets Facebook,
+    // LinkedIn and WhatsApp show the large preview on the very first share.
+    if (head.image.endsWith("/og-image.jpg")) {
+      tags.push(`<meta property="og:image:width" content="1200" />`);
+      tags.push(`<meta property="og:image:height" content="630" />`);
+      tags.push(`<meta property="og:image:type" content="image/jpeg" />`);
+    }
+  }
   tags.push(`<meta property="og:locale" content="en_ZA" />`);
   tags.push(`<meta name="twitter:card" content="summary_large_image" />`);
   if (head.ogTitle)

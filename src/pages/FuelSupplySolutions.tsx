@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
 import PageHeader from "../components/PageHeader";
+import MarketStrip from "../components/MarketStrip";
 import AppImage from "../components/AppImage";
 import FuelPriceCard from "../components/FuelPriceCard";
 import { PumaLogo } from "../components/Logo";
@@ -68,7 +69,6 @@ export default function FuelSupplySolutions() {
         title="Fuel Supply Solutions | Bulk Diesel & Industrial Fuel South Africa | KALM Group"
         description="KALM Group's Energy & Petroleum division supplies bulk diesel, petrol, industrial fuels and Puma lubricants to mining, transport, construction and industrial customers in South Africa."
         path="/fuel-supply-solutions"
-        image="/photos/industrial.jpg"
         keywords="industrial fuel supply South Africa, bulk diesel supply South Africa, African energy supply, commercial fuel supplier, diesel supply for mining, Puma lubricants supplier"
         jsonLd={[
           breadcrumbLd([
@@ -99,6 +99,8 @@ export default function FuelSupplySolutions() {
           This month's fuel prices
         </Link>
       </PageHeader>
+
+      <MarketStrip lead="fuel" />
 
       {/* Overview */}
       <section className="section">

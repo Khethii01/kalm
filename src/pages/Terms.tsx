@@ -89,6 +89,14 @@ export default function Terms() {
               terms.
             </p>
 
+            <p>
+              The market strip shows indicative reference figures: European
+              Central Bank daily reference exchange rates, World Bank monthly
+              average commodity prices in US dollars, and official fuel prices.
+              They are updated once a day, are not live dealing prices, and are
+              not an offer to buy or sell any product.
+            </p>
+
             <h2>6. Intellectual property</h2>
             <p>
               The content, design and trademarks on this website, including the

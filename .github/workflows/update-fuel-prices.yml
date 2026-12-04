@@ -1,51 +1,64 @@
-# Keeps the wholesale diesel prices on the website current.
+# Keeps the reference data on the website current.
 #
-# Every day this checks the Department of Mineral and Petroleum Resources (DMPR)
-# file store for a new monthly price schedule. If one is found and passes the
-# sanity checks in scripts/update-fuel-prices.mjs, it commits the updated
-# src/data/fuel-prices.json. That push triggers a normal Vercel deploy.
+# Every day this:
+#   1. Checks the Department of Mineral and Petroleum Resources (DMPR) file store
+#      for a new monthly fuel price schedule (scripts/update-fuel-prices.mjs).
+#   2. Refreshes the market strip: ECB exchange rates and World Bank commodity
+#      prices (scripts/update-market-data.mjs).
+# Any changed data file is committed, and that push triggers a normal Vercel deploy.
 #
-# If nothing is new, nothing is committed. If a new schedule is found but fails
-# validation, this job fails (you get an email from GitHub) and the site keeps
-# showing the last good figures with its "may be out of date" notice.
+# Each step keeps the last good data if its source fails or looks wrong. A failed
+# step marks the run as failed (GitHub emails you), but anything that did update
+# is still committed.
 #
 # You can also run it by hand: GitHub > Actions > "Update fuel prices" > Run workflow.
 name: Update fuel prices
-
 on:
   schedule:
-    - cron: "0 5 * * *" # 05:00 UTC = 07:00 in South Africa
+    # 07:00 SAST every day: picks up a new DMPR fuel schedule early in the day.
+    - cron: "0 5 * * *"
+    # 17:30 SAST on weekdays: the ECB publishes its reference rates at about
+    # 16:00 Central European Time (17:00 SAST), so this picks up the same day's
+    # exchange rates. 20:00 SAST is a second attempt in case GitHub runs the
+    # first one late or the ECB publishes late. Runs with no changes commit nothing.
+    - cron: "30 15 * * 1-5"
+    - cron: "0 18 * * 1-5"
   workflow_dispatch:
-
 permissions:
   contents: write
-
 concurrency:
   group: update-fuel-prices
   cancel-in-progress: false
-
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-
       - name: Check for a new DMPR price schedule
+        id: fuel
+        continue-on-error: true
         run: node scripts/update-fuel-prices.mjs
-
-      - name: Commit updated prices
+      - name: Refresh exchange rates and commodity prices
+        id: market
+        continue-on-error: true
+        run: node scripts/update-market-data.mjs
+      - name: Commit updated data
         run: |
-          if git diff --quiet -- src/data/fuel-prices.json; then
+          if git diff --quiet -- src/data/fuel-prices.json src/data/market.json; then
             echo "No changes to commit."
           else
             git config user.name "kalm-price-bot"
             git config user.email "actions@users.noreply.github.com"
-            git add src/data/fuel-prices.json
-            git commit -m "chore: update wholesale diesel prices from DMPR"
+            git add src/data/fuel-prices.json src/data/market.json
+            git commit -m "chore: update fuel prices and market data"
             git push
           fi
+      - name: Report failed updates
+        if: steps.fuel.outcome == 'failure' || steps.market.outcome == 'failure'
+        run: |
+          echo "fuel: ${{ steps.fuel.outcome }}, market: ${{ steps.market.outcome }}"
+          exit 1

@@ -12,7 +12,6 @@ export default function OurApproach() {
         title="Our Approach | Commodity Transaction Framework | KALM Group"
         description="KALM Group's intended commercial framework for commodity transactions: sourcing, producer engagement, product verification, buyer alignment, due diligence and contracts, and logistics coordination."
         path="/our-approach"
-        image="/photos/coal-terminal.jpg"
         keywords="commodity transaction process, commodity trading due diligence, mineral offtake process, bulk commodity sourcing, product verification assay"
         jsonLd={[
           breadcrumbLd([

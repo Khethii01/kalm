@@ -3,6 +3,7 @@ import Seo from "../components/Seo";
 import AppImage from "../components/AppImage";
 import { PumaLogo } from "../components/Logo";
 import FuelPriceCard from "../components/FuelPriceCard";
+import MarketStrip from "../components/MarketStrip";
 import { COMMODITIES, STATUS_INFO } from "../commodities";
 import { SECTORS } from "../sectors";
 import { APPROACH_STAGES } from "../approach";
@@ -53,7 +54,6 @@ export default function Home() {
         title="KALM Group | Bulk Fuel, Lubricants & Commodity Trading South Africa"
         description="KALM Group supplies bulk diesel, petrol, industrial fuels and Puma lubricants to South African industry, and trades chrome, copper, manganese and coal."
         path="/"
-        image="/photos/port-saldanha.jpg"
         keywords="bulk fuel supply South Africa, industrial fuel supply South Africa, Puma lubricants supplier, African commodity trading company, minerals and metals trading, bulk commodity sourcing, mining commodity supply, chrome concentrate suppliers, industrial fuel supply South Africa, African energy supply"
       />
 
@@ -105,6 +105,8 @@ export default function Home() {
         </div>
         <p className="hero__credit">Saldanha Bay bulk ore terminal, Western Cape</p>
       </section>
+
+      <MarketStrip lead="fx" />
 
       {/* Who we are */}
       <section className="section">

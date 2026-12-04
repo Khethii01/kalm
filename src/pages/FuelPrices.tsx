@@ -1,5 +1,6 @@
 import Seo from "../components/Seo";
 import PageHeader from "../components/PageHeader";
+import MarketStrip from "../components/MarketStrip";
 import Icon from "../components/Icon";
 import CtaBand from "../components/CtaBand";
 import FuelPriceCard from "../components/FuelPriceCard";
@@ -50,6 +51,8 @@ export default function FuelPrices() {
         intro="The official diesel and petrol prices for South Africa, so you can see where the market stands before you request a quotation."
         breadcrumbs={[{ label: "Home", to: "/" }, { label: "Fuel Supply Solutions", to: "/fuel-supply-solutions" }, { label: "Fuel Prices" }]}
       />
+
+      <MarketStrip lead="fuel" />
 
       <section className="section">
         <div className="container container--narrow">

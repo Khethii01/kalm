@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
 import PageHeader from "../components/PageHeader";
+import MarketStrip from "../components/MarketStrip";
 import AppImage from "../components/AppImage";
 import CommodityEnquiryForm, { type Pathway } from "../components/CommodityEnquiryForm";
 import { COMMODITIES, STATUS_INFO, type CommodityStatus } from "../commodities";
@@ -32,7 +33,6 @@ export default function CommodityTrading() {
         title="Commodity Trading | Chrome, Copper, Manganese & Coal | KALM Group"
         description="KALM Group's Minerals & Metals division sources, markets and trades bulk mineral commodities: chrome concentrate, copper concentrate and cathodes, manganese ore, and thermal and industrial coal."
         path="/commodity-trading"
-        image="/photos/open-pit-mine.jpg"
         keywords="minerals and metals trading, chrome concentrate suppliers, copper trading Africa, manganese ore trading, bulk commodity sourcing, mining commodity supply, coal trading South Africa, African commodity trading company"
         jsonLd={[
           breadcrumbLd([
@@ -63,6 +63,8 @@ export default function CommodityTrading() {
           View commodities
         </a>
       </PageHeader>
+
+      <MarketStrip lead="commodities" />
 
       {/* Role in the value chain */}
       <section className="section">

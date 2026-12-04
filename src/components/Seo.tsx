@@ -71,7 +71,7 @@ export default function Seo({
       ? image.startsWith("http")
         ? image
         : `${SITE.url}${image}`
-      : `${SITE.url}/logos/kalm-logo.jpg`;
+      : `${SITE.url}/og-image.jpg`;
     sink.collected = {
       title,
       description,
@@ -90,7 +90,7 @@ export default function Seo({
       ? image.startsWith("http")
         ? image
         : `${SITE.url}${image}`
-      : `${SITE.url}/logos/kalm-logo.jpg`;
+      : `${SITE.url}/og-image.jpg`;
 
     document.title = title;
 
@@ -109,6 +109,12 @@ export default function Seo({
     upsertMeta("property", "og:description", description);
     upsertMeta("property", "og:url", canonical);
     upsertMeta("property", "og:image", ogImage);
+    upsertMeta("property", "og:image:alt", "KALM Group logo");
+    if (ogImage.endsWith("/og-image.jpg")) {
+      upsertMeta("property", "og:image:width", "1200");
+      upsertMeta("property", "og:image:height", "630");
+      upsertMeta("property", "og:image:type", "image/jpeg");
+    }
     upsertMeta("property", "og:locale", "en_ZA");
 
     upsertMeta("name", "twitter:card", "summary_large_image");
