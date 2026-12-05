@@ -1,0 +1,5 @@
+Part II is the commodity core of the guide. It explains, commodity by commodity, what is actually being bought and sold: how the product is made, what its specification means, who produces and consumes it, how it is priced, how it is sampled, tested and shipped, and where the commercial risks lie.
+
+The four commodities at the centre of KALM's minerals strategy each have a full chapter: chrome and ferrochrome, copper, manganese, and coal. They are treated in depth because a KALM representative must be able to discuss them with producers and buyers as a knowledgeable peer. The final chapter introduces the other commodities a trader in Africa will encounter, from iron ore and platinum group metals to lithium and uranium, and distinguishes KALM's initial priorities from longer-term opportunities.
+
+All prices and specifications in worked examples are illustrative and labelled as such. Production statistics are from the United States Geological Survey's *Mineral Commodity Summaries 2026* and other dated sources.

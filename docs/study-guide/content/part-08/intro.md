@@ -1,0 +1,5 @@
+Part VIII covers the rules that govern who may trade what, with whom and how, and the discipline of checking counterparties before dealing with them. Compliance is not a back-office formality in commodity trade: it determines whether a business can obtain bank facilities, whether major producers and buyers will deal with it, and whether it stays on the right side of the criminal law.
+
+Chapter 35 maps the South African regulatory framework relevant to a commodity trading business, together with foreign laws that reach South African companies. Chapter 36 explains mineral rights, ownership and the legal basis on which minerals may be sold, including how to verify that a seller is entitled to sell. Chapter 37 sets out a complete counterparty due diligence process, including responsible sourcing under the OECD guidance. Chapter 38 is a practical guide to recognising and avoiding commodity trading scams.
+
+This Part summarises the law for commercial understanding; it is not legal advice. Laws change, and KALM should obtain advice from qualified practitioners on any specific question.

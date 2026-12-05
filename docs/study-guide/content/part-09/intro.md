@@ -1,0 +1,3 @@
+Part IX is about the commercial skills that turn knowledge into business: how buyers buy and how sellers should respond, how to negotiate well, and how to build relationships and a pipeline of opportunities over years rather than weeks.
+
+Chapter 39 explains procurement from both sides: how mines and industrial buyers run tenders and select suppliers, how public sector procurement is scored, and how KALM should qualify and manage its own suppliers using total cost of ownership. Chapter 40 is a practical guide to negotiation in commodity and supply deals, from preparation and BATNA to concessions and closing. Chapter 41 covers relationship management, business development and the professional conduct expected of a trusted commercial partner.

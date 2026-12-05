@@ -1,0 +1,3 @@
+Part XII brings the guide together in a set of practical commercial case studies. Each case is a complete transaction or decision of the kind KALM will face, drawing on several Parts of the guide at once: commodity knowledge, pricing and calculations, logistics and Incoterms, finance, compliance and due diligence, negotiation and relationships.
+
+The cases are invented for teaching, but they are built from realistic structures, and every figure is labelled as illustrative. Each case sets out the background and data, the questions a KALM representative must answer, a worked solution, and the lessons. Readers should attempt each case before reading the solution, and should then repeat the calculations with current market data.

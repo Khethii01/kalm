@@ -1,0 +1,5 @@
+Part X widens the view from South Africa to the continent. Africa holds a large share of the world's resources of many minerals that matter for industry and the energy transition, and its producers are increasingly assertive about how those resources are developed, processed and sold. Geopolitical competition among major economies for secure supplies of critical minerals adds a further layer.
+
+Chapter 42 describes Africa's place in world mineral supply, with dated figures, and the forces shaping the continent's commodity markets: resource nationalism and beneficiation policy, infrastructure, regional integration, geopolitics and conflict. It also provides a framework for assessing country risk. Chapter 43 profiles the eleven countries most relevant to KALM: South Africa, Zambia, the Democratic Republic of the Congo, Zimbabwe, Mozambique, Botswana, Namibia, Angola, Ghana, Guinea and Tanzania.
+
+Country conditions change quickly. Each profile gives the position as reported in the sources cited; readers should check the latest developments before relying on them.

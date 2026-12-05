@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="rr-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f5d86"/>
+    </marker>
+    <marker id="rr-arrow-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8998a7"/>
+    </marker>
+  </defs>
+  <rect width="840" height="400" fill="#ffffff"/>
+
+  <!-- Column headings -->
+  <text x="20" y="28" font-size="10" font-weight="700" fill="#66778a" letter-spacing="1.3">EXPLORATION RESULTS</text>
+  <text x="250" y="28" font-size="10" font-weight="700" fill="#66778a" letter-spacing="1.3">MINERAL RESOURCES</text>
+  <text x="590" y="28" font-size="10" font-weight="700" fill="#66778a" letter-spacing="1.3">MINERAL RESERVES</text>
+
+  <!-- Exploration results -->
+  <rect x="20" y="44" width="180" height="252" rx="5" fill="#f4f6f8" stroke="#aab6c2"/>
+  <text x="110" y="150" font-size="12" font-weight="600" fill="#22384a" text-anchor="middle">Sampling, drilling</text>
+  <text x="110" y="168" font-size="12" font-weight="600" fill="#22384a" text-anchor="middle">and assay data</text>
+  <text x="110" y="196" font-size="10" fill="#56636e" text-anchor="middle">Not an estimate of</text>
+  <text x="110" y="210" font-size="10" fill="#56636e" text-anchor="middle">tonnes or grade</text>
+
+  <!-- Resources -->
+  <rect x="250" y="44" width="250" height="76" rx="5" fill="#eef3f8" stroke="#2f5d86"/>
+  <text x="375" y="78" font-size="13" font-weight="700" fill="#0b1117" text-anchor="middle">Inferred</text>
+  <text x="375" y="97" font-size="10" fill="#56636e" text-anchor="middle">Lowest confidence. Cannot be converted to a Reserve.</text>
+
+  <rect x="250" y="132" width="250" height="76" rx="5" fill="#dfe9f3" stroke="#2f5d86"/>
+  <text x="375" y="166" font-size="13" font-weight="700" fill="#0b1117" text-anchor="middle">Indicated</text>
+  <text x="375" y="185" font-size="10" fill="#56636e" text-anchor="middle">Enough confidence for mine planning</text>
+
+  <rect x="250" y="220" width="250" height="76" rx="5" fill="#cbdcec" stroke="#2f5d86"/>
+  <text x="375" y="254" font-size="13" font-weight="700" fill="#0b1117" text-anchor="middle">Measured</text>
+  <text x="375" y="273" font-size="10" fill="#56636e" text-anchor="middle">Highest confidence</text>
+
+  <!-- Reserves -->
+  <rect x="590" y="132" width="230" height="76" rx="5" fill="#eaf4ee" stroke="#1d6b45"/>
+  <text x="705" y="166" font-size="13" font-weight="700" fill="#0b1117" text-anchor="middle">Probable</text>
+  <text x="705" y="185" font-size="10" fill="#56636e" text-anchor="middle">Economically mineable part</text>
+
+  <rect x="590" y="220" width="230" height="76" rx="5" fill="#d3eadb" stroke="#1d6b45"/>
+  <text x="705" y="254" font-size="13" font-weight="700" fill="#0b1117" text-anchor="middle">Proved</text>
+  <text x="705" y="273" font-size="10" fill="#56636e" text-anchor="middle">Highest-confidence mineable part</text>
+
+  <!-- Conversion arrows -->
+  <g stroke="#2f5d86" stroke-width="1.6" fill="none" marker-end="url(#rr-arrow)">
+    <line x1="500" y1="170" x2="586" y2="170"/>
+    <line x1="500" y1="258" x2="586" y2="258"/>
+    <line x1="500" y1="250" x2="586" y2="182"/>
+  </g>
+  <line x1="200" y1="170" x2="246" y2="170" stroke="#8998a7" stroke-width="1.6" marker-end="url(#rr-arrow-g)"/>
+
+  <!-- Confidence axis -->
+  <line x1="236" y1="296" x2="236" y2="48" stroke="#8998a7" stroke-width="1.2" marker-end="url(#rr-arrow-g)"/>
+  <text x="228" y="176" font-size="9.5" fill="#66778a" text-anchor="middle" transform="rotate(-90 228 176)">Increasing geological knowledge and confidence (downwards)</text>
+
+  <!-- Modifying factors box -->
+  <rect x="510" y="44" width="310" height="76" rx="5" fill="#fbf8ef" stroke="#8a6d1f"/>
+  <text x="665" y="66" font-size="10.5" font-weight="700" fill="#8a6d1f" text-anchor="middle" letter-spacing="0.6">MODIFYING FACTORS APPLIED</text>
+  <text x="665" y="84" font-size="9.8" fill="#56636e" text-anchor="middle">Mining, processing, metallurgical, infrastructure,</text>
+  <text x="665" y="98" font-size="9.8" fill="#56636e" text-anchor="middle">economic, marketing, legal, environmental,</text>
+  <text x="665" y="112" font-size="9.8" fill="#56636e" text-anchor="middle">social and governmental factors</text>
+
+  <text x="420" y="330" font-size="10.5" fill="#1f2a33" text-anchor="middle">Reserves are the part of Measured and Indicated Resources that can be mined economically once the modifying factors are applied.</text>
+  <text x="420" y="348" font-size="10.5" fill="#1f2a33" text-anchor="middle">They include allowances for dilution and losses. A Measured Resource may become a Probable Reserve if some factors are uncertain.</text>
+  <text x="420" y="378" font-size="9.5" fill="#66778a" text-anchor="middle">Simplified from the CRIRSCO family of reporting codes, which includes the South African SAMREC Code.</text>
+</svg>

@@ -1,0 +1,162 @@
+{
+  "title": "KALM Group: The Commodity Trading & Mining Industry Study Guide",
+  "coverTitle": "The Commodity Trading & Mining Industry Study Guide",
+  "shortTitle": "KALM Group Study Guide",
+  "subtitle": "A Comprehensive Guide to African Mining, Minerals & Metals, Commodity Trading, Energy Markets, Trade Finance and Industrial Supply",
+  "publisher": "KALM Group (Pty) Ltd",
+  "edition": "First edition",
+  "date": "December 2026",
+  "footer": "KALM Group (Pty) Ltd · Internal study manual",
+  "copyright": "front/copyright.md",
+  "front": ["front/preface.md", "front/how-to-use.md"],
+  "volumes": [
+    { "n": 1, "roman": "I", "title": "Mining Industry Foundations and Minerals & Metals", "parts": ["I", "II"] },
+    { "n": 2, "roman": "II", "title": "Commodity Trading, Pricing and Commercial Calculations", "parts": ["III", "IV"] },
+    { "n": 3, "roman": "III", "title": "Petroleum and Energy, Logistics, Shipping and Incoterms", "parts": ["V", "VI"] },
+    { "n": 4, "roman": "IV", "title": "Commodity Finance, Regulation, Compliance and Due Diligence", "parts": ["VII", "VIII"] },
+    { "n": 5, "roman": "V", "title": "Strategy, African Markets, Mining Indaba and Case Studies", "parts": ["IX", "X", "XI", "XII"] }
+  ],
+  "parts": [
+    {
+      "id": "I",
+      "title": "Mining Industry Foundations",
+      "intro": "part-01/intro.md",
+      "chapters": [
+        "part-01/ch01-global-mining-industry.md",
+        "part-01/ch02-mining-value-chain.md",
+        "part-01/ch03-exploration-to-production.md",
+        "part-01/ch04-processing-smelting-refining.md",
+        "part-01/ch05-business-of-mining.md",
+        "part-01/ch06-mining-in-africa-and-south-africa.md"
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Minerals and Metals",
+      "intro": "part-02/intro.md",
+      "chapters": [
+        "part-02/ch07-chrome-and-ferrochrome.md",
+        "part-02/ch08-copper.md",
+        "part-02/ch09-manganese.md",
+        "part-02/ch10-coal.md",
+        "part-02/ch11-other-commodities.md"
+      ]
+    },
+    {
+      "id": "III",
+      "title": "Commodity Trading and International Markets",
+      "intro": "part-03/intro.md",
+      "chapters": [
+        "part-03/ch12-how-commodity-trading-works.md",
+        "part-03/ch13-the-parties.md",
+        "part-03/ch14-contracts-and-structures.md",
+        "part-03/ch15-transaction-lifecycle.md",
+        "part-03/ch16-commercial-documents.md"
+      ]
+    },
+    {
+      "id": "IV",
+      "title": "Commodity Pricing and Commercial Calculations",
+      "intro": "part-04/intro.md",
+      "chapters": [
+        "part-04/ch17-units-weights-quality.md",
+        "part-04/ch18-price-formation.md",
+        "part-04/ch19-transaction-economics.md",
+        "part-04/ch20-worked-scenarios.md"
+      ]
+    },
+    {
+      "id": "V",
+      "title": "Petroleum and Energy Trading",
+      "intro": "part-05/intro.md",
+      "chapters": [
+        "part-05/ch21-crude-oil-refining-products.md",
+        "part-05/ch22-petroleum-supply-chain.md",
+        "part-05/ch23-fuel-pricing-and-trading.md",
+        "part-05/ch24-south-african-petroleum-market.md",
+        "part-05/ch25-supplier-relationship-case-study.md"
+      ]
+    },
+    {
+      "id": "VI",
+      "title": "Logistics, Shipping and Incoterms",
+      "intro": "part-06/intro.md",
+      "chapters": [
+        "part-06/ch26-moving-bulk-commodities.md",
+        "part-06/ch27-documentation-customs-inspection.md",
+        "part-06/ch28-southern-african-infrastructure.md",
+        "part-06/ch29-incoterms.md"
+      ]
+    },
+    {
+      "id": "VII",
+      "title": "Commodity Finance and Trade Finance",
+      "intro": "part-07/intro.md",
+      "chapters": [
+        "part-07/ch30-working-capital.md",
+        "part-07/ch31-payment-instruments.md",
+        "part-07/ch32-structured-commodity-finance.md",
+        "part-07/ch33-risk-management-hedging.md",
+        "part-07/ch34-financial-fraud.md"
+      ]
+    },
+    {
+      "id": "VIII",
+      "title": "Regulation, Compliance and Due Diligence",
+      "intro": "part-08/intro.md",
+      "chapters": [
+        "part-08/ch35-south-african-regulatory-framework.md",
+        "part-08/ch36-rights-ownership-trading.md",
+        "part-08/ch37-counterparty-due-diligence.md",
+        "part-08/ch38-commodity-trading-scams.md"
+      ]
+    },
+    {
+      "id": "IX",
+      "title": "Commercial Strategy and Negotiation",
+      "intro": "part-09/intro.md",
+      "chapters": [
+        "part-09/ch39-procurement-and-sourcing.md",
+        "part-09/ch40-negotiation.md",
+        "part-09/ch41-relationships-and-business-development.md"
+      ]
+    },
+    {
+      "id": "X",
+      "title": "African Commodity Markets and Geopolitics",
+      "intro": "part-10/intro.md",
+      "chapters": [
+        "part-10/ch42-african-commodity-landscape.md",
+        "part-10/ch43-country-profiles.md"
+      ]
+    },
+    {
+      "id": "XI",
+      "title": "Mining Indaba Stakeholder Preparation",
+      "intro": "part-11/intro.md",
+      "chapters": [
+        "part-11/ch44-indaba-stakeholders.md",
+        "part-11/ch45-indaba-conversations.md"
+      ]
+    },
+    {
+      "id": "XII",
+      "title": "Practical Commercial Case Studies",
+      "intro": "part-12/intro.md",
+      "chapters": ["part-12/ch46-case-studies.md"]
+    }
+  ],
+  "extraAbbreviations": [
+    { "abbr": "AfCFTA", "term": "African Continental Free Trade Area" },
+    { "abbr": "B-BBEE", "term": "Broad-Based Black Economic Empowerment" },
+    { "abbr": "CIPC", "term": "Companies and Intellectual Property Commission" },
+    { "abbr": "DMPR", "term": "Department of Mineral and Petroleum Resources" },
+    { "abbr": "DRC", "term": "Democratic Republic of the Congo" },
+    { "abbr": "FIC", "term": "Financial Intelligence Centre" },
+    { "abbr": "MPRDA", "term": "Mineral and Petroleum Resources Development Act 28 of 2002" },
+    { "abbr": "SADC", "term": "Southern African Development Community" },
+    { "abbr": "SARB", "term": "South African Reserve Bank" },
+    { "abbr": "SARS", "term": "South African Revenue Service" },
+    { "abbr": "USGS", "term": "United States Geological Survey" }
+  ]
+}

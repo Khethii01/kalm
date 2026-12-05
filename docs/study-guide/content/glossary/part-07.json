@@ -1,0 +1,417 @@
+[
+  {
+    "term": "Working capital",
+    "definition": "The money tied up in a business's operating cycle: inventory plus receivables, less payables.",
+    "plain": "Cash locked up in stock and unpaid invoices.",
+    "related": [
+      "Cash conversion cycle",
+      "Overtrading"
+    ]
+  },
+  {
+    "term": "Cash conversion cycle",
+    "abbr": "CCC",
+    "definition": "Days inventory outstanding plus days sales outstanding minus days payables outstanding; the number of days a business's cash is tied up in its operating cycle.",
+    "plain": "How long your money is out before it comes back.",
+    "related": [
+      "Working capital"
+    ]
+  },
+  {
+    "term": "Days sales outstanding",
+    "abbr": "DSO",
+    "definition": "The average number of days between a sale and receipt of payment.",
+    "plain": "How long customers take to pay.",
+    "related": [
+      "Cash conversion cycle"
+    ]
+  },
+  {
+    "term": "Days payables outstanding",
+    "abbr": "DPO",
+    "definition": "The average number of days between receiving goods or invoices and paying suppliers.",
+    "plain": "How long you take to pay suppliers.",
+    "related": [
+      "Cash conversion cycle"
+    ]
+  },
+  {
+    "term": "Days inventory outstanding",
+    "abbr": "DIO",
+    "definition": "The average number of days goods are held, or in transit, before they are sold.",
+    "plain": "How long stock sits before it is sold.",
+    "related": [
+      "Cash conversion cycle"
+    ]
+  },
+  {
+    "term": "Revolving credit facility",
+    "abbr": "RCF",
+    "definition": "A loan facility under which a borrower may draw, repay and redraw up to a limit over an agreed period.",
+    "plain": "A reusable credit line.",
+    "related": [
+      "Borrowing base"
+    ]
+  },
+  {
+    "term": "Borrowing base",
+    "definition": "A facility under which the amount available to borrow is calculated from the value of eligible inventory and receivables multiplied by advance rates.",
+    "plain": "A loan limit that moves with the value of your stock and debtors.",
+    "related": [
+      "Advance rate",
+      "Haircut"
+    ]
+  },
+  {
+    "term": "Advance rate",
+    "definition": "The percentage of an asset's value that a lender will advance against it; the complement of the haircut.",
+    "plain": "How much the bank lends against each rand of collateral.",
+    "related": [
+      "Haircut",
+      "Borrowing base"
+    ]
+  },
+  {
+    "term": "Haircut",
+    "definition": "The percentage deducted from an asset's value in calculating how much can be borrowed against it.",
+    "plain": "The safety margin the bank keeps.",
+    "related": [
+      "Advance rate"
+    ]
+  },
+  {
+    "term": "Factoring",
+    "definition": "The sale of receivables to a financier for immediate payment, with or without recourse to the seller if the debtor fails to pay.",
+    "plain": "Selling your invoices for cash now.",
+    "related": [
+      "Forfaiting",
+      "Supply chain finance"
+    ]
+  },
+  {
+    "term": "Forfaiting",
+    "definition": "The purchase, without recourse, of medium-term receivables such as deferred-payment letters of credit or bills of exchange.",
+    "plain": "Selling a future bank payment for cash today, risk-free to you.",
+    "related": [
+      "Factoring"
+    ]
+  },
+  {
+    "term": "Without recourse",
+    "definition": "A financing term under which the financier, not the seller of the receivable, bears the debtor's credit risk.",
+    "plain": "If the buyer does not pay, it is the bank's problem.",
+    "related": [
+      "Factoring"
+    ]
+  },
+  {
+    "term": "Supply chain finance",
+    "definition": "A programme in which a large buyer's bank pays the buyer's suppliers early at a discount based on the buyer's credit. Also called reverse factoring.",
+    "plain": "Getting paid early by your big customer's bank.",
+    "related": [
+      "Factoring"
+    ]
+  },
+  {
+    "term": "Trade credit insurance",
+    "definition": "Insurance that pays a seller if an insured buyer fails to pay through insolvency, protracted default or, under political risk cover, government action.",
+    "plain": "Insurance against customers not paying.",
+    "related": [
+      "Credit limit"
+    ]
+  },
+  {
+    "term": "Overtrading",
+    "definition": "Growing sales volumes faster than the capital and finance available to fund the resulting working capital.",
+    "plain": "Growing so fast you run out of cash.",
+    "related": [
+      "Working capital"
+    ]
+  },
+  {
+    "term": "Documentary credit",
+    "definition": "Another name for a documentary letter of credit: a bank's undertaking to pay against compliant documents.",
+    "plain": "A letter of credit.",
+    "related": [
+      "Letter of credit",
+      "UCP 600"
+    ]
+  },
+  {
+    "term": "Applicant",
+    "definition": "The party, usually the buyer, at whose request a letter of credit is issued.",
+    "plain": "The buyer who asks the bank for the LC.",
+    "related": [
+      "Beneficiary"
+    ]
+  },
+  {
+    "term": "Beneficiary",
+    "definition": "The party, usually the seller, in whose favour a letter of credit or guarantee is issued.",
+    "plain": "The person who gets paid.",
+    "related": [
+      "Applicant"
+    ]
+  },
+  {
+    "term": "Advising bank",
+    "definition": "A bank that authenticates a letter of credit and advises it to the beneficiary, without undertaking to pay.",
+    "plain": "The bank that passes on the LC.",
+    "related": [
+      "Confirmation"
+    ]
+  },
+  {
+    "term": "Principle of independence",
+    "definition": "The rule that a letter of credit is separate from the underlying contract, and that banks deal with documents, not goods.",
+    "plain": "The bank pays on papers, not on the goods.",
+    "related": [
+      "Letter of credit"
+    ]
+  },
+  {
+    "term": "Transferable credit",
+    "definition": "A letter of credit that the first beneficiary can transfer in whole or part to a second beneficiary, usually its supplier.",
+    "plain": "An LC a trader can pass on to its supplier.",
+    "related": [
+      "Back-to-back letter of credit"
+    ]
+  },
+  {
+    "term": "Back-to-back letter of credit",
+    "definition": "A separate letter of credit issued to a supplier on the strength of a letter of credit in favour of the trader.",
+    "plain": "A second LC backed by the first.",
+    "related": [
+      "Transferable credit"
+    ]
+  },
+  {
+    "term": "Documentary collection",
+    "definition": "A payment method in which banks release shipping documents to the buyer against payment (D/P) or acceptance of a bill of exchange (D/A), without undertaking to pay; governed by URC 522.",
+    "plain": "Banks swap documents for payment, but do not guarantee it.",
+    "related": [
+      "Letter of credit"
+    ]
+  },
+  {
+    "term": "Demand guarantee",
+    "definition": "A bank's undertaking to pay the beneficiary on presentation of a complying demand, usually stating default by the applicant; commonly governed by URDG 758.",
+    "plain": "A bank guarantee payable on demand.",
+    "related": [
+      "Performance guarantee",
+      "Standby letter of credit"
+    ]
+  },
+  {
+    "term": "Performance guarantee",
+    "definition": "A demand guarantee securing a seller's or contractor's performance, often for 5 to 10% of the contract value.",
+    "plain": "A guarantee that you will do what you promised.",
+    "related": [
+      "Demand guarantee",
+      "Advance payment guarantee"
+    ]
+  },
+  {
+    "term": "Advance payment guarantee",
+    "definition": "A demand guarantee securing repayment of an advance or prepayment if the seller does not perform.",
+    "plain": "A guarantee that a prepayment will be returned.",
+    "related": [
+      "Demand guarantee"
+    ]
+  },
+  {
+    "term": "Structured commodity finance",
+    "abbr": "SCF",
+    "definition": "Finance secured on commodity flows through self-liquidation, control of goods and cash, and risk mitigation, rather than mainly on the borrower's balance sheet.",
+    "plain": "Lending against the commodity and its sale.",
+    "related": [
+      "Pre-export finance",
+      "Borrowing base"
+    ]
+  },
+  {
+    "term": "Pre-export finance",
+    "abbr": "PXF",
+    "definition": "A loan to a producer repaid from export sales under offtake contracts assigned to the lenders, with payments into a controlled collection account.",
+    "plain": "A loan repaid from future exports.",
+    "related": [
+      "Collection account",
+      "Debt service cover ratio"
+    ]
+  },
+  {
+    "term": "Collection account",
+    "definition": "An account controlled by lenders into which buyers pay under assigned contracts, from which debt service is paid before surplus is released.",
+    "plain": "The bank-controlled account where sale proceeds land first.",
+    "related": [
+      "Pre-export finance",
+      "Waterfall"
+    ]
+  },
+  {
+    "term": "Waterfall",
+    "definition": "The order in which cash in a structured finance arrangement is applied, typically costs and debt service first and surplus to the borrower last.",
+    "plain": "Who gets paid first from the cash.",
+    "related": [
+      "Collection account"
+    ]
+  },
+  {
+    "term": "Debt service cover ratio",
+    "abbr": "DSCR",
+    "definition": "Cash available for debt service divided by debt service due in a period.",
+    "plain": "How many times the cash covers the loan payments.",
+    "related": [
+      "Pre-export finance"
+    ]
+  },
+  {
+    "term": "Collateral management agreement",
+    "abbr": "CMA",
+    "definition": "An agreement under which an independent collateral manager controls and monitors goods on a lender's behalf.",
+    "plain": "An agreement for a third party to guard pledged goods.",
+    "related": [
+      "Collateral manager",
+      "Warehouse receipt"
+    ]
+  },
+  {
+    "term": "Collateral manager",
+    "definition": "An independent company that takes control of goods at a warehouse, stockpile or terminal for a lender and releases them only on the lender's instructions.",
+    "plain": "The independent keeper of pledged goods.",
+    "related": [
+      "Collateral management agreement"
+    ]
+  },
+  {
+    "term": "Repurchase agreement",
+    "abbr": "repo",
+    "definition": "A sale of goods or securities to a financier with an agreement to buy them back later at a higher price, economically a secured loan.",
+    "plain": "Sell now, buy back later, in effect a loan.",
+    "related": [
+      "Warehouse receipt"
+    ]
+  },
+  {
+    "term": "Margin call",
+    "definition": "A demand for additional cash or collateral when the value of collateral or a hedging position moves against the borrower.",
+    "plain": "A demand to top up your security.",
+    "related": [
+      "Initial margin",
+      "Borrowing base"
+    ]
+  },
+  {
+    "term": "Flat price risk",
+    "definition": "The risk of loss from a change in the outright price of a commodity.",
+    "plain": "The risk that the price moves against you.",
+    "related": [
+      "Basis risk",
+      "Hedging"
+    ]
+  },
+  {
+    "term": "Basis risk",
+    "definition": "The risk that a hedge and the physical position do not move together because of differences in commodity, quality, location or timing.",
+    "plain": "When the hedge does not match the real thing.",
+    "related": [
+      "Flat price risk",
+      "Hedging"
+    ]
+  },
+  {
+    "term": "Commodity swap",
+    "definition": "An over-the-counter contract exchanging a fixed price for a floating index price over a period, settled in cash.",
+    "plain": "A contract that swaps a floating price for a fixed one.",
+    "related": [
+      "Hedging",
+      "Futures contract"
+    ]
+  },
+  {
+    "term": "Call option",
+    "definition": "The right, but not the obligation, to buy at a strike price on or before a date, in exchange for a premium.",
+    "plain": "The right to buy at a set price.",
+    "related": [
+      "Put option",
+      "Collar"
+    ]
+  },
+  {
+    "term": "Put option",
+    "definition": "The right, but not the obligation, to sell at a strike price on or before a date, in exchange for a premium.",
+    "plain": "The right to sell at a set price.",
+    "related": [
+      "Call option",
+      "Collar"
+    ]
+  },
+  {
+    "term": "Collar",
+    "definition": "A combination of a bought put and a sold call (for a producer) that sets a floor and a ceiling on the effective price.",
+    "plain": "A price range locked in with options.",
+    "related": [
+      "Put option",
+      "Call option"
+    ]
+  },
+  {
+    "term": "Forward exchange contract",
+    "definition": "An agreement with a bank to exchange currencies at a fixed rate on a future date.",
+    "plain": "Locking in an exchange rate for later.",
+    "related": [
+      "Hedging"
+    ]
+  },
+  {
+    "term": "Credit limit",
+    "definition": "The maximum exposure a business is willing to have to a counterparty, based on its creditworthiness, available security and the business's own capital.",
+    "plain": "The most a customer may owe you.",
+    "related": [
+      "Trade credit insurance"
+    ]
+  },
+  {
+    "term": "Segregation of duties",
+    "definition": "The control principle that no one person should be able to execute, confirm, settle and record a transaction.",
+    "plain": "Different people do different steps, so no one can cheat alone.",
+    "related": [
+      "Credit limit"
+    ]
+  },
+  {
+    "term": "Advance-fee fraud",
+    "definition": "A fraud in which the victim is persuaded to pay fees in advance for a transaction that does not exist.",
+    "plain": "Paying fees for a deal that never happens.",
+    "related": [
+      "Proof of product",
+      "Business email compromise"
+    ]
+  },
+  {
+    "term": "Business email compromise",
+    "abbr": "BEC",
+    "definition": "A fraud in which a criminal impersonates or compromises a business's email to divert payments, typically by changing bank details.",
+    "plain": "Fake emails that redirect payments.",
+    "related": [
+      "Advance-fee fraud"
+    ]
+  },
+  {
+    "term": "Cargo substitution",
+    "definition": "A fraud in which goods are replaced by worthless material before or after inspection or shipment.",
+    "plain": "Swapping the real goods for junk.",
+    "related": [
+      "Inspection certificate"
+    ]
+  },
+  {
+    "term": "Duplicate financing",
+    "definition": "A fraud in which the same goods or receivables are pledged or sold to several financiers or buyers.",
+    "plain": "Borrowing several times against the same goods.",
+    "related": [
+      "Warehouse receipt",
+      "Collateral manager"
+    ]
+  }
+]

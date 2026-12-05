@@ -1,0 +1,794 @@
+[
+  {
+    "term": "Chromite",
+    "definition": "The chromium-iron oxide mineral that is the only commercially important source of chromium.",
+    "plain": "The mineral that chrome comes from.",
+    "related": [
+      "Chromic oxide",
+      "Ferrochrome"
+    ]
+  },
+  {
+    "term": "Chromic oxide",
+    "abbr": "Cr₂O₃",
+    "definition": "The compound in which the grade of chrome ore and concentrate is expressed; chromium makes up about 68% of its mass.",
+    "plain": "The number used to say how rich chrome ore is.",
+    "example": "A 42% Cr₂O₃ concentrate contains about 28.7% chromium.",
+    "related": [
+      "Chromite",
+      "Chrome-to-iron ratio"
+    ]
+  },
+  {
+    "term": "Chrome-to-iron ratio",
+    "abbr": "Cr:Fe",
+    "definition": "The mass ratio of chromium to iron in chrome ore, which largely determines the chromium content of the ferrochrome that can be made from it.",
+    "plain": "How much chrome there is compared with iron; higher is better for making high-chrome alloy.",
+    "related": [
+      "Charge chrome",
+      "Ferrochrome"
+    ]
+  },
+  {
+    "term": "Ferrochrome",
+    "abbr": "FeCr",
+    "definition": "An alloy of iron and chromium made by smelting chrome ore, used to add chromium to steel; usually priced per unit of contained chromium.",
+    "plain": "The chrome alloy stainless steel mills buy.",
+    "related": [
+      "Charge chrome",
+      "Chromite",
+      "Submerged arc furnace"
+    ]
+  },
+  {
+    "term": "Lumpy ore",
+    "definition": "Coarse pieces of ore, typically tens of millimetres across, suitable for charging directly into a furnace.",
+    "plain": "Ore in large pieces rather than fine powder.",
+    "related": [
+      "Fines",
+      "Concentrate"
+    ]
+  },
+  {
+    "term": "Fines",
+    "definition": "Small particles of ore, usually below a few millimetres, which normally need agglomeration (pelletising or sintering) before smelting in a conventional furnace.",
+    "plain": "Ore in small particles.",
+    "related": [
+      "Lumpy ore",
+      "Sinter"
+    ]
+  },
+  {
+    "term": "Sinter",
+    "definition": "Fine ore fused into porous lumps by heating so that it can be charged to a furnace.",
+    "plain": "Fine ore baked into lumps.",
+    "related": [
+      "Fines",
+      "Pellet"
+    ]
+  },
+  {
+    "term": "Pellet",
+    "definition": "A small ball of finely ground ore or concentrate, hardened by heating, used as furnace feed.",
+    "plain": "Ore rolled into hard balls for the furnace.",
+    "related": [
+      "Sinter",
+      "Fines"
+    ]
+  },
+  {
+    "term": "Foundry sand",
+    "definition": "Closely sized, low-silica chromite or other mineral sand used to make moulds for metal castings.",
+    "plain": "Special sand for casting moulds.",
+    "related": [
+      "Chromite"
+    ]
+  },
+  {
+    "term": "Chemical-grade chrome",
+    "definition": "High-grade, low-silica chrome concentrate used to make sodium dichromate and other chromium chemicals.",
+    "plain": "Very pure chrome used by chemical makers.",
+    "related": [
+      "Chromite"
+    ]
+  },
+  {
+    "term": "Price assessment",
+    "definition": "A price for a defined product, delivery point and period published by a price reporting agency from surveys of market participants and transactions.",
+    "plain": "A published market price that is not set on an exchange.",
+    "related": [
+      "Price reporting agency",
+      "Index-linked pricing"
+    ]
+  },
+  {
+    "term": "Price reporting agency",
+    "abbr": "PRA",
+    "definition": "A company that collects market information and publishes price assessments and indices for commodities.",
+    "plain": "A company that publishes commodity prices.",
+    "related": [
+      "Price assessment"
+    ]
+  },
+  {
+    "term": "Index-linked pricing",
+    "definition": "A pricing method in which the contract price is set as the average of a named published index or assessment over an agreed period, plus or minus a differential.",
+    "plain": "The price follows a published market index.",
+    "related": [
+      "Price assessment",
+      "Quotational period",
+      "Differential"
+    ]
+  },
+  {
+    "term": "Differential",
+    "definition": "An agreed amount added to or subtracted from a reference price to reflect quality, location, timing or other terms.",
+    "plain": "The premium or discount to the benchmark.",
+    "related": [
+      "Index-linked pricing",
+      "Physical premium"
+    ]
+  },
+  {
+    "term": "Netback",
+    "definition": "The value of a product at an earlier point in the supply chain, calculated as the delivered price less all costs incurred between that point and the delivery point.",
+    "plain": "What the sale price is worth back at the mine after paying to get it there.",
+    "example": "CIF China price less freight, insurance, port and inland transport costs gives the mine-gate netback.",
+    "related": [
+      "Free on board",
+      "Cost, insurance and freight"
+    ]
+  },
+  {
+    "term": "Wet metric tonne",
+    "abbr": "WMT",
+    "definition": "A metric tonne of material including its moisture.",
+    "plain": "Tonnage as weighed, water included.",
+    "related": [
+      "Dry metric tonne"
+    ]
+  },
+  {
+    "term": "Dry metric tonne",
+    "abbr": "DMT",
+    "definition": "A metric tonne of material excluding its moisture: wet tonnes multiplied by (1 minus moisture). Most ores and concentrates are priced per DMT.",
+    "plain": "Tonnage with the water taken out.",
+    "example": "10,000 WMT at 4% moisture is 9,600 DMT.",
+    "related": [
+      "Wet metric tonne",
+      "Dry metric tonne unit"
+    ]
+  },
+  {
+    "term": "Dry metric tonne unit",
+    "abbr": "dmtu",
+    "definition": "One percentage point of a payable element in one dry metric tonne, used to price manganese ore, iron ore and some other ores.",
+    "plain": "1% of metal in a dry tonne; 10 kg of contained metal.",
+    "example": "44% manganese ore at US$4.50 per dmtu is worth US$198 per dmt.",
+    "related": [
+      "Dry metric tonne",
+      "Grade"
+    ]
+  },
+  {
+    "term": "Basis grade",
+    "definition": "The reference quality at which a contract price applies, with adjustments for actual quality above or below it.",
+    "plain": "The quality the headline price is for.",
+    "related": [
+      "Rejection limit",
+      "Guaranteed limit"
+    ]
+  },
+  {
+    "term": "Guaranteed limit",
+    "definition": "A minimum or maximum value of a quality parameter that the seller contractually guarantees.",
+    "plain": "The quality the seller promises.",
+    "related": [
+      "Typical analysis",
+      "Rejection limit"
+    ]
+  },
+  {
+    "term": "Typical analysis",
+    "definition": "A representative quality analysis that describes a product but is not contractually binding.",
+    "plain": "What the product is usually like, not what is promised.",
+    "related": [
+      "Guaranteed limit"
+    ]
+  },
+  {
+    "term": "Rejection limit",
+    "definition": "The quality value beyond which the buyer may refuse the cargo or renegotiate the price.",
+    "plain": "The point at which the buyer can say no.",
+    "related": [
+      "Basis grade",
+      "Guaranteed limit"
+    ]
+  },
+  {
+    "term": "Umpire sample",
+    "definition": "A sealed portion of the contractual sample held for analysis by an agreed independent laboratory if the buyer's and seller's results differ by more than an agreed amount.",
+    "plain": "A spare sample kept for settling disputes.",
+    "related": [
+      "Umpire laboratory",
+      "Certificate of analysis"
+    ]
+  },
+  {
+    "term": "Umpire laboratory",
+    "definition": "An independent laboratory named in a contract to analyse the umpire sample and resolve quality disputes.",
+    "plain": "The referee laboratory.",
+    "related": [
+      "Umpire sample"
+    ]
+  },
+  {
+    "term": "Certificate of analysis",
+    "abbr": "CoA",
+    "definition": "A document issued by a laboratory stating the results of its analysis of a sample.",
+    "plain": "The laboratory's report on quality.",
+    "related": [
+      "Inspection certificate",
+      "Umpire sample"
+    ]
+  },
+  {
+    "term": "Draft survey",
+    "definition": "A method of determining the weight of cargo loaded or discharged by measuring a vessel's draft (depth in the water) before and after, with corrections for ballast, fuel and water.",
+    "plain": "Weighing a ship's cargo by seeing how deep the ship sits in the water.",
+    "related": [
+      "Bill of lading"
+    ]
+  },
+  {
+    "term": "X-ray fluorescence",
+    "abbr": "XRF",
+    "definition": "An analytical technique that measures the elemental composition of a sample from the characteristic X-rays it emits when irradiated.",
+    "plain": "A common laboratory method for measuring what an ore contains.",
+    "related": [
+      "Certificate of analysis"
+    ]
+  },
+  {
+    "term": "Laycan",
+    "definition": "Short for laydays and cancelling: the window of dates within which a vessel must arrive at the loading port; if it arrives after the cancelling date the charterer may cancel.",
+    "plain": "The dates the ship must turn up.",
+    "related": [
+      "Laytime",
+      "Demurrage"
+    ]
+  },
+  {
+    "term": "Cathode",
+    "definition": "The refined metal product of electrolytic refining or electrowinning; for copper, LME Grade A cathode is 99.99% copper.",
+    "plain": "Pure copper plates.",
+    "related": [
+      "Grade A copper",
+      "Copper anode",
+      "Solvent extraction and electrowinning"
+    ]
+  },
+  {
+    "term": "Grade A copper",
+    "definition": "Copper cathode meeting the standard BS EN 1978:1998 (Cu-CATH-1), the quality deliverable against the LME copper contract.",
+    "plain": "The highest standard quality of refined copper.",
+    "related": [
+      "Cathode",
+      "London Metal Exchange"
+    ]
+  },
+  {
+    "term": "London Metal Exchange",
+    "abbr": "LME",
+    "definition": "The London exchange on which the main global reference prices for copper, aluminium, zinc, nickel, lead and tin are discovered.",
+    "plain": "The main metals exchange.",
+    "related": [
+      "COMEX",
+      "Physical premium"
+    ]
+  },
+  {
+    "term": "COMEX",
+    "definition": "The metals division of the New York Mercantile Exchange, part of CME Group, on which copper (in US cents per pound), gold and silver futures trade.",
+    "plain": "The New York metals exchange.",
+    "related": [
+      "London Metal Exchange"
+    ]
+  },
+  {
+    "term": "Physical premium",
+    "definition": "The amount above (or below) the exchange price paid for physical metal of a particular brand, location and delivery time.",
+    "plain": "Extra paid on top of the exchange price for real metal delivered where you need it.",
+    "related": [
+      "Differential",
+      "London Metal Exchange"
+    ]
+  },
+  {
+    "term": "Quotational period",
+    "abbr": "QP",
+    "definition": "The period over which a reference price is averaged to set the final price of a physical sale.",
+    "plain": "The days whose prices are averaged to fix the price.",
+    "example": "The average LME cash price for the month after arrival.",
+    "related": [
+      "Provisional invoice",
+      "Final invoice",
+      "Hedging"
+    ]
+  },
+  {
+    "term": "Payable metal",
+    "definition": "The portion of the metal contained in a concentrate for which the buyer pays, set by a payable percentage subject to a minimum deduction.",
+    "plain": "The metal the smelter actually pays for.",
+    "related": [
+      "Minimum deduction",
+      "Treatment charge",
+      "Refining charge"
+    ]
+  },
+  {
+    "term": "Minimum deduction",
+    "definition": "The minimum number of grade units deducted from the metal content of a concentrate in calculating payable metal, regardless of the payable percentage.",
+    "plain": "A floor on how much metal the smelter keeps.",
+    "example": "Pay 96.5% subject to a minimum deduction of 1 unit: at 25% Cu, payable is 24%.",
+    "related": [
+      "Payable metal",
+      "Unit"
+    ]
+  },
+  {
+    "term": "Unit",
+    "definition": "One percentage point of grade; for example, 1 unit of copper in a concentrate is 1% Cu.",
+    "plain": "One per cent of grade.",
+    "related": [
+      "Minimum deduction",
+      "Dry metric tonne unit"
+    ]
+  },
+  {
+    "term": "Treatment charge",
+    "abbr": "TC",
+    "definition": "A charge, in US dollars per dry metric tonne of concentrate, deducted by a smelter for smelting the concentrate.",
+    "plain": "The smelter's fee for melting the concentrate.",
+    "related": [
+      "Refining charge",
+      "Benchmark"
+    ]
+  },
+  {
+    "term": "Refining charge",
+    "abbr": "RC",
+    "definition": "A charge, for copper in US cents per pound of payable copper, deducted for refining the metal.",
+    "plain": "The fee for turning the smelted metal into pure metal.",
+    "related": [
+      "Treatment charge"
+    ]
+  },
+  {
+    "term": "Penalty elements",
+    "definition": "Deleterious elements in a concentrate, such as arsenic, antimony, bismuth or mercury, for which the buyer deducts penalties above agreed free levels.",
+    "plain": "Harmful impurities that reduce the price.",
+    "related": [
+      "Payable metal",
+      "Specification"
+    ]
+  },
+  {
+    "term": "Benchmark",
+    "definition": "A reference price or term agreed between leading producers and consumers, or a widely used index, that influences many other contracts.",
+    "plain": "The reference deal or price everyone looks at.",
+    "example": "The annual copper concentrate TC/RC benchmark; API4 for South African coal.",
+    "related": [
+      "Treatment charge",
+      "API4"
+    ]
+  },
+  {
+    "term": "Provisional invoice",
+    "definition": "An invoice issued on shipment using provisional weights, assays and prices, against which an agreed percentage of the value is paid.",
+    "plain": "A first invoice paid before the final numbers are known.",
+    "related": [
+      "Final invoice",
+      "Quotational period"
+    ]
+  },
+  {
+    "term": "Final invoice",
+    "definition": "The invoice issued after the quotational period ends and final weights and assays are agreed, settling the balance in either direction.",
+    "plain": "The last invoice that squares up the account.",
+    "related": [
+      "Provisional invoice"
+    ]
+  },
+  {
+    "term": "Mamatwan-type ore",
+    "definition": "The fine-grained, carbonate-rich, medium-grade manganese ore (about 36 to 38% Mn) that forms most of the Kalahari Manganese Field.",
+    "plain": "South Africa's main, lower-grade manganese ore.",
+    "related": [
+      "Wessels-type ore",
+      "Semi-carbonate ore"
+    ]
+  },
+  {
+    "term": "Wessels-type ore",
+    "definition": "Hydrothermally upgraded high-grade manganese oxide ore (about 44% Mn and above), found mainly in the northern Kalahari Manganese Field.",
+    "plain": "South Africa's high-grade manganese ore.",
+    "related": [
+      "Mamatwan-type ore"
+    ]
+  },
+  {
+    "term": "Semi-carbonate ore",
+    "definition": "Trade term for medium-grade South African manganese ore of about 36 to 38% Mn with a significant carbonate content.",
+    "plain": "South African medium-grade manganese ore.",
+    "related": [
+      "Mamatwan-type ore"
+    ]
+  },
+  {
+    "term": "Silicomanganese",
+    "abbr": "SiMn",
+    "definition": "An alloy of manganese, silicon and iron, typically about 60 to 75% Mn and 14 to 20% Si, used to deoxidise and alloy steel.",
+    "plain": "The most widely used manganese alloy.",
+    "related": [
+      "Ferromanganese"
+    ]
+  },
+  {
+    "term": "Ferromanganese",
+    "abbr": "FeMn",
+    "definition": "An alloy of iron and manganese, typically 74 to 95% Mn, produced in high-carbon and refined grades.",
+    "plain": "Manganese alloy for steelmaking.",
+    "related": [
+      "Silicomanganese"
+    ]
+  },
+  {
+    "term": "Electrolytic manganese metal",
+    "abbr": "EMM",
+    "definition": "Manganese metal of about 99.7% purity or higher produced by leaching and electrolysis.",
+    "plain": "Very pure manganese metal.",
+    "related": [
+      "High-purity manganese sulphate monohydrate"
+    ]
+  },
+  {
+    "term": "High-purity manganese sulphate monohydrate",
+    "abbr": "HPMSM",
+    "definition": "A manganese chemical of very low impurity content used to make lithium-ion battery cathodes.",
+    "plain": "Battery-grade manganese.",
+    "related": [
+      "Electrolytic manganese metal"
+    ]
+  },
+  {
+    "term": "Loss on ignition",
+    "abbr": "LOI",
+    "definition": "The percentage of mass lost when a sample is heated to a high temperature, mainly from carbon dioxide in carbonates and combined water.",
+    "plain": "Weight that disappears when the ore is heated.",
+    "related": [
+      "Semi-carbonate ore"
+    ]
+  },
+  {
+    "term": "Value-in-use",
+    "definition": "The value of a raw material to a particular buyer once its effect on that buyer's costs and output is taken into account, not just its headline grade.",
+    "plain": "What the material is really worth to the plant that uses it.",
+    "related": [
+      "Specification"
+    ]
+  },
+  {
+    "term": "Thermal coal",
+    "definition": "Coal burned to raise steam for electricity generation and industrial heat, valued mainly on calorific value. Also called steam coal.",
+    "plain": "Coal burned for energy.",
+    "related": [
+      "Metallurgical coal",
+      "Calorific value"
+    ]
+  },
+  {
+    "term": "Metallurgical coal",
+    "definition": "Coal used to make coke for blast furnace ironmaking, or injected into blast furnaces as PCI, valued on coking properties.",
+    "plain": "Coal used to make steel.",
+    "related": [
+      "Thermal coal",
+      "Coke"
+    ]
+  },
+  {
+    "term": "Coke",
+    "definition": "A hard, porous carbon material made by heating metallurgical coal in the absence of air, used as fuel and reductant in blast furnaces.",
+    "plain": "Baked coal for blast furnaces.",
+    "related": [
+      "Metallurgical coal",
+      "Reductant"
+    ]
+  },
+  {
+    "term": "Calorific value",
+    "abbr": "CV",
+    "definition": "The heat released by complete combustion of a unit mass of fuel, expressed in kcal/kg or MJ/kg, gross or net and on a stated basis.",
+    "plain": "How much energy the coal contains.",
+    "related": [
+      "Gross as received",
+      "Net as received"
+    ]
+  },
+  {
+    "term": "Gross as received",
+    "abbr": "GAR",
+    "definition": "Gross calorific value on an as-received basis, including the latent heat of the water formed in combustion.",
+    "plain": "Total energy in coal as delivered.",
+    "related": [
+      "Net as received",
+      "Calorific value"
+    ]
+  },
+  {
+    "term": "Net as received",
+    "abbr": "NAR",
+    "definition": "Net calorific value on an as-received basis, excluding the latent heat of water; lower than GAR and the usual basis for South African export coal.",
+    "plain": "Usable energy in coal as delivered.",
+    "related": [
+      "Gross as received",
+      "API4"
+    ]
+  },
+  {
+    "term": "Air-dried basis",
+    "abbr": "ADB",
+    "definition": "A basis of coal analysis in which the sample includes only inherent moisture, after drying in air.",
+    "plain": "Laboratory results on air-dried coal.",
+    "related": [
+      "Inherent moisture",
+      "Total moisture"
+    ]
+  },
+  {
+    "term": "Total moisture",
+    "abbr": "TM",
+    "definition": "All the water in coal as received, comprising surface and inherent moisture.",
+    "plain": "All the water in the coal.",
+    "related": [
+      "Inherent moisture"
+    ]
+  },
+  {
+    "term": "Inherent moisture",
+    "abbr": "IM",
+    "definition": "Moisture held within the structure of coal, measured on an air-dried sample.",
+    "plain": "Water locked inside the coal.",
+    "related": [
+      "Total moisture",
+      "Air-dried basis"
+    ]
+  },
+  {
+    "term": "Proximate analysis",
+    "definition": "The standard commercial analysis of coal: moisture, ash, volatile matter and fixed carbon.",
+    "plain": "The routine coal quality test.",
+    "related": [
+      "Ultimate analysis"
+    ]
+  },
+  {
+    "term": "Ultimate analysis",
+    "definition": "The elemental analysis of coal: carbon, hydrogen, nitrogen, sulphur and oxygen.",
+    "plain": "What elements the coal is made of.",
+    "related": [
+      "Proximate analysis"
+    ]
+  },
+  {
+    "term": "Volatile matter",
+    "abbr": "VM",
+    "definition": "The part of coal, other than moisture, released as gas when coal is heated in the absence of air under standard conditions.",
+    "plain": "The part of coal that turns to gas when heated.",
+    "related": [
+      "Fixed carbon"
+    ]
+  },
+  {
+    "term": "Fixed carbon",
+    "definition": "The solid combustible residue of coal after volatile matter is removed, calculated as 100 minus moisture, ash and volatile matter.",
+    "plain": "The solid carbon left in coal.",
+    "related": [
+      "Volatile matter"
+    ]
+  },
+  {
+    "term": "Hardgrove Grindability Index",
+    "abbr": "HGI",
+    "definition": "A measure of how easily coal can be pulverised; lower values indicate harder coal.",
+    "plain": "How easy the coal is to grind.",
+    "related": [
+      "Proximate analysis"
+    ]
+  },
+  {
+    "term": "Ash fusion temperature",
+    "abbr": "AFT",
+    "definition": "The temperatures at which coal ash deforms, softens and flows under test conditions; low values indicate a risk of boiler slagging.",
+    "plain": "When the ash starts melting.",
+    "related": [
+      "Proximate analysis"
+    ]
+  },
+  {
+    "term": "API4",
+    "definition": "The price index for thermal coal of 6,000 kcal/kg NAR delivered FOB Richards Bay, South Africa.",
+    "plain": "The benchmark price for South African export coal.",
+    "related": [
+      "API2",
+      "NEWC",
+      "Richards Bay Coal Terminal"
+    ]
+  },
+  {
+    "term": "API2",
+    "definition": "The price index for thermal coal of 6,000 kcal/kg NAR delivered CIF Amsterdam, Rotterdam or Antwerp.",
+    "plain": "The benchmark price for coal delivered to Europe.",
+    "related": [
+      "API4"
+    ]
+  },
+  {
+    "term": "NEWC",
+    "definition": "The price index for thermal coal of 6,000 kcal/kg GAR delivered FOB Newcastle, Australia.",
+    "plain": "The benchmark price for high-quality Australian coal.",
+    "related": [
+      "API4"
+    ]
+  },
+  {
+    "term": "Richards Bay Coal Terminal",
+    "abbr": "RBCT",
+    "definition": "The coal export terminal at Richards Bay, KwaZulu-Natal, with a design capacity of 91 million tonnes a year, through which most South African export coal is shipped.",
+    "plain": "South Africa's main coal export port.",
+    "related": [
+      "API4",
+      "Quattro programme"
+    ]
+  },
+  {
+    "term": "Quattro programme",
+    "definition": "An RBCT programme, begun in 2003, making 4 million tonnes a year of export capacity available to junior coal miners.",
+    "plain": "Export capacity set aside for small coal miners.",
+    "related": [
+      "Richards Bay Coal Terminal"
+    ]
+  },
+  {
+    "term": "Iron ore fines",
+    "definition": "Iron ore of small particle size, priced against indices such as 62% Fe CFR China, usually sintered before use.",
+    "plain": "Fine iron ore.",
+    "related": [
+      "Lumpy ore",
+      "Sinter"
+    ]
+  },
+  {
+    "term": "Platinum group metals",
+    "abbr": "PGMs",
+    "definition": "Platinum, palladium, rhodium, ruthenium, iridium and osmium.",
+    "plain": "Platinum and its five sister metals.",
+    "related": [
+      "4E grade",
+      "Prill split"
+    ]
+  },
+  {
+    "term": "4E grade",
+    "definition": "The combined grade, in grams per tonne, of platinum, palladium, rhodium and gold in PGM ore or concentrate. 6E adds ruthenium and iridium.",
+    "plain": "How many grams of the main PGMs and gold are in a tonne of ore.",
+    "related": [
+      "Prill split",
+      "Platinum group metals"
+    ]
+  },
+  {
+    "term": "Prill split",
+    "definition": "The proportions of each metal in the PGM output of an ore or mine.",
+    "plain": "The mix of metals in a PGM ore.",
+    "related": [
+      "4E grade",
+      "Basket price"
+    ]
+  },
+  {
+    "term": "Basket price",
+    "definition": "The value per ounce of a mixture of metals, calculated by weighting each metal's price by its share of the mixture.",
+    "plain": "The average price of the metal mix.",
+    "related": [
+      "Prill split"
+    ]
+  },
+  {
+    "term": "Troy ounce",
+    "abbr": "oz t",
+    "definition": "The unit of mass used for precious metals, equal to 31.1035 grams.",
+    "plain": "The ounce used for gold and platinum.",
+    "related": [
+      "Basket price"
+    ]
+  },
+  {
+    "term": "Precious Metals Act",
+    "definition": "South Africa's Precious Metals Act 37 of 2005, which regulates the acquisition, possession, refining, beneficiation and disposal of unwrought gold, silver and PGMs through licences and permits issued by the SADPMR.",
+    "plain": "The law that requires a licence to deal in raw gold and platinum.",
+    "related": [
+      "South African Diamond and Precious Metals Regulator",
+      "Diamonds Act"
+    ]
+  },
+  {
+    "term": "Diamonds Act",
+    "definition": "South Africa's Diamonds Act 56 of 1986, which regulates dealing in unpolished diamonds through licences administered by the SADPMR.",
+    "plain": "The law that requires a licence to deal in rough diamonds.",
+    "related": [
+      "Kimberley Process Certification Scheme",
+      "Precious Metals Act"
+    ]
+  },
+  {
+    "term": "South African Diamond and Precious Metals Regulator",
+    "abbr": "SADPMR",
+    "definition": "The regulator responsible for licensing and regulating the diamond and precious metals industries in South Africa.",
+    "plain": "The body that licenses gold, platinum and diamond dealers.",
+    "related": [
+      "Precious Metals Act",
+      "Diamonds Act"
+    ]
+  },
+  {
+    "term": "Kimberley Process Certification Scheme",
+    "abbr": "KPCS",
+    "definition": "An international certification scheme requiring shipments of rough diamonds to be accompanied by government certificates, intended to prevent trade in conflict diamonds.",
+    "plain": "The certificate system for rough diamonds.",
+    "related": [
+      "Diamonds Act"
+    ]
+  },
+  {
+    "term": "3TG",
+    "definition": "Tin, tantalum, tungsten and gold, minerals whose trade from conflict-affected areas, notably the eastern DRC, is subject to supply-chain due diligence and disclosure rules.",
+    "plain": "The four so-called conflict minerals.",
+    "related": [
+      "OECD Due Diligence Guidance",
+      "Artisanal and small-scale mining"
+    ]
+  },
+  {
+    "term": "OECD Due Diligence Guidance",
+    "definition": "The OECD Due Diligence Guidance for Responsible Supply Chains of Minerals from Conflict-Affected and High-Risk Areas, the international standard for responsible mineral sourcing.",
+    "plain": "The global rulebook for checking where minerals come from.",
+    "related": [
+      "3TG"
+    ]
+  },
+  {
+    "term": "Spodumene",
+    "definition": "A lithium-bearing mineral concentrated, typically to about 6% Li₂O, as a raw material for lithium chemicals.",
+    "plain": "The main hard-rock lithium mineral.",
+    "related": [
+      "Lithium carbonate"
+    ]
+  },
+  {
+    "term": "Lithium carbonate",
+    "definition": "A lithium chemical used to make battery cathodes and other products; a reference product for lithium pricing.",
+    "plain": "A refined lithium chemical for batteries.",
+    "related": [
+      "Spodumene"
+    ]
+  },
+  {
+    "term": "Weighted scoring matrix",
+    "definition": "A decision tool in which options are scored against weighted criteria and the weighted scores are summed to rank them.",
+    "plain": "A scorecard for comparing options.",
+    "related": [
+      "Value-in-use"
+    ]
+  }
+]

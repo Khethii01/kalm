@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 520" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="tl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8998a7"/>
+    </marker>
+  </defs>
+  <rect width="840" height="520" fill="#ffffff"/>
+
+  <!-- Phase bands -->
+  <rect x="10" y="10" width="200" height="26" rx="3" fill="#172a3b"/>
+  <text x="110" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" letter-spacing="1.5">1 · PRE-CONTRACT</text>
+  <rect x="220" y="10" width="200" height="26" rx="3" fill="#22384a"/>
+  <text x="320" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" letter-spacing="0.6">2 · CONTRACT AND SECURITY</text>
+  <rect x="430" y="10" width="200" height="26" rx="3" fill="#2f5d86"/>
+  <text x="530" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" letter-spacing="1.5">3 · PERFORMANCE</text>
+  <rect x="640" y="10" width="190" height="26" rx="3" fill="#66778a"/>
+  <text x="735" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" letter-spacing="1.5">4 · SETTLEMENT</text>
+
+  <g font-size="11" font-weight="600" fill="#0b1117" text-anchor="middle">
+    <!-- Phase 1 -->
+    <rect x="10" y="50" width="200" height="50" rx="4" fill="#f2f6fa" stroke="#2f5d86"/>
+    <text x="110" y="71">1. Enquiry and indication</text>
+    <text x="110" y="87" font-size="9.5" font-weight="400" fill="#56636e">product, quantity, delivery, price idea</text>
+    <rect x="10" y="110" width="200" height="50" rx="4" fill="#f2f6fa" stroke="#2f5d86"/>
+    <text x="110" y="131">2. KYC and due diligence</text>
+    <text x="110" y="147" font-size="9.5" font-weight="400" fill="#56636e">company, owners, rights, sanctions</text>
+    <rect x="10" y="170" width="200" height="50" rx="4" fill="#f2f6fa" stroke="#2f5d86"/>
+    <text x="110" y="191">3. Product verification</text>
+    <text x="110" y="207" font-size="9.5" font-weight="400" fill="#56636e">source visit, samples, analyses</text>
+    <rect x="10" y="230" width="200" height="50" rx="4" fill="#f2f6fa" stroke="#2f5d86"/>
+    <text x="110" y="251">4. Offer and negotiation</text>
+    <text x="110" y="267" font-size="9.5" font-weight="400" fill="#56636e">firm offer, terms, legal review</text>
+
+    <!-- Phase 2 -->
+    <rect x="220" y="50" width="200" height="50" rx="4" fill="#f2f4f6" stroke="#22384a"/>
+    <text x="320" y="71">5. Contract signed</text>
+    <text x="320" y="87" font-size="9.5" font-weight="400" fill="#56636e">SPA, back-to-back where relevant</text>
+    <rect x="220" y="110" width="200" height="50" rx="4" fill="#f2f4f6" stroke="#22384a"/>
+    <text x="320" y="131">6. Payment security</text>
+    <text x="320" y="147" font-size="9.5" font-weight="400" fill="#56636e">LC issued and checked, or other terms</text>
+    <rect x="220" y="170" width="200" height="50" rx="4" fill="#f2f4f6" stroke="#22384a"/>
+    <text x="320" y="191">7. Logistics fixed</text>
+    <text x="320" y="207" font-size="9.5" font-weight="400" fill="#56636e">transport, port, vessel, laycan</text>
+    <rect x="220" y="230" width="200" height="50" rx="4" fill="#f2f4f6" stroke="#22384a"/>
+    <text x="320" y="251">8. Permits and insurance</text>
+    <text x="320" y="267" font-size="9.5" font-weight="400" fill="#56636e">export documents, cargo cover</text>
+
+    <!-- Phase 3 -->
+    <rect x="430" y="50" width="200" height="50" rx="4" fill="#eef3f8" stroke="#2f5d86"/>
+    <text x="530" y="71">9. Delivery to port</text>
+    <text x="530" y="87" font-size="9.5" font-weight="400" fill="#56636e">road, rail, stockpile, receipts</text>
+    <rect x="430" y="110" width="200" height="50" rx="4" fill="#eef3f8" stroke="#2f5d86"/>
+    <text x="530" y="131">10. Loading and inspection</text>
+    <text x="530" y="147" font-size="9.5" font-weight="400" fill="#56636e">sampling, draft survey, analysis</text>
+    <rect x="430" y="170" width="200" height="50" rx="4" fill="#eef3f8" stroke="#2f5d86"/>
+    <text x="530" y="191">11. Documents issued</text>
+    <text x="530" y="207" font-size="9.5" font-weight="400" fill="#56636e">B/L, certificates, invoice, customs</text>
+    <rect x="430" y="230" width="200" height="50" rx="4" fill="#eef3f8" stroke="#2f5d86"/>
+    <text x="530" y="251">12. Voyage</text>
+    <text x="530" y="267" font-size="9.5" font-weight="400" fill="#56636e">tracking, notices, risk with buyer</text>
+
+    <!-- Phase 4 -->
+    <rect x="640" y="50" width="190" height="50" rx="4" fill="#f4f6f8" stroke="#66778a"/>
+    <text x="735" y="71">13. Presentation and payment</text>
+    <text x="735" y="87" font-size="9.5" font-weight="400" fill="#56636e">bank checks documents, pays</text>
+    <rect x="640" y="110" width="190" height="50" rx="4" fill="#f4f6f8" stroke="#66778a"/>
+    <text x="735" y="131">14. Discharge</text>
+    <text x="735" y="147" font-size="9.5" font-weight="400" fill="#56636e">discharge survey and sampling</text>
+    <rect x="640" y="170" width="190" height="50" rx="4" fill="#f4f6f8" stroke="#66778a"/>
+    <text x="735" y="191">15. Final invoice</text>
+    <text x="735" y="207" font-size="9.5" font-weight="400" fill="#56636e">final weight, assay and price</text>
+    <rect x="640" y="230" width="190" height="50" rx="4" fill="#f4f6f8" stroke="#66778a"/>
+    <text x="735" y="251">16. Claims and close-out</text>
+    <text x="735" y="267" font-size="9.5" font-weight="400" fill="#56636e">demurrage, quality, records</text>
+  </g>
+
+  <!-- Arrows within columns -->
+  <g stroke="#8998a7" stroke-width="1.6" marker-end="url(#tl-arrow)">
+    <line x1="110" y1="100" x2="110" y2="108"/>
+    <line x1="110" y1="160" x2="110" y2="168"/>
+    <line x1="110" y1="220" x2="110" y2="228"/>
+    <line x1="320" y1="100" x2="320" y2="108"/>
+    <line x1="320" y1="160" x2="320" y2="168"/>
+    <line x1="320" y1="220" x2="320" y2="228"/>
+    <line x1="530" y1="100" x2="530" y2="108"/>
+    <line x1="530" y1="160" x2="530" y2="168"/>
+    <line x1="530" y1="220" x2="530" y2="228"/>
+    <line x1="735" y1="100" x2="735" y2="108"/>
+    <line x1="735" y1="160" x2="735" y2="168"/>
+    <line x1="735" y1="220" x2="735" y2="228"/>
+    <!-- column links: bottom of one column to top of next -->
+    <path d="M210 255 C 215 255, 215 75, 218 75" fill="none"/>
+    <path d="M420 255 C 425 255, 425 75, 428 75" fill="none"/>
+    <path d="M630 255 C 635 255, 635 75, 638 75" fill="none"/>
+  </g>
+
+  <!-- Gates -->
+  <text x="10" y="312" font-size="9.5" font-weight="700" fill="#66778a" letter-spacing="1.2">DECISION GATES: DO NOT PROCEED UNTIL SATISFIED</text>
+  <g font-size="10" fill="#7a2e1f">
+    <rect x="10" y="322" width="200" height="40" rx="4" fill="#fbf1ee" stroke="#a5452f"/>
+    <text x="20" y="339">Counterparty and product</text>
+    <text x="20" y="353">verified independently</text>
+    <rect x="220" y="322" width="200" height="40" rx="4" fill="#fbf1ee" stroke="#a5452f"/>
+    <text x="230" y="339">LC or payment terms acceptable</text>
+    <text x="230" y="353">and confirmed by your bank</text>
+    <rect x="430" y="322" width="200" height="40" rx="4" fill="#fbf1ee" stroke="#a5452f"/>
+    <text x="440" y="339">Goods inspected by your</text>
+    <text x="440" y="353">appointed inspector</text>
+    <rect x="640" y="322" width="190" height="40" rx="4" fill="#fbf1ee" stroke="#a5452f"/>
+    <text x="650" y="339">Documents compliant</text>
+    <text x="650" y="353">before presentation</text>
+  </g>
+
+  <!-- Money timeline -->
+  <text x="10" y="396" font-size="9.5" font-weight="700" fill="#66778a" letter-spacing="1.2">TYPICAL CASH POSITION OF A PRINCIPAL TRADER (NOT TO SCALE)</text>
+  <line x1="10" y1="450" x2="830" y2="450" stroke="#aab6c2" stroke-width="1"/>
+  <polygon points="430,450 470,450 470,488 700,488 700,450 830,450 830,450 430,450" fill="#fbf1ee" stroke="#a5452f" stroke-width="1"/>
+  <polygon points="700,450 830,450 830,420 700,420" fill="#f1f7f3" stroke="#1d6b45" stroke-width="1"/>
+  <text x="585" y="474" font-size="10" fill="#7a2e1f" text-anchor="middle">Cash gap: seller paid, buyer not yet paid</text>
+  <text x="765" y="439" font-size="10" fill="#1d6b45" text-anchor="middle">Margin</text>
+  <text x="470" y="505" font-size="9.5" fill="#56636e" text-anchor="middle">Trader pays seller</text>
+  <text x="700" y="505" font-size="9.5" fill="#56636e" text-anchor="middle">Buyer pays trader</text>
+  <text x="14" y="440" font-size="9.5" fill="#56636e">Costs before loading: due diligence, inspection, deposits</text>
+</svg>

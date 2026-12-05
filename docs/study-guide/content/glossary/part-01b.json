@@ -1,0 +1,671 @@
+[
+  {
+    "term": "Value chain",
+    "definition": "The sequence of activities that turns a raw material into a product someone will pay for, with value added at each stage.",
+    "plain": "All the steps from rock in the ground to a finished product.",
+    "example": "Chrome ore is mined, upgraded to concentrate, smelted to ferrochrome and used to make stainless steel.",
+    "related": [
+      "Upstream",
+      "Midstream",
+      "Downstream"
+    ]
+  },
+  {
+    "term": "Upstream",
+    "definition": "The exploration, development and mining stages of the mineral value chain.",
+    "plain": "Finding and digging out the mineral.",
+    "related": [
+      "Midstream",
+      "Downstream",
+      "Value chain"
+    ]
+  },
+  {
+    "term": "Midstream",
+    "definition": "The processing, beneficiation, smelting and refining stages of the mineral value chain.",
+    "plain": "Turning ore into a usable product such as concentrate, alloy or metal.",
+    "related": [
+      "Upstream",
+      "Downstream",
+      "Smelter"
+    ]
+  },
+  {
+    "term": "Downstream",
+    "definition": "The fabrication, manufacturing and end-use stages of the mineral value chain.",
+    "plain": "Making things out of the metal.",
+    "example": "Stainless steel mills and cable manufacturers.",
+    "related": [
+      "Upstream",
+      "Midstream"
+    ]
+  },
+  {
+    "term": "Run-of-mine ore",
+    "abbr": "ROM",
+    "definition": "Ore as it comes out of the mine, before crushing, screening or any other processing.",
+    "plain": "Raw broken rock straight from the pit or shaft.",
+    "related": [
+      "Ore",
+      "Concentrate",
+      "Stockpile"
+    ]
+  },
+  {
+    "term": "Toll processing",
+    "definition": "An arrangement in which the owner of a material pays a processor a fee to convert it, while keeping ownership of the material and the product.",
+    "plain": "Paying someone to process your material for you without selling it to them.",
+    "example": "A trader pays a plant to upgrade low-grade chrome ore into concentrate and then sells the concentrate itself.",
+    "related": [
+      "Smelter"
+    ]
+  },
+  {
+    "term": "Smelter",
+    "definition": "A plant that uses high temperature to extract a metal or alloy from ore or concentrate.",
+    "plain": "The furnace operation that turns concentrate or ore into metal or alloy.",
+    "example": "A ferrochrome smelter converts chrome ore into ferrochrome in electric furnaces.",
+    "related": [
+      "Refiner",
+      "Slag",
+      "Submerged arc furnace"
+    ]
+  },
+  {
+    "term": "Refiner",
+    "definition": "A plant that purifies smelted metal to a marketable standard.",
+    "plain": "The step that makes the metal pure enough to sell.",
+    "example": "A copper refinery converts anodes of about 99.5% copper into cathodes of about 99.99%.",
+    "related": [
+      "Smelter",
+      "Electrorefining",
+      "Cathode"
+    ]
+  },
+  {
+    "term": "Principal trader",
+    "definition": "A trader that buys and sells commodities in its own name, taking title to the goods and bearing the associated risks.",
+    "plain": "A trader that actually owns the product for a while and carries the risk.",
+    "related": [
+      "Broker",
+      "Off-taker",
+      "Document of title"
+    ]
+  },
+  {
+    "term": "Broker",
+    "definition": "An intermediary that introduces buyers and sellers and earns a commission, without taking ownership of the goods.",
+    "plain": "A middleman who connects parties for a fee but never owns the product.",
+    "related": [
+      "Principal trader",
+      "Commission",
+      "Mandate"
+    ]
+  },
+  {
+    "term": "Off-taker",
+    "definition": "A party that has agreed, under an offtake agreement, to buy all or part of a mine's or plant's future output over a period.",
+    "plain": "A committed long-term buyer of a mine's production.",
+    "example": "A smelter agrees to buy 60% of a new mine's concentrate for its first five years.",
+    "related": [
+      "Offtake agreement",
+      "Prepayment"
+    ]
+  },
+  {
+    "term": "Offtake agreement",
+    "definition": "A long-term contract under which a buyer agrees to purchase, and a producer to sell, a defined share of future production on agreed terms.",
+    "plain": "A long-term deal to buy a mine's output.",
+    "related": [
+      "Off-taker",
+      "Project finance"
+    ]
+  },
+  {
+    "term": "Vertical integration",
+    "definition": "Ownership by one company of several successive stages of a value chain.",
+    "plain": "Owning both the mine and the smelter, for example.",
+    "related": [
+      "Value chain",
+      "Toll processing"
+    ]
+  },
+  {
+    "term": "SAMREC Code",
+    "definition": "The South African Code for the Reporting of Exploration Results, Mineral Resources and Mineral Reserves, required for public reporting by companies listed on the Johannesburg Stock Exchange.",
+    "plain": "South Africa's rulebook for how mining companies must report what is in the ground.",
+    "related": [
+      "Mineral Resource",
+      "Mineral Reserve",
+      "Competent Person",
+      "JORC Code"
+    ]
+  },
+  {
+    "term": "JORC Code",
+    "definition": "The Australasian Code for Reporting of Exploration Results, Mineral Resources and Ore Reserves; Australia's equivalent of the SAMREC Code.",
+    "plain": "Australia's version of the resource and reserve reporting rules.",
+    "related": [
+      "SAMREC Code",
+      "Mineral Resource"
+    ]
+  },
+  {
+    "term": "Mineral Resource",
+    "definition": "A concentration of material of economic interest in such form, grade and quantity that there are reasonable prospects for eventual economic extraction, classified as Inferred, Indicated or Measured.",
+    "plain": "A geological estimate of what is in the ground that might one day be mined.",
+    "related": [
+      "Mineral Reserve",
+      "Inferred Resource",
+      "Competent Person"
+    ]
+  },
+  {
+    "term": "Mineral Reserve",
+    "definition": "The economically mineable part of a Measured or Indicated Mineral Resource after modifying factors have been applied, classified as Probable or Proved.",
+    "plain": "The part of the deposit that can actually be mined and sold at a profit, according to an engineering and economic study.",
+    "related": [
+      "Mineral Resource",
+      "Modifying factors"
+    ]
+  },
+  {
+    "term": "Inferred Resource",
+    "definition": "The part of a Mineral Resource estimated with the lowest geological confidence; it cannot be converted to a Mineral Reserve.",
+    "plain": "A rough estimate based on limited drilling.",
+    "related": [
+      "Indicated Resource",
+      "Measured Resource"
+    ]
+  },
+  {
+    "term": "Indicated Resource",
+    "definition": "The part of a Mineral Resource estimated with enough confidence to support mine planning and conversion to a Probable Reserve.",
+    "plain": "A reasonably confident estimate.",
+    "related": [
+      "Inferred Resource",
+      "Measured Resource",
+      "Probable Reserve"
+    ]
+  },
+  {
+    "term": "Measured Resource",
+    "definition": "The part of a Mineral Resource estimated with the highest geological confidence, which may be converted to a Proved or Probable Reserve.",
+    "plain": "The best-understood part of the deposit.",
+    "related": [
+      "Indicated Resource",
+      "Proved Reserve"
+    ]
+  },
+  {
+    "term": "Probable Reserve",
+    "definition": "The economically mineable part of an Indicated, and in some circumstances a Measured, Mineral Resource.",
+    "plain": "Mineable tonnes with reasonable confidence.",
+    "related": [
+      "Proved Reserve",
+      "Mineral Reserve"
+    ]
+  },
+  {
+    "term": "Proved Reserve",
+    "definition": "The economically mineable part of a Measured Mineral Resource, with the highest confidence.",
+    "plain": "Mineable tonnes with the highest confidence.",
+    "related": [
+      "Probable Reserve",
+      "Mineral Reserve"
+    ]
+  },
+  {
+    "term": "Modifying factors",
+    "definition": "The mining, processing, metallurgical, infrastructure, economic, marketing, legal, environmental, social and governmental considerations used to convert Mineral Resources into Mineral Reserves.",
+    "plain": "The real-world factors that decide whether rock can actually be mined at a profit.",
+    "related": [
+      "Mineral Reserve"
+    ]
+  },
+  {
+    "term": "Competent Person",
+    "definition": "A professional registered with a recognised body, with at least five years' relevant experience, who takes responsibility for a public report of exploration results, resources or reserves.",
+    "plain": "The qualified expert who signs off a resource or reserve estimate.",
+    "related": [
+      "SAMREC Code"
+    ]
+  },
+  {
+    "term": "Feasibility study",
+    "abbr": "FS",
+    "definition": "A detailed technical and economic study of a mining project, of sufficient accuracy to support a decision to build and to raise finance.",
+    "plain": "The final, detailed study before a mine is built.",
+    "related": [
+      "Pre-feasibility study",
+      "Scoping study",
+      "Project finance"
+    ]
+  },
+  {
+    "term": "Pre-feasibility study",
+    "abbr": "PFS",
+    "definition": "A study that evaluates development options for a mineral project and selects the preferred option; the minimum basis for declaring Mineral Reserves.",
+    "plain": "The middle-stage study that picks the best way to develop the mine.",
+    "related": [
+      "Scoping study",
+      "Feasibility study"
+    ]
+  },
+  {
+    "term": "Scoping study",
+    "definition": "An early, low-accuracy study assessing whether a mineral project merits further work; also called a preliminary economic assessment.",
+    "plain": "A first look at whether a project might work.",
+    "related": [
+      "Pre-feasibility study"
+    ]
+  },
+  {
+    "term": "Mineral and Petroleum Resources Development Act",
+    "abbr": "MPRDA",
+    "definition": "South Africa's principal law governing rights to prospect for and mine minerals and to explore for and produce petroleum (Act 28 of 2002).",
+    "plain": "The main South African mining law.",
+    "related": [
+      "Prospecting right",
+      "Mining right",
+      "Mining permit"
+    ]
+  },
+  {
+    "term": "Prospecting right",
+    "definition": "A right granted under the MPRDA to prospect for specified minerals on a defined area, initially for up to five years with one renewal of up to three years; it does not authorise commercial production.",
+    "plain": "Permission to explore, not to run a mine.",
+    "related": [
+      "Mining right",
+      "Bulk sampling"
+    ]
+  },
+  {
+    "term": "Mining right",
+    "definition": "A right granted under the MPRDA to mine specified minerals on a defined area for up to 30 years, renewable for further periods of up to 30 years.",
+    "plain": "The licence to operate a mine in South Africa.",
+    "related": [
+      "Prospecting right",
+      "Mining permit",
+      "Mining Charter"
+    ]
+  },
+  {
+    "term": "Mining permit",
+    "definition": "An MPRDA authorisation for small-scale mining where the mineral can be mined within two years on an area of no more than five hectares; renewable up to three times for one year each.",
+    "plain": "A short, small-scale mining licence.",
+    "related": [
+      "Mining right"
+    ]
+  },
+  {
+    "term": "Bulk sampling",
+    "definition": "The removal of a large sample of mineral during prospecting to test its properties, which under the MPRDA requires the Minister's written permission beyond the quantities needed for testing.",
+    "plain": "Taking out a large test sample, which is not the same as commercial mining.",
+    "related": [
+      "Prospecting right"
+    ]
+  },
+  {
+    "term": "Open-pit mining",
+    "definition": "Surface mining in which ore and overlying waste are removed in a series of benches, producing a terraced pit.",
+    "plain": "Mining from the surface in a big terraced hole.",
+    "related": [
+      "Strip ratio",
+      "Underground mining"
+    ]
+  },
+  {
+    "term": "Underground mining",
+    "definition": "Mining of ore below the surface through shafts or declines, using methods such as room-and-pillar, longwall, stoping or caving.",
+    "plain": "Mining through tunnels deep below ground.",
+    "related": [
+      "Open-pit mining",
+      "Room-and-pillar mining",
+      "Block caving"
+    ]
+  },
+  {
+    "term": "Room-and-pillar mining",
+    "definition": "An underground method in which ore is mined in rooms, leaving pillars of ore to support the roof; also called bord-and-pillar.",
+    "plain": "Mining out rooms and leaving columns of rock to hold up the roof.",
+    "example": "Used for flat coal seams and some chrome seams.",
+    "related": [
+      "Underground mining",
+      "Longwall mining"
+    ]
+  },
+  {
+    "term": "Longwall mining",
+    "definition": "An underground coal mining method in which a long face is cut by a shearer under moving roof supports, the roof being allowed to collapse behind.",
+    "plain": "A machine shaves coal off a long wall underground.",
+    "related": [
+      "Room-and-pillar mining"
+    ]
+  },
+  {
+    "term": "Block caving",
+    "definition": "An underground method in which an orebody is undercut so that it collapses under its own weight and is drawn off from below.",
+    "plain": "Letting a large orebody collapse and collecting the broken ore from underneath.",
+    "related": [
+      "Underground mining"
+    ]
+  },
+  {
+    "term": "Ramp-up",
+    "definition": "The period after commissioning in which a new mine or plant is brought up to its design production rate.",
+    "plain": "The start-up period before a new mine works at full speed.",
+    "related": [
+      "Life of mine"
+    ]
+  },
+  {
+    "term": "Life of mine",
+    "abbr": "LoM",
+    "definition": "The planned operating life of a mine, and the plan that schedules its extraction.",
+    "plain": "How long the mine is expected to last and the plan for mining it.",
+    "related": [
+      "Mineral Reserve",
+      "Ramp-up"
+    ]
+  },
+  {
+    "term": "Stockpile",
+    "definition": "A store of ore or product held at a mine, plant, rail siding or port as a buffer between production, processing and dispatch.",
+    "plain": "A pile of material waiting to be processed or shipped.",
+    "example": "A seller offers 20,000 tonnes of chrome concentrate from a stockpile at a Maputo warehouse.",
+    "related": [
+      "Run-of-mine ore",
+      "Document of title"
+    ]
+  },
+  {
+    "term": "Gangue",
+    "definition": "The worthless minerals and rock in an ore.",
+    "plain": "The waste rock mixed with the valuable mineral.",
+    "related": [
+      "Liberation",
+      "Tailings"
+    ]
+  },
+  {
+    "term": "Liberation",
+    "definition": "The breaking of ore into particles small enough that valuable minerals and gangue exist as separate grains.",
+    "plain": "Crushing and grinding rock until the valuable bits come free.",
+    "related": [
+      "Comminution",
+      "Gangue"
+    ]
+  },
+  {
+    "term": "Comminution",
+    "definition": "The reduction of ore particle size by crushing and grinding.",
+    "plain": "Crushing and grinding.",
+    "related": [
+      "Liberation"
+    ]
+  },
+  {
+    "term": "Tailings",
+    "definition": "The finely ground waste material left after the valuable mineral has been extracted in processing, usually stored in tailings storage facilities.",
+    "plain": "The leftover sludge from processing.",
+    "example": "Old PGM tailings are retreated in South Africa to recover chrome concentrate.",
+    "related": [
+      "Recovery",
+      "UG2 chrome concentrate"
+    ]
+  },
+  {
+    "term": "Dense medium separation",
+    "abbr": "DMS",
+    "definition": "A concentration method that separates particles by density in a suspension of fine ferrosilicon or magnetite, the heavier particles sinking and the lighter floating.",
+    "plain": "Separating heavy and light pieces in a heavy liquid.",
+    "example": "Coal washing and upgrading of chrome and manganese ore.",
+    "related": [
+      "Recovery"
+    ]
+  },
+  {
+    "term": "Froth flotation",
+    "definition": "A concentration method in which chemically treated mineral particles attach to air bubbles and are recovered in a froth.",
+    "plain": "Making the valuable mineral float on bubbles so it can be skimmed off.",
+    "example": "Production of copper sulphide and PGM concentrates.",
+    "related": [
+      "Concentrate",
+      "Tailings"
+    ]
+  },
+  {
+    "term": "Solvent extraction and electrowinning",
+    "abbr": "SX-EW",
+    "definition": "A hydrometallurgical route in which a metal is leached into solution, concentrated by solvent extraction and deposited as metal by electrolysis.",
+    "plain": "Dissolving copper out of the ore and plating it directly into cathodes.",
+    "example": "Production of copper cathode from oxide ores in the DRC and Zambia.",
+    "related": [
+      "Leaching",
+      "Cathode"
+    ]
+  },
+  {
+    "term": "Leaching",
+    "definition": "The dissolution of a valuable metal from ore using a chemical solution.",
+    "plain": "Using chemicals to dissolve the metal out of the rock.",
+    "related": [
+      "Solvent extraction and electrowinning"
+    ]
+  },
+  {
+    "term": "Slag",
+    "definition": "The molten, and later solidified, waste layer formed during smelting, containing gangue and fluxes.",
+    "plain": "The waste that separates from the metal in a furnace.",
+    "related": [
+      "Smelter"
+    ]
+  },
+  {
+    "term": "Submerged arc furnace",
+    "abbr": "SAF",
+    "definition": "An electric furnace in which carbon electrodes are buried in the charge, used to smelt ferroalloys.",
+    "plain": "The main type of electric furnace used to make ferrochrome and ferromanganese.",
+    "related": [
+      "Ferroalloy",
+      "Reductant",
+      "Slag"
+    ]
+  },
+  {
+    "term": "Reductant",
+    "definition": "A material, usually carbon in the form of coke, coal or char, that removes oxygen from metal oxides during smelting.",
+    "plain": "The carbon that pulls the oxygen out of the ore in the furnace.",
+    "related": [
+      "Submerged arc furnace"
+    ]
+  },
+  {
+    "term": "Matte",
+    "definition": "An intermediate molten mixture of metal sulphides produced in copper and nickel smelting.",
+    "plain": "A copper-rich intermediate product from the smelter.",
+    "related": [
+      "Blister copper",
+      "Copper anode"
+    ]
+  },
+  {
+    "term": "Blister copper",
+    "definition": "Impure copper of roughly 98 to 99% Cu produced by converting matte.",
+    "plain": "Copper that is nearly, but not quite, pure.",
+    "related": [
+      "Matte",
+      "Copper anode"
+    ]
+  },
+  {
+    "term": "Copper anode",
+    "definition": "Fire-refined copper of about 99.5% Cu cast for electrorefining.",
+    "plain": "Copper plates that are refined into cathode.",
+    "related": [
+      "Cathode",
+      "Electrorefining"
+    ]
+  },
+  {
+    "term": "Electrorefining",
+    "definition": "The electrolytic purification of metal anodes, with pure metal deposited on cathodes and impurities collected as slimes.",
+    "plain": "Using electricity to make copper about 99.99% pure.",
+    "related": [
+      "Copper anode",
+      "Cathode",
+      "Anode slimes"
+    ]
+  },
+  {
+    "term": "Anode slimes",
+    "definition": "The residue collected in electrorefining, often containing gold, silver and other valuable metals.",
+    "plain": "The valuable sludge left over from refining copper.",
+    "related": [
+      "Electrorefining"
+    ]
+  },
+  {
+    "term": "Charge chrome",
+    "definition": "A high-carbon ferrochrome with roughly 50 to 55% chromium, typically produced from South African chrome ores with relatively low chrome-to-iron ratios.",
+    "plain": "The main kind of ferrochrome made from South African ore.",
+    "related": [
+      "Ferrochrome",
+      "Chrome-to-iron ratio"
+    ]
+  },
+  {
+    "term": "UG2 chrome concentrate",
+    "definition": "Chrome concentrate recovered from the platinum-bearing UG2 reef of the Bushveld Complex, usually by spirals at PGM concentrators or from retreated PGM tailings.",
+    "plain": "Chrome recovered as a by-product of platinum mining.",
+    "related": [
+      "Tailings",
+      "Chromite"
+    ]
+  },
+  {
+    "term": "EPCM",
+    "definition": "Engineering, procurement and construction management: a contracting model in which a firm designs a project and manages procurement and construction on the owner's behalf.",
+    "plain": "Hiring an engineering firm to design and manage the building of a mine.",
+    "related": [
+      "Feasibility study"
+    ]
+  },
+  {
+    "term": "Original equipment manufacturer",
+    "abbr": "OEM",
+    "definition": "The manufacturer of equipment such as haul trucks, excavators or engines, whose specifications and approvals govern maintenance and lubricants.",
+    "plain": "The company that made the machine.",
+    "example": "A lubricant may need an OEM approval to be used in a haul truck engine under warranty.",
+    "related": [
+      "OEM approval"
+    ]
+  },
+  {
+    "term": "Free-carried interest",
+    "definition": "An equity interest in a mining project given to a party, often the state, without that party contributing to the capital cost.",
+    "plain": "Shares the government gets for free.",
+    "related": []
+  },
+  {
+    "term": "Mining Charter",
+    "definition": "South Africa's Broad-Based Socio-Economic Empowerment Charter for the Mining and Minerals Industry; the 2018 version sets ownership, procurement, employment and community development targets for mining right holders.",
+    "plain": "The rules on black economic empowerment in South African mining.",
+    "related": [
+      "Mining right",
+      "Broad-Based Black Economic Empowerment"
+    ]
+  },
+  {
+    "term": "Mineral royalty",
+    "definition": "A payment to the state for the extraction of minerals; in South Africa a formula-based percentage of gross sales of between 0.5% and 5% (refined) or 7% (unrefined) under Act 28 of 2008.",
+    "plain": "The government's cut of mineral sales.",
+    "related": [
+      "Mining right"
+    ]
+  },
+  {
+    "term": "Project finance",
+    "definition": "Financing of a single project through a special-purpose company, repaid mainly from the project's own cash flows with limited recourse to its shareholders.",
+    "plain": "A loan to build one mine, repaid from that mine's earnings.",
+    "related": [
+      "Offtake agreement",
+      "Development finance institution"
+    ]
+  },
+  {
+    "term": "Development finance institution",
+    "abbr": "DFI",
+    "definition": "A government-owned or multilateral lender with a development mandate, such as the IFC, the African Development Bank, Afreximbank or the Industrial Development Corporation.",
+    "plain": "A development bank.",
+    "related": [
+      "Project finance",
+      "Export credit agency"
+    ]
+  },
+  {
+    "term": "Export credit agency",
+    "abbr": "ECA",
+    "definition": "A government-backed institution that insures or finances exports from its country, often supporting purchases of equipment for overseas projects.",
+    "plain": "A government agency that helps finance buyers of its country's exports.",
+    "related": [
+      "Development finance institution"
+    ]
+  },
+  {
+    "term": "Stream",
+    "definition": "A financing arrangement in which a financier pays upfront for the right to buy a percentage of a mine's future production at a fixed low price.",
+    "plain": "Paying now for cheap metal later.",
+    "related": [
+      "Prepayment"
+    ]
+  },
+  {
+    "term": "Prepayment",
+    "definition": "An advance payment by a buyer to a seller for goods to be delivered later, repaid by delivery of the goods.",
+    "plain": "Paying for product before you get it.",
+    "example": "A trader advances US$20 million to a producer and is repaid by deliveries of concentrate over two years.",
+    "related": [
+      "Offtake agreement",
+      "Stream"
+    ]
+  },
+  {
+    "term": "Net present value",
+    "abbr": "NPV",
+    "definition": "The sum of a project's expected future cash flows discounted at a required rate of return, less the initial investment.",
+    "plain": "What a project is worth today, after allowing for the time value of money and risk.",
+    "related": [
+      "Internal rate of return",
+      "Payback period"
+    ]
+  },
+  {
+    "term": "Internal rate of return",
+    "abbr": "IRR",
+    "definition": "The discount rate at which a project's net present value equals zero.",
+    "plain": "The return a project is expected to earn on its investment.",
+    "related": [
+      "Net present value"
+    ]
+  },
+  {
+    "term": "Payback period",
+    "definition": "The time taken for a project's cumulative cash flows to repay its initial investment.",
+    "plain": "How long it takes to get your money back.",
+    "related": [
+      "Net present value"
+    ]
+  },
+  {
+    "term": "Artisanal and small-scale mining",
+    "abbr": "ASM",
+    "definition": "Mining by individuals, groups or small enterprises using limited mechanisation, which may be formal or informal.",
+    "plain": "Small-scale mining by individuals or small groups, often by hand.",
+    "related": [
+      "OECD Due Diligence Guidance",
+      "3TG"
+    ]
+  }
+]

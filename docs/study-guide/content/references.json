@@ -1,0 +1,233 @@
+{
+  "usgs2026": {
+    "short": "USGS, 2026",
+    "full": "U.S. Geological Survey (2026). *Mineral Commodity Summaries 2026*. Reston, VA: U.S. Geological Survey. Published February 2026; production figures for 2025 are USGS estimates.",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+  },
+  "mcsa2026": {
+    "short": "Minerals Council South Africa, 2026a",
+    "full": "Minerals Council South Africa (2026). *Facts and Figures 2025* and launch media statement, Cape Town, 9 February 2026. Covers the nine months to September 2025.",
+    "url": "https://www.mineralscouncil.org.za"
+  },
+  "mprda": {
+    "short": "MPRDA, 2002",
+    "full": "Republic of South Africa (2002). *Mineral and Petroleum Resources Development Act 28 of 2002*, as amended.",
+    "url": "https://www.gov.za/documents/mineral-and-petroleum-resources-development-act"
+  },
+  "samrec2016": {
+    "short": "SAMREC, 2016",
+    "full": "SAMCODES Standards Committee (2016). *The South African Code for the Reporting of Exploration Results, Mineral Resources and Mineral Reserves (The SAMREC Code), 2016 Edition*.",
+    "url": "https://www.samcode.co.za"
+  },
+  "wbpink2026": {
+    "short": "World Bank, 2026a",
+    "full": "World Bank (2026). *Commodity Price Data (The Pink Sheet)*, monthly prices, updated 2 December 2026.",
+    "url": "https://www.worldbank.org/en/research/commodity-markets"
+  },
+  "wbcmo2026": {
+    "short": "World Bank, 2026b",
+    "full": "World Bank (2026). *Commodity Markets Outlook*, October 2026. Washington, DC: World Bank.",
+    "url": "https://www.worldbank.org/en/research/commodity-markets",
+    "further": true
+  },
+  "oecd2016": {
+    "short": "OECD, 2016",
+    "full": "OECD (2016). *OECD Due Diligence Guidance for Responsible Supply Chains of Minerals from Conflict-Affected and High-Risk Areas*, Third Edition. Paris: OECD Publishing.",
+    "url": "https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-supply-chains-of-minerals-from-conflict-affected-and-high-risk-areas_9789264252479-en.html",
+    "further": true
+  },
+  "reuters2025tcrc": {
+    "short": "Reuters, 2025",
+    "full": "Reuters (2025). \"Antofagasta agrees zero copper processing charges for 2026 with Chinese smelter\", 19 December 2025, republished by Kitco News.",
+    "url": "https://www.kitco.com/news/off-the-wire/2025-12-19/antofagasta-agrees-zero-copper-processing-charges-2026-chinese-smelter"
+  },
+  "rbct2026": {
+    "short": "RBCT, 2026",
+    "full": "Richards Bay Coal Terminal (2026). *Sustainability Report for the year ended 31 December 2025*. Richards Bay: RBCT.",
+    "url": "https://rbct.co.za/wp-content/uploads/2026/08/RBCT-2025-SD-Final.pdf"
+  },
+  "charter2018": {
+    "short": "Mining Charter, 2018",
+    "full": "Department of Mineral Resources (2018). *Broad-Based Socio-Economic Empowerment Charter for the Mining and Minerals Industry, 2018*. Government Gazette No. 41934, 27 September 2018.",
+    "url": "https://www.gov.za/sites/default/files/gcis_document/201809/41934gon1002.pdf"
+  },
+  "mcsa2021charter": {
+    "short": "High Court, 2021",
+    "full": "Minerals Council of South Africa v Minister of Mineral Resources and Energy and Others, Case No. 20341/19, Gauteng Division of the High Court, Pretoria, judgment of 21 September 2021."
+  },
+  "mercuria2021": {
+    "short": "Bloomberg, 2021",
+    "full": "Bloomberg News (2021). \"Trader buys $36 million of copper and gets painted rocks instead\", 9 March 2021, republished by Mining.com.",
+    "url": "https://www.mining.com/web/trader-buys-36-million-of-copper-and-gets-painted-rocks-instead/"
+  },
+  "trafigura2024lar": {
+    "short": "Trafigura, 2024",
+    "full": "Trafigura (2024). \"Trafigura and Kamoa-Kakula sign agreements to become first customers of the Lobito Atlantic Railway\", press release, 7 February 2024.",
+    "url": "https://www.trafigura.com/news-and-insights/press-releases/2024/trafigura-and-kamoa-kakula-sign-agreements-to-become-first-customers-of-the-lobito-atlantic-railway/"
+  },
+  "mcsa2026prod": {
+    "short": "Minerals Council South Africa, 2026b",
+    "full": "Minerals Council South Africa (2026). \"2025 mining production grew by 0.1% while primary minerals sales jumped by 7.3%\". Economic brief, 13 February 2026. Based on Statistics South Africa and Minerals Council data.",
+    "url": "https://www.mineralscouncil.org.za"
+  },
+  "eskom2021coal": {
+    "short": "Eskom, 2021",
+    "full": "Eskom (2021). *Coal in South Africa*. Fact sheet CO-0007, revision 16. Johannesburg: Eskom Holdings SOC Ltd.",
+    "url": "https://www.eskom.co.za/wp-content/uploads/2021/08/CO-0007-Coal-in-SA-Rev-16.pdf"
+  },
+  "iso1928": {
+    "short": "ISO 1928",
+    "full": "International Organization for Standardization (2020). *ISO 1928:2020 Coal and coke — Determination of gross calorific value*. Geneva: ISO. Includes the calculation of net calorific value."
+  },
+  "pma2005": {
+    "short": "Precious Metals Act, 2005",
+    "full": "Republic of South Africa (2005). *Precious Metals Act 37 of 2005*, as amended. Administered by the South African Diamond and Precious Metals Regulator.",
+    "url": "https://www.gov.za/documents/precious-metals-act"
+  },
+  "diamondsact1986": {
+    "short": "Diamonds Act, 1986",
+    "full": "Republic of South Africa (1986). *Diamonds Act 56 of 1986*, as amended. Administered by the South African Diamond and Precious Metals Regulator."
+  },
+  "iosco2012": {
+    "short": "IOSCO, 2012",
+    "full": "International Organization of Securities Commissions (2012). *Principles for Oil Price Reporting Agencies*. Final report FR06/12, October 2012. Madrid: IOSCO.",
+    "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD391.pdf"
+  },
+  "ppa1977": {
+    "short": "Petroleum Products Act, 1977",
+    "full": "Republic of South Africa (1977). *Petroleum Products Act 120 of 1977*, as amended, including by the Petroleum Products Amendment Act 58 of 2003 (licensing, section 2A) and the Petroleum Products Amendment Act 2 of 2005 (definition of \"wholesale\").",
+    "url": "https://www.polity.org.za/attachment.php?aa_id=1959"
+  },
+  "dmpr2026dec": {
+    "short": "DMPR, 2026",
+    "full": "Department of Mineral and Petroleum Resources (2026). *Media statement: fuel price changes effective Wednesday 2 December 2026*. Released by the Central Energy Fund (SOC) Ltd on behalf of the DMPR, 27 November 2026. Includes Annexure 1, composition of the Gauteng retail price of petrol and wholesale prices of diesel and illuminating paraffin.",
+    "url": "https://www.thesouthafrican.com/wp-content/uploads/2026/12/Press-Release-27-November-2026-Change-02-December-2026.pdf"
+  },
+  "sars2026refund": {
+    "short": "SARS, 2026",
+    "full": "Minister of Finance (2026). *Amendment of Schedule No. 6 (No. 6/3/66) to the Customs and Excise Act, 1964*, Government Notice R.7300, Government Gazette No. 54412, 27 March 2026, with effect from 1 April 2026 (extent of diesel refunds, Note 6(b) to Part 3 of Schedule 6).",
+    "url": "https://www.sars.gov.za/wp-content/uploads/2026/Legal-LSec-CE-TA-2026-10-%E2%80%93-R7300-GG-54412-Sch6-P3-6-3-66-consequence-of-the-increase-in-the-general-fuel-levy-and-RAF-levy-27-March-2026.pdf"
+  },
+  "fiasa2026": {
+    "short": "Fuels Industry Association of South Africa, 2026",
+    "full": "Fuels Industry Association of South Africa (2026). Industry facts on liquid fuel supply, demand, infrastructure and economic contribution, published on the Association's website.",
+    "url": "https://fuelsindustry.org.za/"
+  },
+  "reuters2026sapref": {
+    "short": "Reuters, 2026",
+    "full": "Reuters (2026). \"South Africa faces $8 billion bill to revive state-owned refineries\", Cape Town, 23 September 2026."
+  },
+  "puma2026q2": {
+    "short": "Puma Energy, 2026",
+    "full": "Puma Energy (2026). *Results report, Q2 2026*. Includes the company's shareholding structure.",
+    "url": "https://pumaenergy.com/wp-content/uploads/2026/08/Puma-Energy-Results-report-Q2-2026.pdf"
+  },
+  "pumaza2026": {
+    "short": "Puma Energy South Africa, 2026",
+    "full": "Puma Energy (2026). *South Africa: our solutions and services*. Country page, pumaenergy.com, accessed 2026.",
+    "url": "https://pumaenergy.com/country/south-africa/"
+  },
+  "trafigura2025puma": {
+    "short": "Trafigura, 2025",
+    "full": "Trafigura (2025). \"Puma Energy announces new Chairman of the Board\", press release, March 2025, noting that Trafigura took a controlling stake in and integrated Puma Energy in 2021.",
+    "url": "https://www.trafigura.com/news-and-insights/press-releases/2025/puma-energy-announces-new-chairman-of-the-board/"
+  },
+  "kalm2026web": {
+    "short": "KALM Group, 2026",
+    "full": "KALM Group (Pty) Ltd (2026). Company website, About, Fuel Supply Solutions and Lubricants pages.",
+    "url": "https://kalmafrica.co.za"
+  },
+  "indaba2026transnet": {
+    "short": "Mining Indaba, 2026c",
+    "full": "Investing in African Mining Indaba (2026). \"Transnet gains momentum as rail reform and investment reshape mining logistics\", September 2026, reporting Transnet's results for the year ended 31 March 2026.",
+    "url": "https://miningindaba.com/articles/transnet-momentum-rail-investment-reshape-mining"
+  },
+  "railjournal2026": {
+    "short": "International Railway Journal, 2026",
+    "full": "International Railway Journal (2026). \"Transnet opens network to competition\", May 2026.",
+    "url": "https://www.railjournal.com/freight/transnet-opens-network-to-competition/"
+  },
+  "mpdc2026": {
+    "short": "Financial Afrik, 2026",
+    "full": "Financial Afrik (2026). \"Mozambique : le port de Maputo enregistre une hausse de 3,4% du fret\", 15 January 2026, reporting Maputo Port Development Company data for 2025.",
+    "url": "https://www.financialafrik.com/2026/01/15/mozambique-le-port-de-maputo-enregistre-une-hausse-de-34-du-fret-et-489-millions-de-dollars-verses-a-letat/"
+  },
+  "portmaputo": {
+    "short": "Port of Maputo, n.d.",
+    "full": "Maputo Port Development Company. \"Sobre nós\" (About us), portmaputo.com, accessed 2026. Records the extension of the port concession in February 2024 to 2058.",
+    "url": "https://www.portmaputo.com/pt/quem-somos/sobre-nos/"
+  },
+  "icc2020": {
+    "short": "ICC, 2019",
+    "full": "International Chamber of Commerce (2019). *Incoterms® 2020: ICC Rules for the Use of Domestic and International Trade Terms*. ICC Publication No. 723E. Paris: ICC. In force from 1 January 2020."
+  },
+  "ucp600": {
+    "short": "ICC, 2007",
+    "full": "International Chamber of Commerce (2007). *ICC Uniform Customs and Practice for Documentary Credits, 2007 Revision (UCP 600)*. ICC Publication No. 600. Paris: ICC."
+  },
+  "reuters2014qingdao": {
+    "short": "Reuters, 2014",
+    "full": "Reuters (2014). \"After China port fraud probe, messy legal fight chills metal trade\", 3 August 2014, republished by Investing.com.",
+    "url": "https://www.investing.com/news/stock-market-news/after-china-port-fraud-probe,-messy-legal-fight-chills-metal-trade-300359"
+  },
+  "trafigura2023nickel": {
+    "short": "Trafigura, 2023",
+    "full": "Trafigura (2023). \"Statement re legal action\", press release, Geneva, 9 February 2023, on systematic fraud relating to nickel cargoes by companies connected to Mr Prateek Gupta.",
+    "url": "https://www.trafigura.com/news-and-insights/press-releases/2023/statement-re-legal-action/"
+  },
+  "hinleong2024": {
+    "short": "Straits Times, 2024",
+    "full": "The Straits Times (2024). \"Hin Leong founder O.K. Lim gets 17½ years' jail for cheating, forgery\", Singapore, 18 November 2024.",
+    "url": "https://www.straitstimes.com/singapore/courts-crime/hin-leong-founder-lim-oon-kuin-given-17-and-half-year-jail-term-for-cheating-forgery"
+  },
+  "unctad2025goldbod": {
+    "short": "UNCTAD, 2025",
+    "full": "UNCTAD Investment Policy Monitor (2025). \"Ghana: Adopted law vesting the Ghana Gold Board (GoldBod) with monopoly\", reporting the Ghana Gold Board Act, 2025 (Act 1140), adopted on 2 April 2025.",
+    "url": "https://investmentpolicy.unctad.org/investment-policy-monitor/measures/5048/adopted-law-vesting-the-ghana-gold-board-goldbod-with-monopoly"
+  },
+  "mongabay2026": {
+    "short": "Mongabay, 2026",
+    "full": "Mongabay (2026). \"Hopes and fears as Guinea exports iron ore from Simandou mines\", January 2026.",
+    "url": "https://news.mongabay.com/2026/01/hopes-and-fears-as-guinea-exports-iron-ore-from-simandou-mines/"
+  },
+  "indaba2026": {
+    "short": "Mining Indaba, 2026a",
+    "full": "Investing in African Mining Indaba (2026). \"Africa speaks with one voice as new mining era dawns\", February 2026, on the 32nd edition of the event.",
+    "url": "https://miningindaba.com/articles/africa-speaks-with-one-voice"
+  },
+  "indaba2027": {
+    "short": "Mining Indaba, 2026b",
+    "full": "Investing in African Mining Indaba (2026). Event information for Mining Indaba 2027, 8 to 11 February 2027, Cape Town International Convention Centre.",
+    "url": "https://miningindaba.com/event-brochure"
+  },
+  "royaltyact2008": {
+    "short": "Royalty Act, 2008",
+    "full": "Republic of South Africa (2008). *Mineral and Petroleum Resources Royalty Act 28 of 2008*, as amended.",
+    "url": "https://www.gov.za/documents/mineral-and-petroleum-resources-royalty-act"
+  },
+  "fica2001": {
+    "short": "FIC Act, 2001",
+    "full": "Republic of South Africa (2001). *Financial Intelligence Centre Act 38 of 2001*, as amended, including by the General Laws (Anti-Money Laundering and Combating Terrorism Financing) Amendment Act 22 of 2022.",
+    "url": "https://www.fic.gov.za"
+  },
+  "popia2013": {
+    "short": "POPIA, 2013",
+    "full": "Republic of South Africa (2013). *Protection of Personal Information Act 4 of 2013*."
+  },
+  "bbbee2003": {
+    "short": "B-BBEE Act, 2003",
+    "full": "Republic of South Africa (2003). *Broad-Based Black Economic Empowerment Act 53 of 2003*, as amended, and the Codes of Good Practice issued under it."
+  },
+  "peca2004": {
+    "short": "PRECCA, 2004",
+    "full": "Republic of South Africa (2004). *Prevention and Combating of Corrupt Activities Act 12 of 2004*."
+  },
+  "companiesact2008": {
+    "short": "Companies Act, 2008",
+    "full": "Republic of South Africa (2008). *Companies Act 71 of 2008*, as amended, including the beneficial ownership disclosure requirements introduced by the General Laws (Anti-Money Laundering and Combating Terrorism Financing) Amendment Act 22 of 2022."
+  },
+  "pppfa2022": {
+    "short": "Preferential Procurement Regulations, 2022",
+    "full": "National Treasury (2022). *Preferential Procurement Regulations, 2022*, issued under the Preferential Procurement Policy Framework Act 5 of 2000. Government Gazette No. 47452, 4 November 2022, in force from 16 January 2023."
+  }
+}

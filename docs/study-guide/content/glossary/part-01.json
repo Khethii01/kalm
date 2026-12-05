@@ -1,0 +1,191 @@
+[
+  {
+    "term": "Ore",
+    "definition": "Rock containing one or more valuable minerals in a concentration high enough to be extracted at a profit under prevailing prices, costs and technology.",
+    "plain": "Rock worth mining. If the price falls or costs rise, the same rock can stop being ore.",
+    "example": "A chromitite seam is ore if the chrome it contains can be mined, upgraded and sold for more than it costs to do so.",
+    "related": [
+      "Mineral",
+      "Grade",
+      "Gangue"
+    ]
+  },
+  {
+    "term": "Mineral",
+    "definition": "A naturally occurring inorganic solid with a defined chemical composition and crystal structure.",
+    "plain": "A specific natural compound found in rock, such as chromite or chalcopyrite.",
+    "example": "Chromite is the mineral from which chrome is obtained; chalcopyrite is the main copper mineral in many deposits.",
+    "related": [
+      "Ore",
+      "Mineral commodity"
+    ]
+  },
+  {
+    "term": "Mineral commodity",
+    "definition": "A mineral product traded on the basis of standard, measurable specifications so that material from different producers can be compared and substituted.",
+    "plain": "A mined product that buyers can buy by specification without seeing the mine.",
+    "example": "Chrome concentrate specified at 42% Cr₂O₃ with a stated chrome-to-iron ratio and moisture limit.",
+    "related": [
+      "Specification",
+      "Concentrate"
+    ]
+  },
+  {
+    "term": "Concentrate",
+    "definition": "The product of a mineral processing plant in which the valuable mineral has been separated from most of the waste rock, raising its grade.",
+    "plain": "Upgraded ore: most of the rock has been removed so that what remains is rich in the valuable mineral.",
+    "example": "Copper ore at under 1% copper can be upgraded into a concentrate of around 25% copper or more.",
+    "related": [
+      "Beneficiation",
+      "Grade",
+      "Tailings"
+    ]
+  },
+  {
+    "term": "Specification",
+    "definition": "The set of measured properties of a commodity (grade, impurities, size, moisture and other parameters) that defines it for sale and against which it is tested.",
+    "plain": "The product's measurable description, which the buyer pays for and tests against.",
+    "example": "A coal specification states calorific value, ash, sulphur, volatile matter, moisture and size.",
+    "related": [
+      "Certificate of analysis",
+      "Penalty elements"
+    ]
+  },
+  {
+    "term": "Ferroalloy",
+    "definition": "An alloy of iron with a high proportion of another element, used to add that element to steel or cast iron.",
+    "plain": "A metal mix used as an ingredient in steelmaking.",
+    "example": "Ferrochrome adds chromium to stainless steel; silicomanganese adds manganese and silicon to carbon steel.",
+    "related": [
+      "Ferrochrome",
+      "Ferromanganese",
+      "Silicomanganese"
+    ]
+  },
+  {
+    "term": "Base metal",
+    "definition": "A common, non-precious metal, especially copper, nickel, zinc, lead, tin and aluminium.",
+    "plain": "Everyday industrial metals, as opposed to precious metals.",
+    "example": "Copper and aluminium are base metals traded on the London Metal Exchange.",
+    "related": [
+      "Precious Metals Act",
+      "London Metal Exchange"
+    ]
+  },
+  {
+    "term": "Critical minerals",
+    "definition": "Minerals designated by a government as essential to its economy or security and subject to supply risk; lists differ by country and change over time.",
+    "plain": "Minerals a government worries about running short of.",
+    "example": "In November 2025 the United States added copper and metallurgical coal to its critical minerals list.",
+    "related": [
+      "Beneficiation"
+    ]
+  },
+  {
+    "term": "Commodity cycle",
+    "definition": "The recurring pattern of rising and falling commodity prices caused by demand that changes quickly and supply that responds slowly.",
+    "plain": "Booms and busts: high prices cause new mines, new mines cause oversupply, oversupply causes low prices, low prices close mines.",
+    "example": "A shortage raises prices, investors fund new mines, and several years later the new output pushes prices down.",
+    "related": [
+      "Price taker",
+      "Cost curve"
+    ]
+  },
+  {
+    "term": "Price taker",
+    "definition": "A producer that cannot influence the market price of its product and must accept the prevailing price.",
+    "plain": "A seller who has to accept whatever the market pays.",
+    "example": "A single copper mine sells at the market price regardless of its own costs.",
+    "related": [
+      "Commodity cycle",
+      "Cost curve"
+    ]
+  },
+  {
+    "term": "Cash cost",
+    "definition": "The operating cost of producing and delivering a unit of product, including mining, processing, transport, royalties and site overheads but excluding depreciation and the recovery of past capital.",
+    "plain": "What it costs to produce one more tonne, in cash, right now.",
+    "example": "A mine with a cash cost of US$180 per tonne makes an operating margin of US$60 per tonne when the price is US$240.",
+    "related": [
+      "Sustaining capital",
+      "Cost curve"
+    ]
+  },
+  {
+    "term": "Cost curve",
+    "definition": "A ranking of all producers of a commodity from lowest to highest unit cost, with each producer's output shown cumulatively.",
+    "plain": "A chart showing which mines are cheap to run and which are expensive, and how much each produces.",
+    "example": "When prices fall, producers at the high-cost end of the curve are the first to cut output.",
+    "related": [
+      "Marginal producer",
+      "Cash cost"
+    ]
+  },
+  {
+    "term": "Marginal producer",
+    "definition": "The highest-cost producer whose output is still needed to meet demand; over the long run its costs tend to anchor the market price.",
+    "plain": "The most expensive mine the world still needs. If the price stays below its costs, it closes.",
+    "related": [
+      "Cost curve",
+      "Commodity cycle"
+    ]
+  },
+  {
+    "term": "Sustaining capital",
+    "definition": "Capital expenditure needed to maintain an existing operation's production, such as replacing equipment or extending the mine, as distinct from expansion capital.",
+    "plain": "The money a mine must keep spending just to keep going.",
+    "related": [
+      "Cash cost"
+    ]
+  },
+  {
+    "term": "Beneficiation",
+    "definition": "Any process that increases the value of a mineral product, from upgrading ore into concentrate to smelting and refining it into metal or manufacturing it into finished goods.",
+    "plain": "Adding value to minerals before selling them.",
+    "example": "Smelting South African chrome ore into ferrochrome in South Africa rather than exporting the ore.",
+    "related": [
+      "Concentrate",
+      "Smelter"
+    ]
+  },
+  {
+    "term": "Resource curse",
+    "definition": "The tendency of some resource-rich countries to experience weaker economic development, greater volatility or poorer governance than expected, often because they export raw materials without building wider industrial links.",
+    "plain": "Being rich in minerals but staying poor because the benefits are not spread through the economy.",
+    "related": [
+      "Beneficiation"
+    ]
+  },
+  {
+    "term": "Strip ratio",
+    "definition": "In open-pit mining, the quantity of waste rock that must be removed for each unit of ore mined.",
+    "plain": "How much rubbish you must dig up to reach each tonne of ore.",
+    "example": "A strip ratio of 6:1 means six tonnes of waste are moved for every tonne of ore.",
+    "related": [
+      "Open-pit mining",
+      "Grade"
+    ]
+  },
+  {
+    "term": "Recovery",
+    "definition": "The proportion of the valuable mineral or metal in the ore feed that a processing plant captures in its product.",
+    "plain": "How much of the valuable material the plant actually manages to keep.",
+    "example": "A plant with 85% recovery puts 85% of the copper in the ore into its concentrate; the rest goes to tailings.",
+    "related": [
+      "Concentrate",
+      "Tailings",
+      "Grade"
+    ]
+  },
+  {
+    "term": "Grade",
+    "definition": "The concentration of a valuable element or compound in ore, concentrate or product, usually expressed as a percentage or in grams per tonne.",
+    "plain": "How much of the good stuff is in the material.",
+    "example": "Copper ore grading 0.8% Cu; chrome concentrate grading 42% Cr₂O₃; gold ore grading 5 g/t.",
+    "related": [
+      "Ore",
+      "Certificate of analysis",
+      "Concentrate"
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+Every commodity KALM will ever trade starts in the ground. Before a reader can evaluate a chrome offer, negotiate an offtake or judge a logistics plan, they need to understand the industry that produces the product: how deposits are found and developed, how ore becomes a saleable concentrate or metal, who owns what, how mining companies earn money and why the industry moves in cycles.
+
+Part I builds that foundation. It explains the global mining industry and its economics, the value chain from exploration to the industrial end-user, mining and processing methods, the business and ownership structures of mining, and the particular character of mining in Africa and South Africa. Nothing here assumes prior knowledge of geology, engineering or finance.

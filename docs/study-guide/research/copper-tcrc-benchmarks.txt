@@ -1,0 +1,10 @@
+Copper concentrate annual benchmark treatment and refining charges (TC/RC), as reported in the trade press.
+Verified from multiple news reports, December 2025 to November 2026:
+- 2024 benchmark: US$80 per dmt / 8.0 US cents per lb (as reported).
+- 2025 benchmark: US$21.25 per dmt / 2.125 US cents per lb.
+- 2026 benchmark: US$0 per dmt / 0 US cents per lb, agreed in December 2025 between Antofagasta and a Chinese smelter
+  (Reuters via Kitco, 19 Dec 2025: https://www.kitco.com/news/off-the-wire/2025-12-19/antofagasta-agrees-zero-copper-processing-charges-2026-chinese-smelter ;
+   Mining.com, 19 Dec 2025: https://www.mining.com/web/antofagasta-agrees-zero-copper-processing-charges-for-2026-with-chinese-smelter/).
+- Spot TCs were reported below zero in mid-2026 (around minus US$126.80/t, Argus, as reported by secondary outlets, June-July 2026). Treat as indicative.
+- July 2026: Antofagasta reported to agree spot-indexed term sales with a floor with some Chinese smelters (SMM via Kitco, 1 July 2026).
+Use: illustrates that TC/RC can be zero or negative when concentrate is scarce relative to smelting capacity. Worked examples in the guide use illustrative TC/RC, labelled as such.

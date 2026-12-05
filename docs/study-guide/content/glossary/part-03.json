@@ -1,0 +1,581 @@
+[
+  {
+    "term": "Physical trading",
+    "definition": "The purchase, sale and delivery of real commodities, in which the trader takes title to goods.",
+    "plain": "Trading real goods, not just contracts on paper.",
+    "related": [
+      "Paper trading",
+      "Principal trader"
+    ]
+  },
+  {
+    "term": "Paper trading",
+    "definition": "Trading in financial contracts such as futures, swaps and options whose value depends on commodity prices, usually settled in cash.",
+    "plain": "Trading price contracts rather than the goods themselves.",
+    "related": [
+      "Physical trading",
+      "Hedging"
+    ]
+  },
+  {
+    "term": "Hedging",
+    "definition": "Taking a position in a derivative or physical contract that offsets the price risk of an existing or expected physical position.",
+    "plain": "Protecting yourself against price moves.",
+    "related": [
+      "Paper trading",
+      "Quotational period"
+    ]
+  },
+  {
+    "term": "Spot transaction",
+    "definition": "A single sale of a defined quantity for near-term delivery at a price agreed now or set over a short pricing period.",
+    "plain": "A one-off deal for prompt delivery.",
+    "related": [
+      "Term contract"
+    ]
+  },
+  {
+    "term": "Term contract",
+    "definition": "A contract providing for regular deliveries over an extended period, usually with an index-linked or periodically reset price.",
+    "plain": "A supply deal that runs for months or years.",
+    "related": [
+      "Spot transaction",
+      "Offtake agreement"
+    ]
+  },
+  {
+    "term": "Arbitrage",
+    "definition": "Profiting from a price difference between locations, times or qualities that exceeds the cost of transforming the commodity between them.",
+    "plain": "Buying where or when it is cheap and selling where or when it is dear.",
+    "related": [
+      "Cash-and-carry trade",
+      "Contango"
+    ]
+  },
+  {
+    "term": "Contango",
+    "definition": "A market structure in which prices for future delivery are higher than the spot price.",
+    "plain": "Later is dearer than now.",
+    "related": [
+      "Backwardation",
+      "Cash-and-carry trade"
+    ]
+  },
+  {
+    "term": "Backwardation",
+    "definition": "A market structure in which prices for future delivery are lower than the spot price, typically when prompt supply is scarce.",
+    "plain": "Now is dearer than later.",
+    "related": [
+      "Contango"
+    ]
+  },
+  {
+    "term": "Cash-and-carry trade",
+    "definition": "Buying a commodity for prompt delivery, storing and financing it, and selling it for future delivery when the contango exceeds the cost of carry.",
+    "plain": "Buy now, store, sell later at a locked-in higher price.",
+    "related": [
+      "Contango",
+      "Cost of carry"
+    ]
+  },
+  {
+    "term": "Cost of carry",
+    "definition": "The total cost of holding a commodity over a period, including finance, storage and insurance.",
+    "plain": "What it costs to keep the goods until you sell them.",
+    "related": [
+      "Cash-and-carry trade"
+    ]
+  },
+  {
+    "term": "Gross spread",
+    "definition": "The difference between sale price and purchase price on a comparable unit basis, before transaction costs.",
+    "plain": "Sale price minus purchase price.",
+    "related": [
+      "Net margin"
+    ]
+  },
+  {
+    "term": "Net margin",
+    "definition": "The gross spread less freight, insurance, inspection, finance, banking and other transaction costs.",
+    "plain": "What the trader actually makes.",
+    "example": "A US$40 per dmt spread may leave a net margin of about US$6 per dmt.",
+    "related": [
+      "Gross spread"
+    ]
+  },
+  {
+    "term": "Intermediary",
+    "definition": "A party that introduces or represents buyers or sellers without taking title to the goods, paid by commission or fee.",
+    "plain": "A go-between who does not own the goods.",
+    "related": [
+      "Broker",
+      "Agent",
+      "Principal trader"
+    ]
+  },
+  {
+    "term": "Agent",
+    "definition": "A party appointed by a principal to negotiate or conclude transactions on the principal's behalf, within the authority given.",
+    "plain": "Someone who acts for a buyer or seller.",
+    "related": [
+      "Agency agreement",
+      "Mandate"
+    ]
+  },
+  {
+    "term": "Daisy chain",
+    "definition": "A long sequence of intermediaries between the party with the product and the party with the money, each adding a commission.",
+    "plain": "Too many middlemen.",
+    "related": [
+      "Intermediary",
+      "Irrevocable master fee protection agreement"
+    ]
+  },
+  {
+    "term": "Mandate",
+    "definition": "A written authority from a principal appointing a person or company to represent it within stated limits.",
+    "plain": "Written permission to act for a company.",
+    "related": [
+      "Agent",
+      "Agency agreement"
+    ]
+  },
+  {
+    "term": "Commission",
+    "definition": "The fee paid to an intermediary for an introduction or representation, usually a fixed amount per tonne or a percentage of invoice value.",
+    "plain": "The middleman's fee.",
+    "related": [
+      "Commission agreement",
+      "Intermediary"
+    ]
+  },
+  {
+    "term": "Commission agreement",
+    "definition": "An agreement recording the commission payable to an intermediary, by whom, on which transactions and when.",
+    "plain": "The written deal on who pays the middleman.",
+    "related": [
+      "Commission",
+      "Non-circumvention, non-disclosure agreement"
+    ]
+  },
+  {
+    "term": "Non-circumvention, non-disclosure agreement",
+    "abbr": "NCNDA",
+    "definition": "An agreement in which parties undertake to keep information confidential and not to bypass each other to deal directly with introduced contacts.",
+    "plain": "A promise not to share secrets or go around the introducer.",
+    "related": [
+      "Commission agreement",
+      "Irrevocable master fee protection agreement"
+    ]
+  },
+  {
+    "term": "Irrevocable master fee protection agreement",
+    "abbr": "IMFPA",
+    "definition": "A document used in broker networks that purports to bind a buyer or seller to pay a chain of intermediaries from each transaction; rarely signed by established principals.",
+    "plain": "A paper promising fees to a chain of brokers.",
+    "related": [
+      "Daisy chain",
+      "Non-circumvention, non-disclosure agreement"
+    ]
+  },
+  {
+    "term": "Expression of interest",
+    "abbr": "EOI",
+    "definition": "A non-binding statement that a party is interested in a transaction in principle.",
+    "plain": "We are interested; let us talk.",
+    "related": [
+      "Letter of intent"
+    ]
+  },
+  {
+    "term": "Letter of intent",
+    "abbr": "LOI",
+    "definition": "A document setting out the main terms on which a party intends to proceed, as a basis for negotiating a contract; normally stated to be non-binding.",
+    "plain": "A written outline of a deal you want to do.",
+    "related": [
+      "Expression of interest",
+      "Sale and purchase agreement"
+    ]
+  },
+  {
+    "term": "Soft corporate offer",
+    "abbr": "SCO",
+    "definition": "A seller's indicative, non-binding offer stating product, specification, quantity, delivery, indicative price and payment terms.",
+    "plain": "A seller's rough offer.",
+    "related": [
+      "Full corporate offer"
+    ]
+  },
+  {
+    "term": "Full corporate offer",
+    "abbr": "FCO",
+    "definition": "A seller's firm offer with a validity period, intended to become a contract if accepted without changes; the term is used mainly in broker networks.",
+    "plain": "A seller's firm offer.",
+    "related": [
+      "Soft corporate offer",
+      "Firm offer"
+    ]
+  },
+  {
+    "term": "Firm offer",
+    "definition": "An offer on definite terms, open for acceptance for a stated period, which becomes a contract if accepted without changes.",
+    "plain": "An offer you can accept and be bound.",
+    "related": [
+      "Full corporate offer"
+    ]
+  },
+  {
+    "term": "Irrevocable corporate purchase order",
+    "abbr": "ICPO",
+    "definition": "A document used in broker networks in which a buyer states it will buy on stated terms; not a recognised instrument of established commodity trade.",
+    "plain": "A buyer's 'purchase order' from broker procedures.",
+    "related": [
+      "Full corporate offer",
+      "Daisy chain"
+    ]
+  },
+  {
+    "term": "Sale and purchase agreement",
+    "abbr": "SPA",
+    "definition": "The full contract between seller and buyer covering product, quantity, price, delivery, inspection, payment, risk and title, liability and disputes.",
+    "plain": "The main sales contract.",
+    "related": [
+      "Letter of intent",
+      "Back-to-back trade"
+    ]
+  },
+  {
+    "term": "Quantity tolerance",
+    "definition": "The permitted variation from the contract quantity, such as plus or minus 10%, exercisable at a named party's option.",
+    "plain": "How much more or less than the stated tonnage may be delivered.",
+    "related": [
+      "Sale and purchase agreement",
+      "Back-to-back trade"
+    ]
+  },
+  {
+    "term": "Back-to-back trade",
+    "definition": "A trade in which a trader buys and sells on matching terms so that its obligations on one side are covered by its rights on the other.",
+    "plain": "Buying and selling on the same terms at the same time.",
+    "related": [
+      "Sale and purchase agreement",
+      "Quantity tolerance"
+    ]
+  },
+  {
+    "term": "Force majeure",
+    "definition": "A contract clause relieving a party from liability for failure to perform caused by defined events beyond its reasonable control.",
+    "plain": "An excuse for non-performance when something out of your control happens.",
+    "related": [
+      "Sale and purchase agreement"
+    ]
+  },
+  {
+    "term": "Governing law",
+    "definition": "The system of law chosen by the parties to interpret and govern their contract.",
+    "plain": "Which country's law applies.",
+    "related": [
+      "Arbitration"
+    ]
+  },
+  {
+    "term": "Arbitration",
+    "definition": "Private resolution of disputes by one or more arbitrators under agreed rules, producing an award enforceable under the New York Convention.",
+    "plain": "A private court for business disputes.",
+    "related": [
+      "Governing law",
+      "New York Convention"
+    ]
+  },
+  {
+    "term": "New York Convention",
+    "definition": "The 1958 United Nations Convention on the Recognition and Enforcement of Foreign Arbitral Awards, which allows arbitral awards to be enforced in member countries.",
+    "plain": "The treaty that makes arbitration awards enforceable abroad.",
+    "related": [
+      "Arbitration"
+    ]
+  },
+  {
+    "term": "Consignment stock",
+    "definition": "Goods placed at or near a customer's premises that remain the supplier's property until the customer draws them.",
+    "plain": "Stock at the customer's site that is paid for only when used.",
+    "related": [
+      "Supply agreement"
+    ]
+  },
+  {
+    "term": "Agency agreement",
+    "definition": "An agreement appointing an agent to act for a principal, stating products, territory, authority, remuneration and duration.",
+    "plain": "The contract that makes someone your agent.",
+    "related": [
+      "Agent",
+      "Distribution agreement"
+    ]
+  },
+  {
+    "term": "Distribution agreement",
+    "definition": "An agreement under which a distributor buys products from a supplier and resells them in its own name, usually in a defined territory.",
+    "plain": "The contract that lets you resell a supplier's products.",
+    "related": [
+      "Agency agreement"
+    ]
+  },
+  {
+    "term": "Supply agreement",
+    "definition": "A contract governing the continuing supply of goods, such as fuel or lubricants, to a customer, including ordering, delivery, pricing, credit and site obligations.",
+    "plain": "A contract to keep supplying a customer.",
+    "related": [
+      "Consignment stock",
+      "Term contract"
+    ]
+  },
+  {
+    "term": "Contract of affreightment",
+    "abbr": "COA",
+    "definition": "An agreement by a shipowner or operator to carry a stated quantity of cargo over a period in vessels of its choice.",
+    "plain": "A deal to ship a set volume over time.",
+    "related": [
+      "Charter party"
+    ]
+  },
+  {
+    "term": "Bill of lading",
+    "abbr": "B/L",
+    "definition": "A document issued by or for a carrier that is a receipt for goods shipped, evidence of the contract of carriage and, in order form, a document of title.",
+    "plain": "The ship's receipt that also controls who gets the cargo.",
+    "related": [
+      "Mate's receipt",
+      "Document of title",
+      "Letter of credit"
+    ]
+  },
+  {
+    "term": "Document of title",
+    "definition": "A document whose lawful holder is entitled to possession of the goods it represents, such as an order bill of lading.",
+    "plain": "The paper that controls the goods.",
+    "related": [
+      "Bill of lading",
+      "Warehouse receipt"
+    ]
+  },
+  {
+    "term": "Clean bill of lading",
+    "definition": "A bill of lading with no notation of defective condition of the goods or packaging.",
+    "plain": "A B/L that records no damage.",
+    "related": [
+      "Bill of lading"
+    ]
+  },
+  {
+    "term": "Charter party",
+    "definition": "The contract between a shipowner and a charterer for the use of a vessel, for a voyage or a period.",
+    "plain": "The contract to hire a ship.",
+    "related": [
+      "Contract of affreightment",
+      "Bill of lading"
+    ]
+  },
+  {
+    "term": "Mate's receipt",
+    "definition": "A receipt issued by a ship's officer on loading of goods, before the bill of lading is issued.",
+    "plain": "The ship's first receipt for the cargo.",
+    "related": [
+      "Bill of lading"
+    ]
+  },
+  {
+    "term": "Letter of indemnity",
+    "abbr": "LOI (shipping)",
+    "definition": "An undertaking to compensate a carrier for losses if it delivers cargo without production of an original bill of lading.",
+    "plain": "A promise to cover the shipowner if it releases cargo without the original B/L.",
+    "related": [
+      "Bill of lading"
+    ]
+  },
+  {
+    "term": "Certificate of origin",
+    "definition": "A document stating the country in which goods were produced, used for customs, tariffs, sanctions compliance and letters of credit.",
+    "plain": "Proof of where the goods come from.",
+    "related": [
+      "Commercial invoice"
+    ]
+  },
+  {
+    "term": "Packing list",
+    "definition": "A document detailing the contents, marks, weights and seal numbers of each package or container.",
+    "plain": "What is in each box or container.",
+    "related": [
+      "Commercial invoice"
+    ]
+  },
+  {
+    "term": "Inspection certificate",
+    "definition": "A certificate issued by an independent inspector stating matters it has observed or determined, such as quantity, quality and condition.",
+    "plain": "The inspector's official report.",
+    "related": [
+      "Certificate of analysis",
+      "Draft survey"
+    ]
+  },
+  {
+    "term": "Warehouse receipt",
+    "definition": "A document issued by a warehouse operator acknowledging receipt of specified goods held for the depositor; may be used as security for finance.",
+    "plain": "Proof that goods are stored in a warehouse.",
+    "related": [
+      "Document of title"
+    ]
+  },
+  {
+    "term": "Proforma invoice",
+    "definition": "A preliminary invoice issued before shipment, used to apply for letters of credit, permits or foreign exchange.",
+    "plain": "A quote in the form of an invoice.",
+    "related": [
+      "Commercial invoice"
+    ]
+  },
+  {
+    "term": "Commercial invoice",
+    "definition": "The seller's demand for payment for goods supplied, which must match the contract and any letter of credit.",
+    "plain": "The seller's bill.",
+    "related": [
+      "Proforma invoice",
+      "Letter of credit"
+    ]
+  },
+  {
+    "term": "Letter of credit",
+    "abbr": "LC",
+    "definition": "A bank's irrevocable undertaking to pay the beneficiary against presentation of documents that comply with its terms, usually subject to UCP 600.",
+    "plain": "A bank's promise to pay the seller when the right documents are presented.",
+    "related": [
+      "UCP 600",
+      "Confirmation",
+      "MT700"
+    ]
+  },
+  {
+    "term": "UCP 600",
+    "definition": "The International Chamber of Commerce's Uniform Customs and Practice for Documentary Credits, 2007 revision, the rules governing most letters of credit.",
+    "plain": "The rulebook for letters of credit.",
+    "related": [
+      "Letter of credit"
+    ]
+  },
+  {
+    "term": "Confirmation",
+    "definition": "An undertaking by a second bank, in addition to the issuing bank's, to pay under a letter of credit against compliant documents.",
+    "plain": "A second bank also promising to pay.",
+    "related": [
+      "Letter of credit"
+    ]
+  },
+  {
+    "term": "Soft clause",
+    "definition": "A condition in a letter of credit that the beneficiary cannot control, such as a document to be signed by the applicant, which allows the buyer to prevent payment.",
+    "plain": "A trap clause that lets the buyer block payment.",
+    "related": [
+      "Letter of credit"
+    ]
+  },
+  {
+    "term": "MT700",
+    "definition": "The SWIFT message type by which an issuing bank issues a documentary letter of credit.",
+    "plain": "The bank message that issues an LC.",
+    "related": [
+      "Letter of credit",
+      "MT760"
+    ]
+  },
+  {
+    "term": "MT760",
+    "definition": "The SWIFT message type used to issue a guarantee or standby letter of credit.",
+    "plain": "The bank message that issues a guarantee.",
+    "related": [
+      "Standby letter of credit",
+      "MT799"
+    ]
+  },
+  {
+    "term": "MT799",
+    "definition": "A free-format SWIFT message between banks that creates no payment obligation.",
+    "plain": "A bank-to-bank note, not a promise to pay.",
+    "related": [
+      "MT760",
+      "Proof of funds"
+    ]
+  },
+  {
+    "term": "Standby letter of credit",
+    "abbr": "SBLC",
+    "definition": "A bank's undertaking to pay a beneficiary if the bank's customer fails to perform or pay, used as security rather than as the normal means of payment.",
+    "plain": "A bank guarantee in LC form.",
+    "related": [
+      "MT760",
+      "Demand guarantee"
+    ]
+  },
+  {
+    "term": "Proof of funds",
+    "abbr": "POF",
+    "definition": "A bank statement or letter confirming an account balance at a date; not a commitment to pay anyone.",
+    "plain": "Evidence of money in an account on one day.",
+    "related": [
+      "Bank comfort letter",
+      "MT799"
+    ]
+  },
+  {
+    "term": "Bank comfort letter",
+    "abbr": "BCL",
+    "definition": "A letter from a bank about its customer's standing; not a guarantee or payment instrument.",
+    "plain": "A bank reference letter.",
+    "related": [
+      "Proof of funds"
+    ]
+  },
+  {
+    "term": "Know your customer",
+    "abbr": "KYC",
+    "definition": "The process of verifying the identity, ownership, standing and risk of a counterparty before and during a business relationship.",
+    "plain": "Checking who you are dealing with.",
+    "related": [
+      "Counterparty register",
+      "Decision gate"
+    ]
+  },
+  {
+    "term": "Counterparty register",
+    "definition": "A record of every counterparty a business deals with, including verified registration, ownership, licences, products, due diligence and transaction history.",
+    "plain": "Your list of checked business partners.",
+    "related": [
+      "Know your customer"
+    ]
+  },
+  {
+    "term": "Decision gate",
+    "definition": "A point in a transaction at which specified conditions must be satisfied before the transaction proceeds.",
+    "plain": "A stop-and-check point.",
+    "related": [
+      "Know your customer",
+      "Letter of credit"
+    ]
+  },
+  {
+    "term": "Debit note",
+    "definition": "A document increasing the amount owed by a customer after an invoice, for example for final assays or demurrage; a credit note reduces it.",
+    "plain": "An extra bill after the invoice.",
+    "related": [
+      "Final invoice"
+    ]
+  },
+  {
+    "term": "Proof of product",
+    "abbr": "POP",
+    "definition": "Documents offered by a seller as evidence that it holds a commodity; in broker procedures often unverifiable or misused.",
+    "plain": "Papers that are supposed to show the seller has the goods.",
+    "related": [
+      "Decision gate",
+      "Inspection certificate"
+    ]
+  }
+]
