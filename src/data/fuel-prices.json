@@ -2,13 +2,13 @@
   "current": {
     "effective": "2026-12-02",
     "nextAdjustment": "2027-01-06",
-    "provisional": true,
     "source": {
-      "statement": "Media statement released 27 November 2026 (price changes effective 2 December 2026)"
+      "itemId": 3571,
+      "file": "Fuel_Prices_December_2026.zip"
     }
   },
   "scan": {
-    "highestItemId": 3570
+    "highestItemId": 3573
   },
   "zones": {
     "1A": {
