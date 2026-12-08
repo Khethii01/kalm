@@ -66,7 +66,7 @@ export default function Seo({
   // an effect, because effects don't fire on the server.
   if (!isBrowser && sink) {
     const canonicalPath = path ?? location.pathname;
-    const canonical = `${SITE.url}${canonicalPath === "/" ? "" : canonicalPath}`;
+    const canonical = `${SITE.url}${canonicalPath === "/" ? "/" : canonicalPath}`;
     const ogImage = image
       ? image.startsWith("http")
         ? image
@@ -85,7 +85,7 @@ export default function Seo({
 
   useEffect(() => {
     const canonicalPath = path ?? location.pathname;
-    const canonical = `${SITE.url}${canonicalPath === "/" ? "" : canonicalPath}`;
+    const canonical = `${SITE.url}${canonicalPath === "/" ? "/" : canonicalPath}`;
     const ogImage = image
       ? image.startsWith("http")
         ? image
