@@ -4,7 +4,7 @@
  * phone numbers, addresses, histories, licences or customer claims.
  */
 export const SITE = {
-  name: "KALM Group (Pty) Ltd",
+  name: "Kalm (Pty) Ltd",
   shortName: "KALM Group",
   tagline: "Fuel Supply, Lubricants & Commodity Trading",
   registrationNumber: "2026 / 160149 / 07",

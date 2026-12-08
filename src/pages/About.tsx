@@ -58,7 +58,7 @@ export default function About() {
     <>
       <Seo
         title="About KALM Group | African Commodity Trading & Strategic Supply"
-        description="KALM Group (Pty) Ltd is a South African registered company developing commercial opportunities across minerals and metals trading, and energy and petroleum supply."
+        description="Kalm (Pty) Ltd is a South African registered company developing commercial opportunities across minerals and metals trading, and energy and petroleum supply."
         path="/about"
         keywords="KALM Group, African commodity trading company, South African commodity trader, minerals and metals trading, energy supply South Africa"
         jsonLd={[

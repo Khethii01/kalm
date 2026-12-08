@@ -169,4 +169,4 @@ Engage an **attorney** and **accountant** early. Typical items (verify current s
 
 ---
 
-*Prepared as an internal planning aid for KALM Group (Pty) Ltd. Scope limited to lubricants and packaged products (no bulk fuel). Not legal, engineering, environmental or financial advice. Confirm all licensing, zoning, fire, environmental and safety requirements with the relevant South African authorities and qualified professionals before implementation. Requirements vary and change — verify current rules.*
+*Prepared as an internal planning aid for Kalm (Pty) Ltd. Scope limited to lubricants and packaged products (no bulk fuel). Not legal, engineering, environmental or financial advice. Confirm all licensing, zoning, fire, environmental and safety requirements with the relevant South African authorities and qualified professionals before implementation. Requirements vary and change — verify current rules.*

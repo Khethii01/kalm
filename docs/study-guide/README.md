@@ -1,6 +1,6 @@
 # KALM Group: The Commodity Trading & Mining Industry Study Guide
 
-An internal study manual for KALM Group (Pty) Ltd. It is written as a textbook: 12 parts and 46 chapters, published as five volumes and a complete edition, in print-ready PDF and screen HTML.
+An internal study manual for Kalm (Pty) Ltd. It is written as a textbook: 12 parts and 46 chapters, published as five volumes and a complete edition, in print-ready PDF and screen HTML.
 
 This folder is internal and is not part of the public website build.
 

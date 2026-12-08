@@ -1,6 +1,6 @@
 # The Fuel & Lubricants Industry — A Complete Study Guide
 
-**Prepared for KALM Group (Pty) Ltd**
+**Prepared for Kalm (Pty) Ltd**
 A working reference to understand the energy and fuel sector — from the chemistry of a barrel of crude to the commercials of a bulk diesel delivery — and to speak about it with confidence.
 
 ---
@@ -909,4 +909,4 @@ You don't need to memorise every number — markets and prices change. What make
 
 Master the **cheat sheets in Section 27** and the **abbreviations in Section 26**, and you'll be able to hold your own with a mine's procurement head, an OEM technician, or Puma Energy — comfortably.
 
-*Prepared as an internal study and reference guide for KALM Group (Pty) Ltd. Figures are illustrative and should be verified against current official sources before being quoted commercially.*
+*Prepared as an internal study and reference guide for Kalm (Pty) Ltd. Figures are illustrative and should be verified against current official sources before being quoted commercially.*

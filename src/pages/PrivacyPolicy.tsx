@@ -8,7 +8,7 @@ export default function PrivacyPolicy() {
     <>
       <Seo
         title="Privacy Policy | KALM Group"
-        description="How KALM Group (Pty) Ltd collects, uses and protects personal information submitted through enquiries, consistent with South African privacy legislation including POPIA."
+        description="How Kalm (Pty) Ltd collects, uses and protects personal information submitted through enquiries, consistent with South African privacy legislation including POPIA."
         path="/privacy-policy"
       />
 

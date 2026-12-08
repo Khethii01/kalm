@@ -1,6 +1,6 @@
-# KALM Group (Pty) Ltd — Corporate Website
+# Kalm (Pty) Ltd — Corporate Website
 
-A premium, multi-page corporate website for **KALM Group (Pty) Ltd**, a South
+A premium, multi-page corporate website for **Kalm (Pty) Ltd**, a South
 African business focused on commercial and bulk fuel supply.
 
 Built with **Vite + React + TypeScript + React Router**. Every main navigation

@@ -91,7 +91,7 @@ Illustrative figures. KALM plans to send two people to the Mining Indaba.
 - **A short list of questions** for each type of stakeholder.
 
 :::sample KALM capability statement (illustrative structure)
-**KALM Group (Pty) Ltd** · Registered South African company · Registration number, VAT number and address as registered
+**Kalm (Pty) Ltd** · Registered South African company · Registration number, VAT number and address as registered
 
 **What we do**
 

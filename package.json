@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Corporate website for KALM Group (Pty) Ltd — African commodity trading and strategic supply.",
+  "description": "Corporate website for Kalm (Pty) Ltd — African commodity trading and strategic supply.",
   "scripts": {
     "dev": "vite",
     "server": "node server/index.mjs",

@@ -68,7 +68,7 @@ export default function Contact() {
     <>
       <Seo
         title="Contact KALM Group | Commodity & Energy Enquiries"
-        description="Contact KALM Group (Pty) Ltd about commodity trading, mineral supply, commodity purchasing, bulk fuel or strategic partnerships. Email info@kalmafrica.co.za."
+        description="Contact Kalm (Pty) Ltd about commodity trading, mineral supply, commodity purchasing, bulk fuel or strategic partnerships. Email info@kalmafrica.co.za."
         path="/contact"
         jsonLd={[
           breadcrumbLd([

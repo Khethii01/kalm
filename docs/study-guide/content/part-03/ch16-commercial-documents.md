@@ -97,7 +97,7 @@ An **NCNDA** combines two undertakings:
 - **Non-circumvention:** each party will not bypass the other to deal directly with contacts introduced by it, for a stated period.
 
 :::sample Key clauses of a non-circumvention, non-disclosure agreement
-**Parties:** KALM Group (Pty) Ltd ("KALM") and Example Ferroalloy Trading Ltd ("Trader").
+**Parties:** Kalm (Pty) Ltd ("KALM") and Example Ferroalloy Trading Ltd ("Trader").
 
 1. **Purpose.** The parties intend to discuss the possible supply of chrome concentrate from producers introduced by KALM to the Trader (the "Purpose").
 2. **Confidential information.** All non-public information disclosed by one party to the other in connection with the Purpose, including the identity of producers and buyers, prices and terms, is confidential.
