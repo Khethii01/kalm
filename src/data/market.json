@@ -1,104 +1,104 @@
 {
   "fx": {
-    "date": "2026-12-09",
-    "prevDate": "2026-12-08",
+    "date": "2026-12-10",
+    "prevDate": "2026-12-09",
     "source": "European Central Bank reference rates",
     "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
     "items": [
       {
         "label": "USD/ZAR",
-        "value": 17.3988,
-        "prev": 17.4229,
+        "value": 17.4205,
+        "prev": 17.3988,
         "dp": 4
       },
       {
         "label": "EUR/ZAR",
-        "value": 18.9298,
-        "prev": 18.8969,
+        "value": 18.91,
+        "prev": 18.9298,
         "dp": 4
       },
       {
         "label": "GBP/ZAR",
-        "value": 22.7005,
-        "prev": 22.6336,
+        "value": 22.6688,
+        "prev": 22.7005,
         "dp": 4
       },
       {
         "label": "CNY/ZAR",
-        "value": 2.6068,
-        "prev": 2.6108,
+        "value": 2.6109,
+        "prev": 2.6068,
         "dp": 4
       },
       {
         "label": "JPY/ZAR",
-        "value": 0.1079,
-        "prev": 0.1084,
+        "value": 0.1081,
+        "prev": 0.1079,
         "dp": 4
       },
       {
         "label": "CHF/ZAR",
-        "value": 20.348,
-        "prev": 20.3674,
+        "value": 20.2809,
+        "prev": 20.348,
         "dp": 4
       },
       {
         "label": "AUD/ZAR",
-        "value": 11.4677,
-        "prev": 11.4609,
+        "value": 11.4707,
+        "prev": 11.4677,
         "dp": 4
       },
       {
         "label": "CAD/ZAR",
-        "value": 12.22,
-        "prev": 12.2163,
+        "value": 12.1762,
+        "prev": 12.22,
         "dp": 4
       },
       {
         "label": "INR/ZAR",
-        "value": 0.1881,
-        "prev": 0.1883,
+        "value": 0.1878,
+        "prev": 0.1881,
         "dp": 4
       },
       {
         "label": "HKD/ZAR",
-        "value": 2.2228,
-        "prev": 2.2247,
+        "value": 2.2245,
+        "prev": 2.2228,
         "dp": 4
       },
       {
         "label": "SGD/ZAR",
-        "value": 13.4603,
-        "prev": 13.4706,
+        "value": 13.4729,
+        "prev": 13.4603,
         "dp": 4
       },
       {
         "label": "EUR/USD",
-        "value": 1.088,
-        "prev": 1.0846,
+        "value": 1.0855,
+        "prev": 1.088,
         "dp": 4
       },
       {
         "label": "GBP/USD",
-        "value": 1.3047,
-        "prev": 1.2991,
+        "value": 1.3013,
+        "prev": 1.3047,
         "dp": 4
       },
       {
         "label": "USD/CNY",
-        "value": 6.6744,
-        "prev": 6.6735,
+        "value": 6.6722,
+        "prev": 6.6744,
         "dp": 4
       },
       {
         "label": "USD/JPY",
-        "value": 161.19,
-        "prev": 160.66,
+        "value": 161.2,
+        "prev": 161.19,
         "dp": 2
       },
       {
         "label": "AUD/USD",
-        "value": 0.6591,
-        "prev": 0.6578,
+        "value": 0.6585,
+        "prev": 0.6591,
         "dp": 4
       }
     ]
